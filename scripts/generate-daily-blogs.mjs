@@ -897,9 +897,9 @@ Rules:
 - Include helpful H2 and H3 headings.
 - Include practical steps, parent guidance, and answer-first writing.
 - Include internal links naturally to these exact URLs:
-  https://www.tutorservices.in/services.html
-  https://www.tutorservices.in/about.html
-  https://www.tutorservices.in/contact.html
+  https://www.tutorservices.in/services
+  https://www.tutorservices.in/about
+  https://www.tutorservices.in/contact
 - Also include relevant internal paths where useful, such as /home-tuition, /online-tuition, /classes, /subjects, /boards, /student-registration.
 - FAQ answers should be concise and truthful.
 - Keep all content original and suitable for Google indexing.`;
@@ -960,7 +960,7 @@ function generateFallbackArticle(topicInfo) {
     ["How progress can be measured", "Progress should not be measured only through marks. Better homework completion, fewer repeated mistakes, improved confidence, stronger explanations and more regular study habits are also important signs.", "Parents can review progress every few weeks by checking notebooks, test scores, tutor feedback and the student's own comfort level. If a method is not working, it should be adjusted early instead of waiting for exams.", `In ${primary}, progress may appear slowly at first. Once basics become clear, students usually solve questions faster and feel less afraid of the subject.`],
     ["Common mistakes to avoid", "One common mistake is choosing a tutor only by price without checking subject fit, communication style and availability. Another mistake is expecting instant improvement without regular practice from the student.", "Parents should also avoid changing tutors too quickly unless there is a genuine mismatch. Learning needs some time, especially when the student has older gaps. At the same time, feedback should be honest if lessons are not helping.", `For ${primary}, the best results come from teamwork between student, parent and tutor. Regular classes, clear communication and realistic goals matter more than shortcuts.`],
     ["Why a personalised approach works better", "Every student has a different learning speed. Some need visual examples, some need more writing practice, some need repeated revision and some need motivation. A personalised approach respects these differences.", "This is where private tuition can feel more comfortable than a large batch. The tutor can slow down, repeat, ask questions, check understanding and modify examples according to the student's class level.", `For families searching for ${primary}, personalised learning helps turn a general requirement into a clear plan. It makes the tuition more focused, practical and student-friendly.`],
-    ["How to get started with TutorServices", "Parents can begin by sharing the student's details and learning requirements through TutorServices. The more specific the enquiry, the easier it becomes to understand what type of tutor may fit the student.", "Useful details include class, board, subject, mode, location if home tuition is needed, preferred time, expected fee and current academic concern. This helps avoid unnecessary back-and-forth.", `You can explore services at https://www.tutorservices.in/services.html, learn about TutorServices at https://www.tutorservices.in/about.html, or contact the team at https://www.tutorservices.in/contact.html for ${primary} support.`]
+    ["How to get started with TutorServices", "Parents can begin by sharing the student's details and learning requirements through TutorServices. The more specific the enquiry, the easier it becomes to understand what type of tutor may fit the student.", "Useful details include class, board, subject, mode, location if home tuition is needed, preferred time, expected fee and current academic concern. This helps avoid unnecessary back-and-forth.", `You can explore services at https://www.tutorservices.in/services, learn about TutorServices at https://www.tutorservices.in/about, or contact the team at https://www.tutorservices.in/contact for ${primary} support.`]
   ];
 
   return {
@@ -1012,11 +1012,11 @@ function generateFallbackArticle(topicInfo) {
       { question: "How often should tuition classes happen?", answer: "Frequency depends on the student's class, subject difficulty and goals. Many students benefit from two to four sessions per week." },
       { question: "Can tuition help with homework?", answer: "Yes. Tutors can support homework, revision and concept clarity, while also encouraging the student to work independently." },
       { question: "What should I check before finalising a tutor?", answer: "Check subject knowledge, teaching style, communication, schedule fit and whether the student feels comfortable asking doubts." },
-      { question: "How can I contact TutorServices?", answer: "You can use the Contact page at https://www.tutorservices.in/contact.html to share your tuition requirement." }
+      { question: "How can I contact TutorServices?", answer: "You can use the Contact page at https://www.tutorservices.in/contact to share your tuition requirement." }
     ],
     conclusion: [
       `${primary} works best when the focus is clear learning, not pressure. A student-friendly tutor can make difficult topics easier, create regular study habits and help parents understand progress more clearly.`,
-      `If you want support for school studies, homework, exam preparation or subject-wise learning, visit https://www.tutorservices.in/services.html, read more at https://www.tutorservices.in/about.html or contact https://www.tutorservices.in/contact.html.`
+      `If you want support for school studies, homework, exam preparation or subject-wise learning, visit https://www.tutorservices.in/services, read more at https://www.tutorservices.in/about or contact https://www.tutorservices.in/contact.`
     ],
     longTailKeywords,
     imageAlt: `${primary} guide by TutorServices`
@@ -1282,7 +1282,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
         <h2>Conclusion</h2>
         ${(article.conclusion || []).map((paragraph) => `<p>${paragraph}</p>`).join("\n        ")}
         <aside class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">Related Tutorservices links</h2><div class="related-guide-links"><a href="/services">Explore tuition services</a><a href="/about">About Tutorservices</a><a href="/contact">Contact Tutorservices</a><a href="/student-registration">Request a tutor</a><a href="/classes">Class-wise tuition</a><a href="/subjects">Subject-wise tuition</a></div></aside>
-        <section aria-labelledby="next-step-title"><h2 id="next-step-title">Get Learning Support with Tutorservices</h2><p>Share the student's class, subject, board, preferred mode, timing and expected fee. Tutor matching depends on the exact requirement and tutor availability.</p><p><a class="btn btn-primary-custom" href="/student-registration">Request a Tutor</a> <a class="btn btn-outline-custom" href="https://www.tutorservices.in/contact.html">Contact Tutorservices</a></p></section>
+        <section aria-labelledby="next-step-title"><h2 id="next-step-title">Get Learning Support with Tutorservices</h2><p>Share the student's class, subject, board, preferred mode, timing and expected fee. Tutor matching depends on the exact requirement and tutor availability.</p><p><a class="btn btn-primary-custom" href="/student-registration">Request a Tutor</a> <a class="btn btn-outline-custom" href="https://www.tutorservices.in/contact">Contact Tutorservices</a></p></section>
       </div>
     </article>
 

@@ -1,17 +1,17 @@
 # Comprehensive SEO QA Report
 
-Generated: 2026-10-05
+Generated: 2026-12-02
 
 ## Coverage
 
-- HTML pages: 162
-- Internal links checked: 4864
-- Canonical URLs: 162
-- JSON-LD blocks parsed: 162
+- HTML pages: 192
+- Internal links checked: 5464
+- Canonical URLs: 192
+- JSON-LD blocks parsed: 192
 - Orphan pages: 0
 - Maximum crawl depth: 2
 - Errors: 0
-- Warnings: 0
+- Warnings: 3
 
 ## Errors
 
@@ -19,7 +19,9 @@ Generated: 2026-10-05
 
 ## Warnings
 
-- None
+- academic-coaching-better-study-planning.html: title is 69 characters
+- one-to-one-tuition-slow-learners-parent-guide.html: title is 69 characters
+- online-tuition-small-town-students.html: title is 71 characters
 
 ## Safety checks
 
