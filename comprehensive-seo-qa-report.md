@@ -11,7 +11,7 @@ Generated: 2026-12-02
 - Orphan pages: 0
 - Maximum crawl depth: 2
 - Errors: 0
-- Warnings: 3
+- Warnings: 0
 
 ## Errors
 
@@ -19,9 +19,7 @@ Generated: 2026-12-02
 
 ## Warnings
 
-- academic-coaching-better-study-planning.html: title is 69 characters
-- one-to-one-tuition-slow-learners-parent-guide.html: title is 69 characters
-- online-tuition-small-town-students.html: title is 71 characters
+- None
 
 ## Safety checks
 
