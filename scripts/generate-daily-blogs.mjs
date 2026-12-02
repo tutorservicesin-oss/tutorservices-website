@@ -939,7 +939,8 @@ Rules:
 
 function generateFallbackArticle(topicInfo) {
   const primary = topicInfo.primaryKeyword;
-  const title = `${primary}: A Practical TutorServices Guide`;
+  const longTitle = `${primary}: A Practical TutorServices Guide`;
+  const title = longTitle.length <= 65 ? longTitle : `${primary} | TutorServices`;
   const longTailKeywords = [
     `${primary} near me`,
     `${primary} for school students`,
