@@ -47,6 +47,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=optional" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=optional"></noscript>
   <link rel="stylesheet" href="layout.min.css">
   <link rel="stylesheet" href="style-home.min.css?v=20260809-home-css">
+  <link rel="stylesheet" href="home-v2.css?v=20261202">
   <link rel="stylesheet" href="/vendor/fontawesome/css/home-icons.min.css?v=20260926-home-performance">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="128x128" href="/assets/tutor-services-logo.png">
@@ -324,25 +325,56 @@
 
   <main>
     <!-- Hero Section -->
-    <section class="hero-section" id="home">
+    <section class="hero-section hero-v2" id="home" aria-labelledby="hero-title">
       <picture class="hero-bg" aria-hidden="true">
         <source type="image/webp" srcset="/assets/hero-students-900.webp 900w, /assets/hero-students-1600.webp 1600w" sizes="100vw">
         <img src="/assets/hero-students-1600.jpg" srcset="/assets/hero-students-900.jpg 900w, /assets/hero-students-1600.jpg 1600w" sizes="100vw" alt="" width="1600" height="996" loading="eager" decoding="async" fetchpriority="high">
       </picture>
       <div class="container position-relative">
-        <div class="row min-vh-100 align-items-center">
-          <div class="col-lg-8 col-xl-7" data-aos="fade-up">
-            <p class="eyebrow">Online and offline home tuition bureau in India</p>
-            <h1>India's Trusted Home Tuition Bureau</h1>
-            <p class="lead">Find Expert Tutors for Every Subject, Every Class, Every Board</p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <button class="btn btn-brand btn-lg" data-demo-open><i class="fa-solid fa-calendar-check me-2"></i>Book Free Demo</button>
-              <a class="btn btn-light btn-lg" href="/tutor-registration"><i class="fa-solid fa-chalkboard-user me-2"></i>Become a Tutor</a>
+        <div class="row align-items-center g-5 hero-v2-row">
+          <div class="col-lg-7">
+            <p class="eyebrow">Home tuition &amp; online tutors across India</p>
+            <h1 id="hero-title">The right tutor for your child, <span class="hero-accent">matched for you.</span></h1>
+            <p class="lead">Tell us the class, board and subject. We shortlist a verified home or online tutor who fits your child, and you try a free demo class before you pay anything.</p>
+            <ul class="hero-promises" aria-label="What every family gets">
+              <li><i class="fa-solid fa-user-check" aria-hidden="true"></i>Verified, interviewed tutors</li>
+              <li><i class="fa-solid fa-calendar-check" aria-hidden="true"></i>Free demo class first</li>
+              <li><i class="fa-solid fa-book-open" aria-hidden="true"></i>CBSE, ICSE &amp; State boards, Class 1&ndash;12</li>
+              <li><i class="fa-solid fa-house-user" aria-hidden="true"></i>At home or live online</li>
+            </ul>
+            <div class="audience-switch" role="group" aria-label="Choose who you are">
+              <a class="audience-card is-parent" href="#hero-request">
+                <i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
+                <span><strong>I'm a parent or student</strong><small>Find a tutor in 2 minutes</small></span>
+              </a>
+              <a class="audience-card is-tutor" href="/tutor-registration">
+                <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+                <span><strong>I'm a teacher or tutor</strong><small>Get student enquiries near you</small></span>
+              </a>
             </div>
-            <div class="hero-dashboard mt-5" data-aos="fade-up" data-aos-delay="150">
-              <div><strong>Live Leads</strong><span>128 new enquiries this week</span></div>
-              <div><strong>Top Subjects</strong><span>Maths, Science, English, Coding</span></div>
-              <div><strong>Modes</strong><span>Home, online and group classes</span></div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-request-card" id="hero-request">
+              <h2 class="h4">Get a tutor shortlist</h2>
+              <p>Free, no obligation. We call you back to understand your child's needs.</p>
+              <form class="lead-form needs-validation" data-inquiry-type="Homepage Hero Tutor Request" novalidate>
+                <label class="visually-hidden" for="hero-name">Parent or student name</label>
+                <input class="form-control" id="hero-name" name="name" placeholder="Parent / Student Name" autocomplete="name" required>
+                <label class="visually-hidden" for="hero-phone">Mobile number</label>
+                <input class="form-control" id="hero-phone" name="phone" placeholder="10-digit Mobile Number" pattern="[0-9]{10}" inputmode="numeric" autocomplete="tel-national" required>
+                <label class="visually-hidden" for="hero-class">Class and subject</label>
+                <input class="form-control" id="hero-class" name="class_subject" placeholder="Class &amp; Subject (e.g. Class 10 Maths)" required>
+                <div class="hero-form-row">
+                  <label class="visually-hidden" for="hero-city">City or area</label>
+                  <input class="form-control" id="hero-city" name="city" placeholder="City / Area" autocomplete="address-level2" required>
+                  <label class="visually-hidden" for="hero-mode">Preferred mode</label>
+                  <select class="form-select" id="hero-mode" name="mode" data-label="Preferred Mode" required>
+                    <option value="">Mode</option><option>Home Tuition</option><option>Online Tuition</option><option>Either</option>
+                  </select>
+                </div>
+                <button class="btn btn-brand btn-lg w-100" type="submit">Find My Tutor</button>
+              </form>
+              <p class="hero-request-alt">Prefer to talk? <a href="tel:+917011090796">Call +91 70110 90796</a> or <a href="https://wa.me/917011090796">WhatsApp us</a></p>
             </div>
           </div>
         </div>
@@ -357,6 +389,70 @@
           <div class="col-6 col-lg-3"><div class="stat-card"><span class="counter" data-target="1000">0</span><small>+ Tutors</small></div></div>
           <div class="col-6 col-lg-3"><div class="stat-card"><span class="counter" data-target="50">0</span><small>+ Cities</small></div></div>
           <div class="col-6 col-lg-3"><div class="stat-card"><span class="counter" data-target="98">0</span><small>% Satisfaction</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section-padding how-it-works" aria-labelledby="how-it-works-title">
+      <div class="container">
+        <div class="text-center section-title">
+          <span class="section-kicker">How it works</span>
+          <h2 id="how-it-works-title">From first call to first class, in three simple steps.</h2>
+          <p>You never have to search through hundreds of profiles. We do the shortlisting, you make the final choice.</p>
+        </div>
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-num">1</span>
+            <h3>Share your requirement</h3>
+            <p>Class, board, subject, location, preferred timing and budget. A short call helps us understand how your child learns.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">2</span>
+            <h3>Meet a matched tutor</h3>
+            <p>We shortlist a verified tutor for your subject and area, and arrange a free demo class at home or online.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">3</span>
+            <h3>Start, and track progress</h3>
+            <p>Happy with the demo? Classes begin on your schedule. Not the right fit? We suggest another tutor.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Two audiences -->
+    <section class="section-padding bg-cream audiences" aria-labelledby="audiences-title">
+      <div class="container">
+        <div class="text-center section-title">
+          <span class="section-kicker">You're in the right place</span>
+          <h2 id="audiences-title">Built for families. Built for teachers.</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="audience-panel parent-panel">
+              <h3><i class="fa-solid fa-user-graduate" aria-hidden="true"></i> For parents &amp; students</h3>
+              <ul>
+                <li>One request, a matched tutor &mdash; no endless browsing</li>
+                <li>Tutors checked for qualification, experience and teaching style</li>
+                <li>Free demo before you commit; change tutor if it isn't working</li>
+                <li>School subjects, board exams, JEE/NEET foundation, CUET, spoken English and coding</li>
+              </ul>
+              <a class="btn btn-brand" href="/student-registration">Request a Tutor</a>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="audience-panel tutor-panel">
+              <h3><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> For teachers &amp; tutors</h3>
+              <ul>
+                <li>Genuine student enquiries matched to your subjects and area</li>
+                <li>Teach at home, online or in small groups on your own timings</li>
+                <li>Clear requirement details before every demo class</li>
+                <li>A professional profile and a <a href="/tutor-code-of-conduct">clear code of conduct</a></li>
+              </ul>
+              <a class="btn btn-outline-brand" href="/tutor-registration">Register as a Tutor</a>
+            </article>
+          </div>
         </div>
       </div>
     </section>
