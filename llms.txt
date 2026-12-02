@@ -1,0 +1,39 @@
+# TutorServices
+
+> TutorServices (https://www.tutorservices.in) is a home tuition and online tutoring bureau in India, founded by Meenakshi Sharma. It connects families with verified home and online tutors for Class 1 to 12 school subjects, major boards, competitive exams, spoken English and computer courses, and helps tutors connect with relevant teaching enquiries.
+
+## How it works
+- A family submits a learning requirement (class, board, subject, location, mode).
+- TutorServices reviews the subject and location details.
+- A suitable tutor is identified for discussion or a demo class.
+- Family and tutor agree on goals, schedule and classes.
+
+## Contact
+- Phone: +91-7011090796
+- Email: tutorservices.in@gmail.com
+- Contact page: https://www.tutorservices.in/contact
+
+## Key pages
+- [Home](https://www.tutorservices.in/): overview of home tutors, private tutors and online tuition
+- [About TutorServices](https://www.tutorservices.in/about): founder and mission
+- [Services](https://www.tutorservices.in/services): tuition and skill-learning services
+- [Classes (Class 1 to 12)](https://www.tutorservices.in/classes)
+- [Subjects](https://www.tutorservices.in/subjects)
+- [Boards: CBSE, ICSE, IGCSE, IB, NIOS, State Boards](https://www.tutorservices.in/boards)
+- [Competitive exams: JEE, NEET, CUET, Olympiads](https://www.tutorservices.in/competitive-exams)
+- [Exam preparation](https://www.tutorservices.in/exam-preparation)
+- [Courses](https://www.tutorservices.in/courses)
+- [Computer courses](https://www.tutorservices.in/computer-courses)
+- [Academic coaching](https://www.tutorservices.in/academic-coaching)
+- [Locations](https://www.tutorservices.in/cities)
+- [Frequently asked questions](https://www.tutorservices.in/frequently-asked-questions)
+- [Blog: parent and student guides](https://www.tutorservices.in/blog)
+
+## For families and tutors
+- [Student registration](https://www.tutorservices.in/student-registration)
+- [Tutor registration](https://www.tutorservices.in/tutor-registration)
+
+## Policies
+- [Editorial policy](https://www.tutorservices.in/editorial-policy)
+- [Privacy policy](https://www.tutorservices.in/privacy-policy)
+- [Terms and conditions](https://www.tutorservices.in/terms-and-conditions)
