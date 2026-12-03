@@ -5,6 +5,12 @@
 - Files: `llms.txt`, `IMPROVEMENT_LOG.md`.
 - Pre-existing issues noted (not touched): `tutors-near-me.html` and `verified-tutors-build-parent-confidence.html` trust/AI-content gaps; unresolved `/cities/*` routes in tutors-near-me.html; sitemap/canonical mismatch.
 
+## 2026-12-03
+- Rewrote the templated blog article `home-tutor-near-me-local-matching-guide.html` into a genuinely helpful parent safety checklist ("How to Find a Home Tutor Near You Safely: Parent Checklist"): quick answer, what to ask a tutor, how to use a demo class, a step-by-step routine, a home/online/one-to-one comparison table and 7 new FAQs (HTML and FAQPage schema). Uses only facts already on the site (verification is profile review, not police verification; no guaranteed marks). Updated title, meta, schema, keywords, review dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors; the page no longer fails validate-ai-content (3 fewer failures); no new errors elsewhere.
+- Finding: `how-to-find-home-tutor-near-me-safely` and `online-tuition-across-india-student-guide` are intentionally 301-redirected in vercel.json and excluded from audits, so do not rewrite them. About 100 other pages still carry the template text.
+- Finding: `audit-urls.js` only scans root-level HTML, so its ~395 "unresolved internal route" errors for /subjects, /classes, /boards, /cities, /languages and /competitive-exams are false positives (those files exist). Making it recurse into subfolders is a worthwhile tooling fix.
+
 ## Next ideas
 - FAQPage schema + direct-answer summaries on hub pages; fix the pre-existing validator failures above.
 
