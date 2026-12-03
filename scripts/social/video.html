@@ -24,6 +24,47 @@ const VIDEOS = {
     {t: 4.8, cta: true, teacher: true, title: ["Register free", "*today.*"]}
   ]
 };
+Object.assign(VIDEOS, {
+  maths: [
+    {t: 3.0, kicker: "STUDENTS & PARENTS", title: ["Scared of", "*Maths?*"]},
+    {t: 6.0, kicker: "BEAT THE FEAR", title: ["Try this:"], items: ["Start with the basics first", "20 minutes daily, not 3 hours", "Ask doubts the same day"]},
+    {t: 4.5, cta: true, title: ["Get a patient", "*Maths tutor.*"]}
+  ],
+  routine: [
+    {t: 3.0, kicker: "AFTER SCHOOL", title: ["What's the", "*evening plan?*"]},
+    {t: 2.8, kicker: "STEP 1", title: ["Rest for", "*30 minutes.*"]},
+    {t: 2.8, kicker: "STEP 2", title: ["Homework, then", "*revision.*"]},
+    {t: 2.8, kicker: "STEP 3", title: ["Screens off", "*before bed.*"]},
+    {t: 4.5, cta: true, title: ["Want a tutor", "*to guide it?*"]}
+  ],
+  online: [
+    {t: 3.0, kicker: "ONLINE CLASSES", title: ["Studying online", "*at home?*"]},
+    {t: 6.0, kicker: "THE CHECKLIST", title: ["Get these right:"], items: ["Quiet corner, same place daily", "Earphones with a mic", "Wi-Fi tested 5 min before"]},
+    {t: 4.5, cta: true, title: ["Live online tutors.", "*Free demo class.*"]}
+  ],
+  myth: [
+    {t: 3.2, kicker: "MYTH", title: ["More study hours", "= *better marks.*"]},
+    {t: 3.2, kicker: "TRUTH", title: ["Focused blocks", "*win.*"]},
+    {t: 3.4, kicker: "TRY THIS", title: ["40 min study.", "*10 min break.*"]},
+    {t: 4.5, cta: true, title: ["Study smarter", "*with a tutor.*"]}
+  ],
+  revision: [
+    {t: 3.0, kicker: "CLASS 10 & 12", title: ["Board exams", "*coming?*"]},
+    {t: 6.0, kicker: "REVISION THAT WORKS", title: ["Do this daily:"], items: ["Revise yesterday's topic first", "Solve past years' papers", "Write answers, don't just read"]},
+    {t: 4.5, cta: true, title: ["Need a", "*revision tutor?*"]}
+  ],
+  demo: [
+    {t: 3.4, kicker: "BEFORE YOU HIRE A TUTOR", title: ["Always ask for", "a *demo class.*"]},
+    {t: 3.0, kicker: "WITH TUTORSERVICES", title: ["Your demo", "is *free.*"]},
+    {t: 3.2, kicker: "NOT THE RIGHT FIT?", title: ["We suggest", "*another tutor.*"]},
+    {t: 4.5, cta: true, title: ["Verified tutors.", "*Class 1 to 12.*"]}
+  ],
+  mistakes: [
+    {t: 3.0, kicker: "EXAM TIP", title: ["Keep a", "*mistake notebook.*"]},
+    {t: 6.0, kicker: "HOW IT WORKS", title: ["Every test:"], items: ["Write each wrong answer", "Add the right method", "Revise it before the next test"]},
+    {t: 4.5, cta: true, title: ["Want a tutor to", "*track progress?*"]}
+  ]
+});
 const name = location.hash.slice(1) || "signs";
 const scenes = VIDEOS[name];
 const total = scenes.reduce((a, s) => a + s.t, 0);
@@ -106,7 +147,7 @@ function scene(s, lt) {
       const g = x.createLinearGradient(112, 0, 192, 0); g.addColorStop(0, GRAD[0]); g.addColorStop(1, GRAD[1]);
       x.fillStyle = g; x.beginPath(); x.arc(152, y + 75, 40, 0, 7); x.fill();
       x.font = "900 40px Montserrat"; x.fillStyle = "#050816"; x.textAlign = "center"; x.fillText(String(i + 1), 152, y + 89); x.textAlign = "left";
-      x.font = "600 40px Poppins"; x.fillStyle = "#fff"; x.fillText(it, 220, y + 90);
+      x.font = `600 ${fitSize(it, 600, 40, "Poppins", 750)}px Poppins`; x.fillStyle = "#fff"; x.fillText(it, 220, y + 90);
       x.restore();
       y += 178;
     });

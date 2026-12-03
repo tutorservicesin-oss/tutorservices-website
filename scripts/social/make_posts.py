@@ -132,7 +132,77 @@ W2 = {
 <div class="cta">Need a revision tutor? &rarr;</div>""",
 }
 
-posts = {"w1": W1, "w2": W2}[sys.argv[3] if len(sys.argv) > 3 else "w1"]
+W3 = {
+    "11-maths-fear": f"""<p class="kicker">Maths help</p>
+<h1>Scared of Maths? Beat the <span class="g">fear.</span></h1>
+{tick_list(["Start with basics, not the hardest sum", "Practise 20 minutes daily, not 3 hours once", "Say &ldquo;I can&rsquo;t do it YET&rdquo;", "Ask doubts the same day"])}
+<div class="cta">Get a patient Maths tutor &rarr;</div>""",
+    "12-evening-routine": """<p class="kicker">After-school routine</p>
+<h1>An evening study routine that <span class="g">works.</span></h1>
+<div class="steps">
+<div class="step"><span class="n">1</span><div><h3>Rest first</h3><p>30 minutes to eat, relax and talk about the day.</p></div></div>
+<div class="step"><span class="n">2</span><div><h3>Homework, then revision</h3><p>Finish today&rsquo;s work, then 20 minutes on one weak topic.</p></div></div>
+<div class="step"><span class="n">3</span><div><h3>Screens off before bed</h3><p>Phones away an hour before sleep. Rested brains remember more.</p></div></div>
+</div>
+<div class="cta">Want a tutor to guide it? &rarr;</div>""",
+    "13-online-class-setup": f"""<p class="kicker">Online classes</p>
+<h1>The online class <span class="g">checklist.</span></h1>
+{tick_list(["A quiet corner, same place daily", "Laptop or tablet, charger nearby", "Earphones with a mic", "Notebook and pen ready", "Wi-Fi tested 5 minutes before"])}
+<div class="cta">Book a free online demo &rarr;</div>""",
+}
+
+STORY_CSS = """<style>
+html,body{height:1920px}
+.wrap.pad{padding:110px 84px 0}
+.s-kicker{margin-top:400px}
+.story h1{font-size:110px;line-height:1.05;margin-top:34px}
+.story .sub{font-size:50px;line-height:1.45;margin-top:40px;color:#E2E8F0}
+.pill{position:absolute;left:84px;right:84px;bottom:230px;text-align:center;font-family:Montserrat;font-weight:800;font-size:46px;border-radius:30px;padding:36px 30px}
+.pill.reply{background:rgba(16,26,53,.9);border:2px solid rgba(0,229,255,.55);color:#00E5FF}
+.pill.go{background:#FF6B00;color:#fff;box-shadow:0 18px 60px rgba(255,107,0,.4)}
+.foot{height:120px}
+</style>"""
+
+
+def story(kicker, h1, sub, pill, kind):
+    return (f'<div class="story"><p class="kicker s-kicker">{kicker}</p><h1>{h1}</h1><p class="sub">{sub}</p></div>'
+            f'<div class="pill {kind}">{pill}</div>')
+
+
+REPLY = "Reply to this story &#128172;"
+STORIES = {
+    "s04-1-tip": story("Study tip", 'Teach it <span class="g">back.</span>', "If your child can explain a topic to you in 2 minutes, they&rsquo;ve really understood it.", "Try it tonight &#9989;", "reply"),
+    "s04-2-ask": story("Parents, tell us", 'How long does homework take at <span class="g">your home?</span>', "Under 1 hour &middot; 1&ndash;2 hours &middot; More than 2 hours", REPLY, "reply"),
+    "s04-3-cta": story("Home &amp; online tuition", 'Free demo class. <span class="g">Verified tutors.</span>', "Class 1&ndash;12 &middot; CBSE, ICSE &amp; State boards", "tutorservices.in &rarr;", "go"),
+    "s05-1-tip": story("Focus tip", 'Phone in <span class="g">another room.</span>', "Even a silent phone on the desk pulls attention away from study.", "Save this &#128204;", "reply"),
+    "s05-2-ask": story("Quick question", 'Which board is your child <span class="g">in?</span>', "CBSE &middot; ICSE &middot; State board &middot; Other", REPLY, "reply"),
+    "s05-3-cta": story("Need a tutor?", 'Tell us the class &amp; <span class="g">subject.</span>', "We shortlist a verified tutor and set up a free demo.", "Call +91 70110 90796", "go"),
+    "s06-1-tip": story("Sunday plan", '15 minutes, <span class="g">no surprises.</span>', "List next week&rsquo;s tests and homework tonight. Monday feels calmer.", "Try it tonight &#9989;", "reply"),
+    "s06-2-ask": story("Parents, tell us", 'When does your child study <span class="g">best?</span>', "Morning &middot; After school &middot; Late evening", REPLY, "reply"),
+    "s06-3-cta": story("For teachers &amp; tutors", 'Get student enquiries <span class="g">near you.</span>', "Home, online or group classes. Your own timings.", "Register free &rarr;", "go"),
+    "s07-1-tip": story("Exam tip", 'Keep a mistake <span class="g">notebook.</span>', "Write each wrong answer with the right method. Revise it before every test.", "Save this &#128204;", "reply"),
+    "s07-2-ask": story("Quick question", 'Home tuition or <span class="g">online?</span>', "Which works better for your child, and why?", REPLY, "reply"),
+    "s07-3-cta": story("Home &amp; online tuition", 'The right tutor, <span class="g">matched for you.</span>', "Free demo class before you pay anything.", "tutorservices.in &rarr;", "go"),
+    "s08-1-tip": story("Exam tip", 'Read the question <span class="g">twice.</span>', "Many marks are lost answering a slightly different question.", "Share with a student &#128172;", "reply"),
+    "s08-2-ask": story("You choose", 'Which subject should our next tips <span class="g">cover?</span>', "Maths &middot; Science &middot; English &middot; Social Studies", REPLY, "reply"),
+    "s08-3-cta": story("Board exams coming", 'Need a <span class="g">revision tutor?</span>', "Home or online. Plan, practice papers and doubt-clearing.", "tutorservices.in &rarr;", "go"),
+    "s09-1-tip": story("Study tip", 'The 10-minute <span class="g">rule.</span>', "Stuck? Try for 10 minutes, then ask for help. It saves hours.", "Try it tonight &#9989;", "reply"),
+    "s09-2-ask": story("Teachers, tell us", 'Home tuition or <span class="g">online classes?</span>', "Which do you enjoy teaching more?", REPLY, "reply"),
+    "s09-3-cta": story("Tutors wanted", 'Teach with <span class="g">TutorServices.</span>', "Genuine enquiries matched to your subjects and area.", "Register free &rarr;", "go"),
+    "s10-1-tip": story("Before exams", 'Sleep beats <span class="g">cramming.</span>', "7+ hours of sleep helps memory more than one extra late night.", "Save this &#128204;", "reply"),
+    "s10-2-ask": story("Quick question", 'Board exams in your family <span class="g">this year?</span>', "Class 10 &middot; Class 12 &middot; Both &middot; Not this year", REPLY, "reply"),
+    "s10-3-cta": story("Free demo class", 'Try before you <span class="g">pay.</span>', "Not the right fit? We suggest another tutor.", "Call +91 70110 90796", "go"),
+}
+
+mode = sys.argv[3] if len(sys.argv) > 3 else "w1"
+if mode == "stories":
+    head = HEAD.replace("</head>", STORY_CSS + "</head>")
+    for name, body in STORIES.items():
+        (out / f"{name}.html").write_text(head + body + FOOT, encoding="utf-8")
+        print(out / f"{name}.html")
+    sys.exit(0)
+
+posts = {"w1": W1, "w2": W2, "w3": W3}[mode]
 
 for name, body in posts.items():
     (out / f"{name}.html").write_text(HEAD + body + FOOT, encoding="utf-8")
