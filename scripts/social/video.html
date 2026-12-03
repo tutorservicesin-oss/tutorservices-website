@@ -1,0 +1,178 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#050816}canvas{display:block}</style>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Poppins:wght@500;600&display=block" rel="stylesheet">
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920, FPS = 30;
+const VIDEOS = {
+  signs: [
+    {t: 3.2, kicker: "PARENTS, WATCH THIS", title: ["Is your child", "struggling in", "*one subject?*"]},
+    {t: 6.5, kicker: "3 SIGNS THEY NEED A TUTOR", title: ["Look out for:"], items: ["Marks dropping, term after term", "Homework takes hours every day", "Knows it, but loses marks in tests"]},
+    {t: 3.8, kicker: "THE GOOD NEWS", title: ["The right tutor", "can turn this", "*around.*"]},
+    {t: 4.5, cta: true, title: ["Get a verified tutor.", "*Free demo class.*"]}
+  ],
+  steps: [
+    {t: 3.2, kicker: "FINDING A TUTOR?", title: ["It shouldn't", "take *weeks.*"]},
+    {t: 3.0, kicker: "STEP 1", title: ["Tell us the class,", "board & *subject.*"]},
+    {t: 3.0, kicker: "STEP 2", title: ["We match a", "*verified tutor.*"]},
+    {t: 3.0, kicker: "STEP 3", title: ["Try a *free*", "*demo class.*"]},
+    {t: 4.5, cta: true, title: ["Home or online.", "*Class 1 to 12.*"]}
+  ],
+  teachers: [
+    {t: 3.2, kicker: "TEACHERS & TUTORS", title: ["Want more", "*students?*"]},
+    {t: 6.0, kicker: "TEACH WITH TUTORSERVICES", title: ["What you get:"], items: ["Enquiries matched to your subjects", "Home, online or group classes", "Your own timings"]},
+    {t: 4.8, cta: true, teacher: true, title: ["Register free", "*today.*"]}
+  ]
+};
+const name = location.hash.slice(1) || "signs";
+const scenes = VIDEOS[name];
+const total = scenes.reduce((a, s) => a + s.t, 0);
+const c = document.getElementById("c"), x = c.getContext("2d");
+const logo = new Image(); logo.src = "logo.png";
+const ease = t => 1 - Math.pow(1 - Math.min(Math.max(t, 0), 1), 3);
+const GRAD = ["#00E5FF", "#7B2FF7", "#FF0080"];
+
+function bg(time) {
+  x.fillStyle = "#050816"; x.fillRect(0, 0, W, H);
+  const blobs = [[0.85, 0.1, 760, "123,47,247", .55, 0.6], [0.05, 0.9, 700, "0,229,255", .3, 0.8], [0.95, 0.95, 560, "255,0,128", .25, 0.5]];
+  for (const [bx, by, r, col, a, sp] of blobs) {
+    const cx = bx * W + Math.sin(time * sp) * 90, cy = by * H + Math.cos(time * sp * .8) * 110;
+    const g = x.createRadialGradient(cx, cy, 0, cx, cy, r);
+    g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, "rgba(0,0,0,0)");
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+  }
+  x.strokeStyle = "rgba(255,255,255,.035)"; x.lineWidth = 1;
+  const off = (time * 12) % 60;
+  for (let i = -60; i < W + 60; i += 60) { x.beginPath(); x.moveTo(i + off, 0); x.lineTo(i + off, H); x.stroke(); }
+  for (let j = -60; j < H + 60; j += 60) { x.beginPath(); x.moveTo(0, j + off); x.lineTo(W, j + off); x.stroke(); }
+}
+
+function header() {
+  x.save();
+  x.fillStyle = "#fff"; roundRect(80, 110, 96, 96, 22); x.fill();
+  if (logo.complete) x.drawImage(logo, 88, 118, 80, 80);
+  x.font = "800 44px Montserrat"; x.fillStyle = "#fff"; x.textBaseline = "alphabetic";
+  x.fillText("tutorservices", 200, 158);
+  x.font = "500 26px Poppins"; x.fillStyle = "#94A3B8"; x.fillText("Learn Smarter, Achieve Faster", 200, 196);
+  x.restore();
+}
+
+function roundRect(px, py, w, h, r) { x.beginPath(); x.roundRect(px, py, w, h, r); }
+
+// draws a line where *text* is gradient
+function fitSize(str, weight, size, family, maxW) {
+  x.font = `${weight} ${size}px ${family}`;
+  const w = x.measureText(str.replace(/\*/g, "")).width;
+  return w > maxW ? Math.floor(size * maxW / w) : size;
+}
+function richLine(str, px, py, size) {
+  size = fitSize(str, 900, size, "Montserrat", 920);
+  x.font = `900 ${size}px Montserrat`;
+  const parts = str.split(/(\*[^*]+\*)/).filter(Boolean);
+  let cx = px;
+  for (const p of parts) {
+    const hi = p.startsWith("*"); const s = hi ? p.slice(1, -1) : p;
+    const w = x.measureText(s).width;
+    if (hi) { const g = x.createLinearGradient(cx, 0, cx + w, 0); g.addColorStop(0, GRAD[0]); g.addColorStop(.55, GRAD[1]); g.addColorStop(1, GRAD[2]); x.fillStyle = g; }
+    else x.fillStyle = "#fff";
+    x.fillText(s, cx, py); cx += w;
+  }
+}
+
+function scene(s, lt) {
+  const inA = ease(lt / 0.5), outA = 1 - ease((lt - (s.t - 0.35)) / 0.35);
+  const a = Math.min(inA, outA);
+  x.save(); x.globalAlpha = a;
+  let y = s.cta ? 620 : (s.items ? 520 : 760);
+  if (s.kicker) {
+    x.fillStyle = "#FF0080"; roundRect(80, y - 18, 70, 7, 4); x.fill();
+    x.font = "800 34px Montserrat"; x.fillStyle = "#00E5FF";
+    x.letterSpacing = "4px"; x.fillText(s.kicker, 172, y - 2); x.letterSpacing = "0px";
+    y += 120;
+  }
+  const size = s.items ? 104 : 118;
+  s.title.forEach((ln, i) => {
+    const d = ease((lt - 0.12 - i * 0.18) / 0.45);
+    x.save(); x.globalAlpha = a * d; richLine(ln, 80 + (1 - d) * -60, y, size); x.restore();
+    y += size * 1.12;
+  });
+  if (s.items) {
+    y += 40;
+    s.items.forEach((it, i) => {
+      const d = ease((lt - 0.9 - i * 0.9) / 0.45);
+      x.save(); x.globalAlpha = a * d; x.translate((1 - d) * 80, 0);
+      x.fillStyle = "rgba(16,26,53,.85)"; roundRect(80, y, 920, 150, 28); x.fill();
+      x.strokeStyle = "rgba(0,229,255,.35)"; x.lineWidth = 2; x.stroke();
+      const g = x.createLinearGradient(112, 0, 192, 0); g.addColorStop(0, GRAD[0]); g.addColorStop(1, GRAD[1]);
+      x.fillStyle = g; x.beginPath(); x.arc(152, y + 75, 40, 0, 7); x.fill();
+      x.font = "900 40px Montserrat"; x.fillStyle = "#050816"; x.textAlign = "center"; x.fillText(String(i + 1), 152, y + 89); x.textAlign = "left";
+      x.font = "600 40px Poppins"; x.fillStyle = "#fff"; x.fillText(it, 220, y + 90);
+      x.restore();
+      y += 178;
+    });
+  }
+  if (s.cta) {
+    y += 40;
+    const d = ease((lt - 0.6) / 0.5), pulse = 1 + Math.sin(lt * 5) * 0.025;
+    x.save(); x.globalAlpha = a * d;
+    x.translate(80, y); x.scale(pulse, pulse);
+    x.shadowColor = "rgba(255,107,0,.55)"; x.shadowBlur = 50;
+    x.fillStyle = "#FF6B00"; roundRect(0, 0, 920, 150, 32); x.fill(); x.shadowBlur = 0;
+    x.font = "800 52px Montserrat"; x.fillStyle = "#fff"; x.textAlign = "center";
+    x.fillText(s.teacher ? "Register free  →" : "Book a free demo  →", 460, 95);
+    x.restore();
+    y += 260;
+    const d2 = ease((lt - 1.1) / 0.5);
+    x.save(); x.globalAlpha = a * d2; x.textAlign = "center";
+    const u = s.teacher ? "tutorservices.in/tutor-registration" : "tutorservices.in";
+    x.font = `800 ${fitSize(u, 800, 62, "Montserrat", 920)}px Montserrat`; x.fillStyle = "#00E5FF";
+    x.fillText(u, W / 2, y);
+    x.font = "600 50px Poppins"; x.fillStyle = "#fff"; x.fillText("☎ +91 70110 90796", W / 2, y + 90);
+    x.restore();
+  }
+  x.restore();
+}
+
+function progress(t) {
+  x.fillStyle = "rgba(255,255,255,.12)"; roundRect(80, H - 150, W - 160, 8, 4); x.fill();
+  const g = x.createLinearGradient(80, 0, W - 80, 0); g.addColorStop(0, GRAD[0]); g.addColorStop(.5, GRAD[1]); g.addColorStop(1, GRAD[2]);
+  x.fillStyle = g; roundRect(80, H - 150, (W - 160) * Math.min(t / total, 1), 8, 4); x.fill();
+}
+
+function frame(t) {
+  bg(t); header();
+  let acc = 0;
+  for (const s of scenes) { if (t < acc + s.t) { scene(s, t - acc); break; } acc += s.t; }
+  if (t >= total) scene(scenes[scenes.length - 1], scenes[scenes.length - 1].t - 0.4);
+  progress(t);
+}
+
+window.__state = "loading";
+(async () => {
+  await document.fonts.load("900 80px Montserrat"); await document.fonts.load("800 40px Montserrat");
+  await document.fonts.load("600 40px Poppins"); await document.fonts.load("500 26px Poppins");
+  await new Promise(r => logo.complete ? r() : (logo.onload = r, logo.onerror = r));
+  frame(0);
+  if (location.search.includes("still")) { const tt = parseFloat(new URLSearchParams(location.search).get("t") || "0"); frame(tt); window.__state = "done"; return; }
+  const stream = c.captureStream(FPS);
+  const types = ["video/mp4;codecs=avc1.640028", "video/mp4;codecs=avc1", "video/mp4", "video/webm;codecs=vp9"];
+  const mimeType = types.find(t => MediaRecorder.isTypeSupported(t));
+  window.__mime = mimeType;
+  const rec = new MediaRecorder(stream, {mimeType, videoBitsPerSecond: 9_000_000});
+  const chunks = []; rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+  rec.onstop = async () => {
+    const buf = new Uint8Array(await new Blob(chunks, {type: mimeType}).arrayBuffer());
+    let s = ""; for (let i = 0; i < buf.length; i += 0x8000) s += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
+    window.__b64 = btoa(s); window.__state = "done";
+  };
+  rec.start(500);
+  const t0 = performance.now();
+  const tick = () => {
+    const t = (performance.now() - t0) / 1000;
+    frame(t);
+    if (t < total + 0.6) requestAnimationFrame(tick); else rec.stop();
+  };
+  requestAnimationFrame(tick);
+  window.__state = "recording";
+})();
+</script></body></html>
