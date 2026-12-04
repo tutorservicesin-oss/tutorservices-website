@@ -65,6 +65,45 @@ Object.assign(VIDEOS, {
     {t: 4.5, cta: true, title: ["Want a tutor to", "*track progress?*"]}
   ]
 });
+Object.assign(VIDEOS, {
+  science: [
+    {t: 3.0, kicker: "STUDENTS & PARENTS", title: ["Science feels", "*hard?*"]},
+    {t: 6.0, kicker: "UNDERSTAND, DON'T MEMORISE", title: ["Try this:"], items: ["Draw the diagram first", "Explain it in your own words", "Link it to daily life"]},
+    {t: 4.5, cta: true, title: ["Get a patient", "*Science tutor.*"]}
+  ],
+  english: [
+    {t: 3.0, kicker: "ENGLISH EXAMS", title: ["Losing marks in", "*English?*"]},
+    {t: 6.0, kicker: "WRITE BETTER ANSWERS", title: ["3 quick fixes:"], items: ["Plan before you write", "Short, clear sentences", "Check spelling at the end"]},
+    {t: 4.5, cta: true, title: ["Get an", "*English tutor.*"]}
+  ],
+  ptm: [
+    {t: 3.2, kicker: "PARENT-TEACHER MEETING", title: ["Ask these", "*3 questions.*"]},
+    {t: 6.0, kicker: "AT THE NEXT PTM", title: ["Ask the teacher:"], items: ["Where is my child losing marks?", "Which topics need practice?", "What can we do at home?"]},
+    {t: 4.5, cta: true, title: ["Need extra help", "*at home?*"]}
+  ],
+  winter: [
+    {t: 3.0, kicker: "WINTER BREAK", title: ["Make the break", "*count.*"]},
+    {t: 2.8, kicker: "STEP 1", title: ["Fix one", "*weak subject.*"]},
+    {t: 2.8, kicker: "STEP 2", title: ["One sample paper", "*a week.*"]},
+    {t: 2.8, kicker: "STEP 3", title: ["Rest and", "*play too.*"]},
+    {t: 4.5, cta: true, title: ["Winter-break", "*classes.*"]}
+  ],
+  focus: [
+    {t: 3.0, kicker: "STUDY TIME", title: ["Can't", "*focus?*"]},
+    {t: 6.0, kicker: "FIX IT TONIGHT", title: ["Try this:"], items: ["Phone in another room", "40 min study, 10 min break", "Same desk, same time daily"]},
+    {t: 4.5, cta: true, title: ["Study smarter", "*with a tutor.*"]}
+  ],
+  tutorcheck: [
+    {t: 3.2, kicker: "FOR PARENTS", title: ["Is the tutor", "*working?*"]},
+    {t: 6.0, kicker: "LOOK FOR THESE SIGNS", title: ["Good signs:"], items: ["Marks and confidence going up", "Doubts cleared every week", "Regular progress updates"]},
+    {t: 4.5, cta: true, title: ["Not the right fit?", "*We'll find another.*"]}
+  ],
+  teachfromhome: [
+    {t: 3.0, kicker: "TUTORS & TEACHERS", title: ["Teach from", "*home?*"]},
+    {t: 6.0, kicker: "WITH TUTORSERVICES", title: ["You get:"], items: ["Online classes, your timings", "Students matched to your subjects", "Free registration"]},
+    {t: 4.8, cta: true, teacher: true, title: ["Register free", "*today.*"]}
+  ]
+});
 const name = location.hash.slice(1) || "signs";
 const scenes = VIDEOS[name];
 const total = scenes.reduce((a, s) => a + s.t, 0);

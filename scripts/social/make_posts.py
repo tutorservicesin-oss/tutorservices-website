@@ -194,15 +194,75 @@ STORIES = {
     "s10-3-cta": story("Free demo class", 'Try before you <span class="g">pay.</span>', "Not the right fit? We suggest another tutor.", "Call +91 70110 90796", "go"),
 }
 
+W4 = {
+    "14-science-understand": f"""<p class="kicker">Science help</p>
+<h1>Science: understand it, don&rsquo;t just <span class="g">memorise.</span></h1>
+{tick_list(["Draw the diagram first", "Explain the process in your own words", "Link it to something in daily life", "Practise numericals every week"])}
+<div class="cta">Get a Science tutor &rarr;</div>""",
+    "15-english-answers": """<p class="kicker">English writing</p>
+<h1>Better English answers in <span class="g">3 steps.</span></h1>
+<div class="steps">
+<div class="step"><span class="n">1</span><div><h3>Plan before you write</h3><p>Note 3 points in the margin. It takes one minute.</p></div></div>
+<div class="step"><span class="n">2</span><div><h3>Short, clear sentences</h3><p>Simple words, one idea per sentence. Examiners love clarity.</p></div></div>
+<div class="step"><span class="n">3</span><div><h3>Check and correct</h3><p>Save 2 minutes to fix spelling and grammar.</p></div></div>
+</div>
+<div class="cta">Get an English tutor &rarr;</div>""",
+    "16-ptm-questions": f"""<p class="kicker">Parent-teacher meeting</p>
+<h1>Ask these at the <span class="g">next PTM.</span></h1>
+{tick_list(["Where is my child losing marks?", "Which topics need more practice?", "How is class participation?", "What can we do at home to help?"])}
+<div class="cta">Save this for the PTM &#128204;</div>""",
+    "17-winter-break": """<p class="kicker">Winter break</p>
+<h1>Make the winter break <span class="g">count.</span></h1>
+<div class="steps">
+<div class="step"><span class="n">1</span><div><h3>Fix one weak subject</h3><p>One hour a day on the subject that worries you most.</p></div></div>
+<div class="step"><span class="n">2</span><div><h3>One sample paper a week</h3><p>Timed, at the table, then go through every mistake.</p></div></div>
+<div class="step"><span class="n">3</span><div><h3>Rest and play too</h3><p>A fresh mind learns faster after the break.</p></div></div>
+</div>
+<div class="cta">Book winter-break classes &rarr;</div>""",
+}
+
+STORIES2 = {
+    "s11-1-tip": story("Study tip", 'Colour-code your <span class="g">notes.</span>', "One colour for formulas, one for definitions. Revision gets faster.", "Try it tonight &#9989;", "reply"),
+    "s11-2-ask": story("Parents, tell us", 'Your child&rsquo;s favourite <span class="g">subject?</span>', "Maths &middot; Science &middot; English &middot; Art &middot; Other", REPLY, "reply"),
+    "s11-3-cta": story("Free demo class", 'Home or online. <span class="g">Your choice.</span>', "Verified tutors for Class 1&ndash;12.", "tutorservices.in &rarr;", "go"),
+    "s12-1-tip": story("English tip", 'Read aloud for <span class="g">10 minutes.</span>', "Every day. It builds vocabulary, fluency and confidence.", "Save this &#128204;", "reply"),
+    "s12-2-ask": story("Quick question", 'How does your child learn <span class="g">best?</span>', "Watching &middot; Reading &middot; Doing &middot; Talking it through", REPLY, "reply"),
+    "s12-3-cta": story("Need a tutor?", 'Tell us the class &amp; <span class="g">subject.</span>', "We shortlist a verified tutor and set up a free demo.", "Call +91 70110 90796", "go"),
+    "s13-1-tip": story("Memory tip", 'Revise within <span class="g">24 hours.</span>', "A quick look at today&rsquo;s lesson tonight makes it stick.", "Try it tonight &#9989;", "reply"),
+    "s13-2-ask": story("Parents, tell us", 'Biggest homework <span class="g">struggle?</span>', "Starting &middot; Focus &middot; Understanding &middot; Time", REPLY, "reply"),
+    "s13-3-cta": story("For teachers &amp; tutors", 'Get student enquiries <span class="g">near you.</span>', "Home, online or group classes. Your own timings.", "Register free &rarr;", "go"),
+    "s14-1-tip": story("Maths tip", 'Formulas on a <span class="g">sticky note.</span>', "Stick it near the desk. You&rsquo;ll read it 20 times a day without trying.", "Save this &#128204;", "reply"),
+    "s14-2-ask": story("Parents, tell us", 'Do you help with <span class="g">homework?</span>', "Every day &middot; Sometimes &middot; Rarely", REPLY, "reply"),
+    "s14-3-cta": story("Home &amp; online tuition", 'The right tutor, <span class="g">matched for you.</span>', "Free demo class before you pay anything.", "tutorservices.in &rarr;", "go"),
+    "s15-1-tip": story("Study tip", 'Split big chapters into <span class="g">3 parts.</span>', "Finish one part a day. Big chapters stop feeling scary.", "Try it tonight &#9989;", "reply"),
+    "s15-2-ask": story("Quick question", 'Bedtime on school <span class="g">nights?</span>', "Before 10 &middot; 10&ndash;11 PM &middot; After 11", REPLY, "reply"),
+    "s15-3-cta": story("Board exams coming", 'Need a <span class="g">revision tutor?</span>', "Home or online. Plan, practice papers and doubt-clearing.", "tutorservices.in &rarr;", "go"),
+    "s16-1-tip": story("Parent tip", 'Ask &ldquo;what did you <span class="g">learn today?</span>&rdquo;', "Not &ldquo;how was school?&rdquo; You&rsquo;ll get a real answer.", "Try it tonight &#9989;", "reply"),
+    "s16-2-ask": story("Quick question", 'Which class is your child <span class="g">in?</span>', "Class 1&ndash;5 &middot; 6&ndash;8 &middot; 9&ndash;10 &middot; 11&ndash;12", REPLY, "reply"),
+    "s16-3-cta": story("Tutors wanted", 'Teach with <span class="g">TutorServices.</span>', "Genuine enquiries matched to your subjects and area.", "Register free &rarr;", "go"),
+    "s17-1-tip": story("Exam tip", 'Start with <span class="g">last year&rsquo;s paper.</span>', "Past papers show what the exam really asks.", "Save this &#128204;", "reply"),
+    "s17-2-ask": story("Parents, tell us", 'Online classes for your <span class="g">child?</span>', "Yes, love them &middot; Not sure &middot; Prefer home tuition", REPLY, "reply"),
+    "s17-3-cta": story("Free demo class", 'Try before you <span class="g">pay.</span>', "Not the right fit? We suggest another tutor.", "Call +91 70110 90796", "go"),
+    "s18-1-tip": story("Parent tip", 'Praise effort, not just <span class="g">marks.</span>', "It raises a child who keeps trying when it gets hard.", "Share with a parent &#128172;", "reply"),
+    "s18-2-ask": story("Teachers, tell us", 'Which subject do you <span class="g">teach?</span>', "Maths &middot; Science &middot; English &middot; Languages &middot; Other", REPLY, "reply"),
+    "s18-3-cta": story("For teachers &amp; tutors", 'More students, <span class="g">your timings.</span>', "Home, online or group classes.", "Register free &rarr;", "go"),
+    "s19-1-tip": story("Winter break tip", 'One hour a day keeps the <span class="g">rhythm.</span>', "A short daily habit beats a long cram after the holidays.", "Save this &#128204;", "reply"),
+    "s19-2-ask": story("Parents, tell us", 'Winter break <span class="g">plans?</span>', "Revision &middot; Travel &middot; Hobby class &middot; Rest", REPLY, "reply"),
+    "s19-3-cta": story("Winter break classes", 'Catch up while school&rsquo;s <span class="g">out.</span>', "Home or online tutors, flexible timings.", "tutorservices.in &rarr;", "go"),
+    "s20-1-tip": story("Sunday tip", 'Pack the bag the <span class="g">night before.</span>', "Check the timetable on Sunday night. Calmer Monday mornings.", "Try it tonight &#9989;", "reply"),
+    "s20-2-ask": story("You choose", 'What should we cover <span class="g">next week?</span>', "Send us a topic you want tips on.", REPLY, "reply"),
+    "s20-3-cta": story("Home &amp; online tuition", 'Free demo class. <span class="g">Verified tutors.</span>', "Class 1&ndash;12 &middot; CBSE, ICSE &amp; State boards", "tutorservices.in &rarr;", "go"),
+}
+
 mode = sys.argv[3] if len(sys.argv) > 3 else "w1"
-if mode == "stories":
+if mode in ("stories", "stories2"):
     head = HEAD.replace("</head>", STORY_CSS + "</head>")
-    for name, body in STORIES.items():
+    for name, body in (STORIES if mode == "stories" else STORIES2).items():
         (out / f"{name}.html").write_text(head + body + FOOT, encoding="utf-8")
         print(out / f"{name}.html")
     sys.exit(0)
 
-posts = {"w1": W1, "w2": W2, "w3": W3}[mode]
+posts = {"w1": W1, "w2": W2, "w3": W3, "w4": W4}[mode]
 
 for name, body in posts.items():
     (out / f"{name}.html").write_text(HEAD + body + FOOT, encoding="utf-8")
