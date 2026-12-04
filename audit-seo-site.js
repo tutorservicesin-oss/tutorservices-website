@@ -3,7 +3,7 @@ const path = require('path');
 
 const root = __dirname;
 const siteOrigin = 'https://www.tutorservices.in';
-const ignoredDirectories = new Set(['.git', 'vendor']);
+const ignoredDirectories = new Set(['.git', 'vendor', 'scripts', 'node_modules']);
 const ignoredHtml = new Set(['google4e98645dcf787467.html', 'how-to-find-home-tutor-near-me-safely.html', 'online-tuition-across-india-student-guide.html']);
 
 function collectHtml(directory) {

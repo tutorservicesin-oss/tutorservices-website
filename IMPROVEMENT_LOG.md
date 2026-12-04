@@ -24,3 +24,8 @@
 - Rotate the leaked OpenAI key and update the GitHub secret OPENAI_API_KEY (daily blog bot has been failing since 2026-10-27).
 - Confirm homepage stats (5000+ students, 1000+ tutors, 50+ cities, 98% satisfaction) or provide real figures.
 - Real parent testimonials (with permission) to replace or support existing ones.
+
+## 2026-12-04
+- Fixed the SEO audit baseline: the new internal tool page `scripts/social/video.html` (social video recorder, not a site page) made `audit-seo-site.js` report 5 errors and `validate-topic-clusters.js` report an orphan page. Both scripts now skip the `scripts/` (and `node_modules`) directories. Result: SEO audit passes (0 errors, 0 warnings, 192 pages); topic clusters valid. Other validators unchanged.
+- Files: `audit-seo-site.js`, `validate-topic-clusters.js`, `comprehensive-seo-qa-report.md` (regenerated), `IMPROVEMENT_LOG.md`.
+- Suggestion: add `scripts/` to a `.vercelignore` if the social tools should not be publicly served (needs owner decision).
