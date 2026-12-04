@@ -26,6 +26,7 @@ const pages = fs.readdirSync(root).filter((fileName) => fileName.endsWith('.html
 for (const fileName of pages) {
   const html = fs.readFileSync(path.join(root, fileName), 'utf8');
   if (!html.includes('style.min.css?v=20260721-neon3')) errors.push(`${fileName}: missing versioned neon stylesheet`);
+  if (!html.includes('/luxe.css') || !html.includes('/luxe.js')) errors.push(`${fileName}: missing royal theme (luxe.css / luxe.js)`);
 }
 
 if (errors.length) {
@@ -33,4 +34,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Theme validation passed: ${Object.keys(requiredTokens).length} required tokens, ${pages.length} pages, and zero legacy palette values.`);
+console.log(`Theme validation passed: ${Object.keys(requiredTokens).length} required tokens, ${pages.length} pages with the royal theme, and zero legacy palette values.`);
