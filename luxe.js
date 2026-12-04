@@ -1,6 +1,6 @@
 /* TutorServices "Royal" motion layer. No dependencies.
-   Reveals, kinetic headings, gold-dust hero canvas, tilt + glare cards,
-   magnetic buttons, cursor, scroll progress, parallax.
+   Reveals, rising headings, faint gold-dust hero canvas, soft card light,
+   scroll progress, parallax.
    Everything is skipped under prefers-reduced-motion. */
 (() => {
   window.__lx = true;
@@ -31,8 +31,23 @@
   $$(".hero-request-card, .stat-card, .cta-panel, .ai-summary-box").forEach(el => el.classList.add("lx-frame"));
 
   /* ---------- ornaments under section headings ---------- */
-  const ORN = '<svg class="lx-ornament" viewBox="0 0 180 22" aria-hidden="true"><path d="M2 11 H70"/><path d="M178 11 H110"/><path d="M70 11 C78 2, 84 2, 90 11 C96 20, 102 20, 110 11"/><path d="M70 11 C78 20, 84 20, 90 11 C96 2, 102 2, 110 11"/><circle cx="90" cy="11" r="7"/><rect class="lx-gem" x="86.5" y="7.5" width="7" height="7"/></svg>';
+  const ORN = '<svg class="lx-ornament" viewBox="0 0 180 22" aria-hidden="true"><path d="M62 11 H118"/></svg>';
   $$(".section-title h2").forEach(h => h.insertAdjacentHTML("afterend", ORN));
+
+  /* ---------- editorial roman numerals behind section titles ---------- */
+  const ROMAN = ["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX"];
+  let rn = 0;
+  $$(".section-title").forEach(t => {
+    if (t.closest(".hero-section, .page-hero, .article-hero, .modal") || !t.querySelector("h2") || rn >= ROMAN.length) return;
+    t.setAttribute("data-lx-num", ROMAN[rn++]);
+  });
+
+  /* ---------- footer wordmark + hero scroll cue ---------- */
+  const foot = document.querySelector(".site-footer");
+  let wm = null;
+  if (foot) { wm = document.createElement("div"); wm.className = "lx-wordmark"; wm.setAttribute("aria-hidden", "true"); wm.textContent = "TutorServices"; foot.appendChild(wm); }
+  const hv = document.querySelector(".hero-v2");
+  if (hv && !reduce) { const cue = document.createElement("span"); cue.className = "lx-scrollcue"; cue.setAttribute("aria-hidden", "true"); hv.appendChild(cue); }
 
   if (reduce) { doc.classList.remove("lx-js"); onScroll(); return; }
 
@@ -86,6 +101,7 @@
   const io = new IntersectionObserver((ents) => ents.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
   }), { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  if (wm) { if (wm.getBoundingClientRect().top < fold) wm.classList.add("is-in"); else targets.push(wm); }
   targets.forEach(t => io.observe(t));
   // never leave anything hidden: reveal all after a generous delay if IO misbehaves
   setTimeout(() => targets.forEach(t => { if (t.getBoundingClientRect().top < innerHeight) t.classList.add("is-in"); }), 4000);
@@ -153,53 +169,15 @@
     raf(tick);
   });
 
-  /* ---------- cards: 3D tilt + glare ---------- */
+  /* ---------- cards: soft light that follows the pointer (no tilt) ---------- */
   if (fine) {
-    $$(".feature-card, .service-card, .course-card, .step-card, .audience-panel, .blog-card, .cluster-card, .hero-request-card").forEach(card => {
-      let r = null, pending = null;
-      card.addEventListener("pointerenter", () => { r = card.getBoundingClientRect(); });
+    $$(".feature-card, .service-card, .course-card, .step-card, .audience-panel, .blog-card, .cluster-card").forEach(card => {
       card.addEventListener("pointermove", e => {
-        if (!r) r = card.getBoundingClientRect();
-        pending = e; if (card.__lxq) return; card.__lxq = true;
-        raf(() => {
-          card.__lxq = false; const x = (pending.clientX - r.left) / r.width, y = (pending.clientY - r.top) / r.height;
-          const k = card.classList.contains("hero-request-card") ? 2 : 4;
-          card.style.transform = `perspective(900px) rotateX(${(0.5 - y) * k}deg) rotateY(${(x - 0.5) * k}deg) translateY(-6px)`;
-          card.style.setProperty("--mx", (x * 100).toFixed(1) + "%"); card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
-        });
-      });
-      card.addEventListener("pointerleave", () => { card.style.transform = ""; r = null; });
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+        card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+      }, { passive: true });
     });
-
-    /* magnetic buttons */
-    $$(".btn-brand, .btn-outline-brand, .theme-toggle").forEach(b => {
-      b.addEventListener("pointermove", e => {
-        const r = b.getBoundingClientRect(), x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
-        b.style.transform = `translate(${x * 0.1}px, ${y * 0.15}px)`;
-      });
-      b.addEventListener("pointerleave", () => { b.style.transform = ""; });
-    });
-
-    /* cursor */
-    const ring = document.createElement("div"), dot = document.createElement("div");
-    ring.className = "lx-cursor"; dot.className = "lx-cursor-dot";
-    ring.setAttribute("aria-hidden", "true"); dot.setAttribute("aria-hidden", "true");
-    document.body.append(ring, dot);
-    let tx = innerWidth / 2, ty = innerHeight / 2, cx = tx, cy = ty, moving = false;
-    addEventListener("pointermove", e => {
-      tx = e.clientX; ty = e.clientY; dot.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
-      if (!moving) { moving = true; raf(follow); }
-    }, { passive: true });
-    function follow() {
-      cx += (tx - cx) * 0.16; cy += (ty - cy) * 0.16;
-      ring.style.transform = `translate3d(${cx}px, ${cy}px, 0)`;
-      if (Math.abs(tx - cx) + Math.abs(ty - cy) > 0.3) raf(follow); else moving = false;
-    }
-    document.addEventListener("pointerover", e => { ring.classList.toggle("is-hover", !!e.target.closest("a, button, .btn, input, select, textarea, .feature-card, .service-card, .course-card, .blog-card")); });
-    addEventListener("pointerdown", () => ring.classList.add("is-down"));
-    addEventListener("pointerup", () => ring.classList.remove("is-down"));
-    document.addEventListener("pointerleave", () => { ring.style.opacity = dot.style.opacity = 0; });
-    document.addEventListener("pointerenter", () => { ring.style.opacity = dot.style.opacity = 1; });
   }
 
   onScroll();
