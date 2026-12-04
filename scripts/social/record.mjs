@@ -30,8 +30,9 @@ await send("Emulation.setDeviceMetricsOverride", { width: 1080, height: 1920, de
 const url = pathToFileURL(html).href + (stillT ? `?still&t=${stillT}` : "") + "#" + name;
 await send("Page.navigate", { url });
 const start = Date.now();
-while ((await ev("window.__state")) !== "done") {
-  if (Date.now() - start > 120000) { console.error("timeout, state", await ev("window.__state")); chrome.kill(); process.exit(1); }
+let st; while ((st = await ev("window.__state")) !== "done") {
+  if (st === "error") { console.error("page error", await ev("window.__err")); chrome.kill(); process.exit(1); }
+  if (Date.now() - start > 400000) { console.error("timeout, state", await ev("window.__state")); chrome.kill(); process.exit(1); }
   await sleep(500);
 }
 if (stillT) {
@@ -42,7 +43,7 @@ if (stillT) {
   let b64 = "";
   for (let i = 0; i < len; i += 4_000_000) b64 += await ev(`window.__b64.slice(${i}, ${i + 4_000_000})`);
   writeFileSync(out, Buffer.from(b64, "base64"));
-  console.log("mime", await ev("window.__mime"));
+  console.log("mime", await ev("window.__mime"), JSON.stringify(await ev("window.__info")), await ev("window.__err"));
 }
 console.log("wrote", out);
 ws.close(); chrome.kill(); process.exit(0);

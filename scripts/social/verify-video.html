@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><body><video id="v" muted playsinline></video><canvas id="c" width="54" height="96"></canvas><script>
+window.__state="loading"; setTimeout(()=>{if(window.__state!=="done"){window.__err="stuck at "+window.__step+" rs="+document.getElementById("v").readyState+" err="+(document.getElementById("v").error&&document.getElementById("v").error.message);window.__state="error";}},60000);
+(async()=>{try{
+const f=location.hash.slice(1), v=document.getElementById("v"), g=document.getElementById("c").getContext("2d",{willReadFrequently:true});
+v.preload="auto"; window.__step="load"; v.src=f; await new Promise((r,j)=>{v.onloadeddata=r; v.onerror=()=>j("video error "+(v.error&&v.error.code));});
+const out={dur:v.duration,w:v.videoWidth,h:v.videoHeight,frozen:[],diffs:[]};
+let prev=null, run=0, maxRun=0;
+for(let t=0.1;t<v.duration-0.05;t+=1/15){ v.currentTime=t; await new Promise(r=>v.onseeked=r); g.drawImage(v,0,0,54,96); const d=g.getImageData(0,0,54,96).data;
+  if(prev){let s=0;for(let i=0;i<d.length;i+=4)s+=Math.abs(d[i]-prev[i])+Math.abs(d[i+1]-prev[i+1]);const m=s/(54*96); out.diffs.push(+m.toFixed(2)); if(m<0.05){run++; maxRun=Math.max(maxRun,run);} else run=0;}
+  prev=d; }
+out.maxStillRunSec=+(maxRun/15).toFixed(2); out.minDiff=Math.min(...out.diffs); delete out.diffs;
+window.__step="audio"; const ab=await (await fetch(f)).arrayBuffer(); const ac=new AudioContext(); const buf=await ac.decodeAudioData(ab); const ch=buf.getChannelData(0); let pk=0,rms=0; for(let i=0;i<ch.length;i++){pk=Math.max(pk,Math.abs(ch[i]));rms+=ch[i]*ch[i];}
+out.audio={dur:buf.duration,sr:buf.sampleRate,peak:+pk.toFixed(3),rms:+Math.sqrt(rms/ch.length).toFixed(3)};
+window.__b64=btoa(JSON.stringify(out)); window.__mime="json"; window.__state="done";
+}catch(e){window.__err=String(e);window.__state="error";}})();
+</script></body></html>
