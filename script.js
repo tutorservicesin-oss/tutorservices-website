@@ -505,4 +505,80 @@ function formatInquiryMessage(details) {
   lines.push("", "Note: If a resume was selected, this static website can include the file name only. Ask the tutor to email the resume as an attachment.");
 
   return lines.join("\n");
-}
+};
+/* ---- Form helpers: accept +91 / spaces / leading 0 in phone numbers, explain what is missing, wire the newsletter box ---- */
+(function () {
+  if (window.__tsForms) return; window.__tsForms = true;
+  function cleanPhone(v) {
+    var d = String(v || "").replace(/\D/g, "");
+    if (d.length === 12 && d.indexOf("91") === 0) d = d.slice(2);
+    else if (d.length === 11 && d.charAt(0) === "0") d = d.slice(1);
+    return d;
+  }
+  function isPhone(el) { return /^(phone|mobile)$/.test(el.name) || el.type === "tel" || el.getAttribute("pattern") === "[0-9]{10}"; }
+  function label(el) {
+    var id = el.id && document.querySelector('label[for="' + el.id + '"]');
+    var t = (id && id.textContent) || el.getAttribute("aria-label") || el.placeholder || el.name || "this field";
+    return t.replace(/\s+/g, " ").trim();
+  }
+  function hint(el) {
+    if (isPhone(el)) return "Enter a 10-digit mobile number";
+    if (el.type === "email") return "Enter a valid email address";
+    return el.tagName === "SELECT" ? "Please choose an option" : "Please fill this in";
+  }
+  function note(el, msg) {
+    var n = el.parentElement && el.parentElement.querySelector(".ts-field-error");
+    if (!msg) { if (n) n.remove(); el.removeAttribute("aria-invalid"); return; }
+    if (!n) { n = document.createElement("div"); n.className = "ts-field-error"; n.setAttribute("role", "alert"); el.insertAdjacentElement("afterend", n); }
+    n.textContent = msg; el.setAttribute("aria-invalid", "true");
+  }
+  var st = document.createElement("style");
+  st.textContent = ".ts-field-error{color:#ff6b6b;font-size:.82rem;font-weight:600;margin:.3rem 0 .2rem;text-align:left}" +
+    "form [aria-invalid=true]{border-color:#ff6b6b!important;box-shadow:0 0 0 3px rgba(255,107,107,.18)!important}";
+  (document.head || document.documentElement).appendChild(st);
+
+  // runs before each form's own submit handler (capture phase on document)
+  document.addEventListener("submit", function (e) {
+    var form = e.target;
+    if (!form || !form.classList || !form.classList.contains("needs-validation")) return;
+    Array.prototype.forEach.call(form.querySelectorAll('input[name="phone"], input[name="mobile"], input[type="tel"], input[pattern="[0-9]{10}"]'), function (p) {
+      if (p.value) p.value = cleanPhone(p.value);
+    });
+    var bad = Array.prototype.filter.call(form.elements, function (el) { return el.willValidate && !el.checkValidity(); });
+    Array.prototype.forEach.call(form.elements, function (el) { if (el.willValidate) note(el, null); });
+    if (bad.length) {
+      bad.forEach(function (el) { note(el, hint(el)); });
+      bad[0].focus({ preventScroll: true });
+      bad[0].scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+  }, true);
+  document.addEventListener("input", function (e) {
+    var el = e.target;
+    if (el && el.getAttribute && el.getAttribute("aria-invalid") === "true") {
+      if (isPhone(el)) { if (cleanPhone(el.value).length === 10) note(el, null); }
+      else if (el.checkValidity()) note(el, null);
+    }
+  }, true);
+
+  // newsletter signup box (footer): send to the same inbox
+  document.addEventListener("submit", function (e) {
+    var form = e.target;
+    if (!form || !form.classList || !form.classList.contains("newsletter-form")) return;
+    e.preventDefault();
+    var input = form.querySelector('input[type="email"]');
+    var btn = form.querySelector('[type="submit"]');
+    if (!input || !input.value || !input.checkValidity()) { if (input) { note(input, "Enter a valid email address"); input.focus(); } return; }
+    note(input, null);
+    if (btn) btn.disabled = true;
+    fetch("https://formsubmit.co/ajax/tutorservices.in@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ _subject: "Newsletter signup - " + input.value, _template: "table", _captcha: "false", email: input.value, page_url: location.href })
+    }).then(function (r) { if (!r.ok) throw new Error("failed"); return r.json(); }).then(function () {
+      form.innerHTML = '<p class="ts-news-ok" role="status" style="margin:0;font-weight:600">Thank you! You are subscribed.</p>';
+    }).catch(function () {
+      if (btn) btn.disabled = false;
+      note(input, "Could not subscribe right now. Please WhatsApp us on +91 70110 90796.");
+    });
+  }, true);
+})();
