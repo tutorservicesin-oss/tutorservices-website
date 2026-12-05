@@ -29,3 +29,8 @@
 - Fixed the SEO audit baseline: the new internal tool page `scripts/social/video.html` (social video recorder, not a site page) made `audit-seo-site.js` report 5 errors and `validate-topic-clusters.js` report an orphan page. Both scripts now skip the `scripts/` (and `node_modules`) directories. Result: SEO audit passes (0 errors, 0 warnings, 192 pages); topic clusters valid. Other validators unchanged.
 - Files: `audit-seo-site.js`, `validate-topic-clusters.js`, `comprehensive-seo-qa-report.md` (regenerated), `IMPROVEMENT_LOG.md`.
 - Suggestion: add `scripts/` to a `.vercelignore` if the social tools should not be publicly served (needs owner decision).
+
+## 2026-12-05
+- Fixed `audit-urls.js` tooling: it now recurses into subfolders (same ignore list as `audit-seo-site.js`, plus the two intentionally redirected blog slugs) so `/subjects`, `/classes`, `/boards`, `/cities`, `/languages`, `/competitive-exams` routes resolve. Removed ~395 false "unresolved internal route" errors and the false sitemap/canonical mismatch. Result: URL audit now passes (192 pages, 5478 internal links). Other checks unchanged (SEO audit 0 errors; topic clusters valid).
+- Files: `audit-urls.js`, `url-audit-report.md` (regenerated), `IMPROVEMENT_LOG.md`.
+- Remaining pre-existing: validate-trust-signals and validate-ai-content failures on ~139 pages (generator marker issue noted above).

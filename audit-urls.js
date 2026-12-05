@@ -3,14 +3,27 @@ const path = require('path');
 
 const root = __dirname;
 const siteUrl = 'https://www.tutorservices.in';
-const excludedFiles = new Set(['google4e98645dcf787467.html']);
-const htmlFiles = fs.readdirSync(root)
-  .filter((fileName) => fileName.endsWith('.html') && !excludedFiles.has(fileName))
-  .sort();
+const excludedFiles = new Set(['google4e98645dcf787467.html', 'how-to-find-home-tutor-near-me-safely.html', 'online-tuition-across-india-student-guide.html']);
+const ignoredDirectories = new Set(['.git', 'vendor', 'scripts', 'node_modules']);
+
+function collectHtml(directory) {
+  const files = [];
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    if (ignoredDirectories.has(entry.name)) continue;
+    const absolute = path.join(directory, entry.name);
+    if (entry.isDirectory()) files.push(...collectHtml(absolute));
+    else if (entry.name.endsWith('.html') && !excludedFiles.has(entry.name)) {
+      files.push(path.relative(root, absolute).replace(/\\/g, '/'));
+    }
+  }
+  return files;
+}
+
+const htmlFiles = collectHtml(root).sort();
 
 const routeMap = Object.fromEntries(htmlFiles.map((fileName) => [
   fileName,
-  fileName === 'index.html' ? '/' : `/${path.basename(fileName, '.html').toLowerCase()}`
+  fileName === 'index.html' ? '/' : `/${fileName.slice(0, -5).toLowerCase()}`
 ]));
 const validRoutes = new Set(Object.values(routeMap));
 const errors = [];
