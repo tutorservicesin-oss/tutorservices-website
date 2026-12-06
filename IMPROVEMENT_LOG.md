@@ -34,3 +34,9 @@
 - Fixed `audit-urls.js` tooling: it now recurses into subfolders (same ignore list as `audit-seo-site.js`, plus the two intentionally redirected blog slugs) so `/subjects`, `/classes`, `/boards`, `/cities`, `/languages`, `/competitive-exams` routes resolve. Removed ~395 false "unresolved internal route" errors and the false sitemap/canonical mismatch. Result: URL audit now passes (192 pages, 5478 internal links). Other checks unchanged (SEO audit 0 errors; topic clusters valid).
 - Files: `audit-urls.js`, `url-audit-report.md` (regenerated), `IMPROVEMENT_LOG.md`.
 - Remaining pre-existing: validate-trust-signals and validate-ai-content failures on ~139 pages (generator marker issue noted above).
+
+## 2026-12-06
+- SEO: shortened the `<title>` of 9 pages that were over 65 characters (7 templated blog pages: dropped ": A Practical TutorServices Guide" for " | TutorServices"; 2 Noida sector pages: "| Find Tutors with TutorServices" -> "| TutorServices"). H1s unchanged.
+- Files: the 9 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters, URL audit pass; trust/AI validators unchanged (pre-existing failures).
+- Finding: all 8 main hub pages already have FAQPage schema.
