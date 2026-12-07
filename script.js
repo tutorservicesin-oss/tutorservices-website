@@ -570,11 +570,11 @@ function formatInquiryMessage(details) {
     if (!input || !input.value || !input.checkValidity()) { if (input) { note(input, "Enter a valid email address"); input.focus(); } return; }
     note(input, null);
     if (btn) btn.disabled = true;
-    fetch("https://formsubmit.co/ajax/tutorservices.in@gmail.com", {
+    window.tsSendWeb3({ subject: "Newsletter signup - " + input.value, email: input.value, page_url: location.href }).catch(function () { return fetch("https://formsubmit.co/ajax/tutorservices.in@gmail.com", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({ _subject: "Newsletter signup - " + input.value, _template: "table", _captcha: "false", email: input.value, page_url: location.href })
-    }).then(function (r) { if (!r.ok) throw new Error("failed"); return r.json(); }).then(function () {
+    }).then(function (r) { if (!r.ok) throw new Error("failed"); return r.json(); }); }).then(function () {
       form.innerHTML = '<p class="ts-news-ok" role="status" style="margin:0;font-weight:600">Thank you! You are subscribed.</p>';
     }).catch(function () {
       if (btn) btn.disabled = false;
@@ -614,4 +614,35 @@ function formatInquiryMessage(details) {
       });
     });
   }).observe(document.documentElement, { childList: true, subtree: true });
+})();;
+/* ---- Enquiry delivery: Web3Forms first, FormSubmit as backup (WhatsApp button appears if both fail) ---- */
+(function () {
+  if (window.__tsWeb3) return; window.__tsWeb3 = true;
+  var KEY = "43a6d1c7-e4a6-4639-8786-302dfb8e59d3";
+  window.tsSendWeb3 = function (data) {
+    var payload = { access_key: KEY, from_name: "TutorServices Website" };
+    for (var k in data) if (Object.prototype.hasOwnProperty.call(data, k)) payload[k] = data[k];
+    return fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) {
+      if (!r.ok || j.success === false) throw new Error((j && j.message) || "Web3Forms failed");
+      return j;
+    }); });
+  };
+  var original = window.sendInquiryAutomatically;
+  if (typeof original !== "function") return;
+  window.sendInquiryAutomatically = function (pkg) {
+    var data = {
+      subject: pkg.subject,
+      inquiry_type: pkg.details.inquiryType,
+      submitted_at: pkg.details.submittedAt,
+      page: pkg.details.page,
+      page_url: pkg.details.url
+    };
+    (pkg.details.fields || []).forEach(function (f) { data[f.label] = f.value; });
+    data.full_message = pkg.body;
+    return window.tsSendWeb3(data).catch(function () { return original(pkg); });
+  };
 })();
