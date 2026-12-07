@@ -40,3 +40,9 @@
 - Files: the 9 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - Result: SEO audit 0 errors/0 warnings; topic clusters, URL audit pass; trust/AI validators unchanged (pre-existing failures).
 - Finding: all 8 main hub pages already have FAQPage schema.
+
+## 2026-12-07
+- Rewrote the templated blog article `affordable-home-tuition-parent-guide.html` into a genuinely useful budget guide ("Affordable Home Tuition: How to Keep Costs Sensible"): quick answer, what affects tuition cost, ways to save without lowering quality, a 6-step choosing routine, a home/online/group/one-to-one comparison table, mistakes to avoid and 8 new FAQs (HTML + FAQPage schema). No prices or fee figures invented; links to existing fee guides. Updated title, meta, schema, keywords, review date and the matching card in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing).
+- Files: `affordable-home-tuition-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 95 other pages still carry the template text.
