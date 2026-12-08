@@ -46,3 +46,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing).
 - Files: `affordable-home-tuition-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 95 other pages still carry the template text.
+
+## 2026-12-08
+- Rewrote the templated blog article `how-to-choose-class-10-maths-tutor.html` into a genuinely helpful parent guide ("How to Choose a Class 10 Maths Tutor: Parent Guide"): quick answer, what to look for, questions to ask, a 6-step choosing routine, home/online/one-to-one/group comparison table, demo-class advice, mistakes to avoid, links to class, subject and board hubs, and 9 new FAQs (HTML + FAQPage schema). No prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content failures for this page drop from 5 to 2 (answer guide, concise definition); trust-signals unchanged.
+- Files: `how-to-choose-class-10-maths-tutor.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 94 other pages still carry the template text.
