@@ -56,6 +56,19 @@ git push origin main
 - Pushes use the repo's saved owner login. If pushing fails in Cowork, leave the changes committed and ask the owner to publish from Claude Code.
 - End commit messages with: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
 
+## Automations that change the site on their own
+
+- **Daily Claude cloud routine** ("TutorServices daily website improvement", 6:00 AM IST). It makes small improvements and pushes straight to `main`; the owner chose this on 2 Dec 2026. Its changes are logged in `IMPROVEMENT_LOG.md`. This is why you always pull before pushing.
+- **Old OpenAI blog bot.** A Vercel cron (`/api/trigger-daily-blogs`) starts the GitHub Action `.github/workflows/daily-blogs.yml`, which writes blogs with OpenAI and commits and pushes them without approval. It has not published since 27 Oct 2026, because its OpenAI key was leaked and must be replaced. Do not restart or rely on it without asking the owner.
+
+## Old copy: do not use
+
+There is an outdated copy at `C:\Users\Meenakshi Sharma\OneDrive\Documents\tutorservices.in`, frozen around 3 Oct 2026 and with a broken `.git` folder. Always work in `...\Documents\New project\tutorservices.in`.
+
+## Old reports
+
+`crawlability-audit-report.md`, `url-audit-report.md`, `seo-discoverability-report.md`, `phase-2-*` and similar reports are old snapshots with outdated page counts. For current numbers, run `node audit-urls.js` and `node audit-seo-site.js`: on 5 Dec 2026 they reported 192 pages, 5,478 internal links and 0 problems.
+
 ## Useful files
 
 - `marketing/backlink-kit.md`: business details to copy exactly onto every site, a list of free listings, and Quora answer ideas.
