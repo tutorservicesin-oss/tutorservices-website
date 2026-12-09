@@ -52,3 +52,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content failures for this page drop from 5 to 2 (answer guide, concise definition); trust-signals unchanged.
 - Files: `how-to-choose-class-10-maths-tutor.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 94 other pages still carry the template text.
+
+## 2026-12-09
+- Rewrote the templated blog article `cbse-vs-icse-tuition.html` into a genuinely helpful parent guide ("CBSE vs ICSE Tuition: How to Choose the Right Support"): quick answer, how tuition focus differs by board, questions to ask a tutor, a 6-step choosing routine, CBSE/ICSE comparison table, advice for board changes, mistakes to avoid, links to the CBSE, ICSE and state-board hubs, and 9 new FAQs (HTML + FAQPage schema). No prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged; validate-ai-content failures for this page reduced.
+- Files: `cbse-vs-icse-tuition.html`, `blog.html`, `IMPROVEMENT_LOG.md`.
+- About 93 other pages still carry the template text.
