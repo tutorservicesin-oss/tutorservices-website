@@ -58,3 +58,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged; validate-ai-content failures for this page reduced.
 - Files: `cbse-vs-icse-tuition.html`, `blog.html`, `IMPROVEMENT_LOG.md`.
 - About 93 other pages still carry the template text.
+
+## 2026-12-10
+- Rewrote the templated blog article `verified-tutors-build-parent-confidence.html` into a genuinely helpful, honest trust guide ("Verified Tutors: What the Label Means and What to Ask"): quick answer, what a profile review covers, what "verified" does not mean (no police-check or marks claim), a 6-step routine, parent question table, home tuition safety, mistakes to avoid and 8 new FAQs (HTML + FAQPage schema). All claims are taken from the existing `/how-we-verify-tutors` page; no numbers, results or credentials invented. Updated title, meta, schema, keywords, dates and the matching card in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing marker issue).
+- Files: `verified-tutors-build-parent-confidence.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 92 other pages still carry the template text.
