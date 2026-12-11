@@ -64,3 +64,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing marker issue).
 - Files: `verified-tutors-build-parent-confidence.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 92 other pages still carry the template text.
+
+## 2026-12-11
+- Rewrote the templated blog article `choose-tuition-mode-home-online-group.html` into a genuinely helpful parent guide ("Home, Online or Group Tuition: How to Choose the Right Mode"): quick answer, what each mode is good at, questions about the child, a 6-step decision routine, home/online/group/one-to-one comparison table, mistakes to avoid, links to existing comparison and setup guides, and 8 new FAQs (HTML + FAQPage schema). No prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing marker issue).
+- Files: `choose-tuition-mode-home-online-group.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 91 other pages still carry the template text.
