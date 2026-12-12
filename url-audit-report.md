@@ -1,11 +1,11 @@
 # URL Audit Report
 
-Generated: 2026-12-11
+Generated: 2026-12-12
 
 ## Summary
 
 - Public pages audited: 192
-- Internal links audited: 5535
+- Internal links audited: 5541
 - Unique canonical URLs: 192
 - Broken internal routes: 0
 - Duplicate canonicals: 0

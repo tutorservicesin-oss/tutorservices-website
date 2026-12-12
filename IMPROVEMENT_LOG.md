@@ -70,3 +70,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures; trust-signals unchanged (pre-existing marker issue).
 - Files: `choose-tuition-mode-home-online-group.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 91 other pages still carry the template text.
+
+## 2026-12-12
+- Rewrote the templated blog article `demo-class-for-tuition-tutor-fit-guide.html` into a genuinely helpful parent guide ("Demo Class for Tuition: What to Watch and Ask"): quick answer, what a demo class is for, how to prepare, what to observe, questions to ask afterwards, a "what you noticed / next step" table, mistakes to avoid, links to related guides, and 10 new FAQs (HTML + FAQPage schema). The free-demo mention comes from the existing Request a Tutor page; no prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals / AI-content validators unchanged for this page (pre-existing marker issue).
+- Files: `demo-class-for-tuition-tutor-fit-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 90 other pages still carry the template text.
