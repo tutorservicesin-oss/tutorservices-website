@@ -76,3 +76,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals / AI-content validators unchanged for this page (pre-existing marker issue).
 - Files: `demo-class-for-tuition-tutor-fit-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 90 other pages still carry the template text.
+
+## 2026-12-13
+- Rewrote the templated blog article `cbse-board-exam-home-tuition-guide.html` into a genuinely helpful parent guide ("CBSE Board Exam Home Tuition: Revision Plan"): quick answer, what board exam tuition should add, a 6-step revision routine, questions to ask a tutor, home/online/group comparison table, mistakes to avoid, links to existing related guides, and 10 new FAQs (HTML + FAQPage schema). No prices, results, dates or counts invented; no guaranteed marks; parents are pointed to the official CBSE site for the syllabus and schedule. Title is under 65 characters. Updated meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals / AI-content validators unchanged (pre-existing marker issue).
+- Files: `cbse-board-exam-home-tuition-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 89 other pages still carry the template text.
