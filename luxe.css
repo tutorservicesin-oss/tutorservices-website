@@ -656,3 +656,72 @@ p, li { line-height: 1.75; }
 .exit-card h2 { color: var(--lx-ink) !important; font-size: 2.2rem !important; margin-bottom: .8rem; }
 .exit-card p { color: var(--lx-ink-2) !important; }
 .exit-close { color: var(--lx-ink) !important; position: absolute; top: .9rem; right: 1.1rem; z-index: 1; background: none; border: 0; font-size: 1.6rem; }
+
+/* =====================================================================
+   NATURAL PASS (Dec 2026): same colours, fewer effects.
+   Owner felt the site looked "AI-made". This removes the decorative
+   tells while keeping the gold / ivory / onyx palette.
+   ===================================================================== */
+/* no hide-then-animate on load or scroll */
+.lx-js .hero-v2 .eyebrow, .lx-js .hero-v2 .lead, .lx-js .hero-v2 .hero-promises li, .lx-js .hero-v2 .audience-card, .lx-js .hero-request-card,
+.lx-js .lx-reveal, .lx-js .lx-reveal-img, .lx-word > span, .lx-js .lx-wordmark, .lx-js .hero-v2::after {
+  opacity: 1 !important; transform: none !important; filter: none !important; clip-path: none !important; animation: none !important;
+}
+::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+html { scroll-behavior: auto; }
+
+/* gone: grain overlay, giant outlined numerals, hero corner brackets, ornaments,
+   gold hairlines between sections, drop caps, footer wordmark, progress bar, canvas */
+body::after, .section-title[data-lx-num]::before, .hero-v2::after, .lx-ornament,
+.section-padding:not(.bg-cream) + .section-padding:not(.bg-cream)::before,
+.lx-wordmark, .lx-progress, .lx-canvas, .lx-scrollcue, .lx-seal, .lx-ribbon, .lx-promise-num { display: none !important; }
+.article-content > p:first-of-type::first-letter { float: none; font-size: inherit; font-family: inherit; padding: 0; color: inherit; font-weight: inherit; }
+.article-content h2::after { display: none; }
+
+/* headings: plain, no gold-gradient italic accent words */
+.hero-accent, .lx-gold-text, h1 em, h2 em, .bg-cream .hero-accent, .bg-cream h2 em, .bg-cream .lx-gold-text {
+  background: none !important; -webkit-background-clip: initial; background-clip: initial;
+  color: inherit !important; font-style: normal; font-weight: inherit;
+}
+h1 { font-size: clamp(2.4rem, 4.6vw, 4rem) !important; line-height: 1.1 !important; }
+h2 { font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.15; }
+
+/* kickers: normal small label, no spaced-out caps with gold rules */
+.section-kicker, .eyebrow { letter-spacing: .04em !important; text-transform: none; font-size: .95rem !important; font-weight: 600 !important; }
+.section-kicker::before, .eyebrow::before, .section-title.text-center .section-kicker::after { display: none !important; }
+.brand-copy small, .brand-copy span { letter-spacing: .02em !important; text-transform: none !important; }
+.navbar-brand { letter-spacing: .02em; }
+.nav-link { letter-spacing: .02em !important; }
+.stat-card small, .testimonial cite, .lx-dock-text small, .site-footer h3, .site-footer h4, .site-footer .h5, .site-footer h5 { letter-spacing: .03em !important; }
+
+/* buttons: one flat gold, no gradient sheen or glow, normal letter case */
+.btn-brand, .btn-primary, button[type="submit"].btn {
+  background: var(--lx-gold) !important; color: #1A1306 !important;
+  box-shadow: none !important; letter-spacing: .02em !important; text-transform: none !important; border-radius: 6px !important;
+}
+.btn-brand:hover, .btn-primary:hover, button[type="submit"].btn:hover { background: var(--lx-gold-1) !important; box-shadow: none !important; transform: none !important; }
+.btn-brand::after, .btn-primary::after, button[type="submit"].btn::after { display: none !important; }
+.btn-outline-brand, .btn-outline-primary, .btn-light, .btn-dark { letter-spacing: .02em !important; text-transform: none !important; border-radius: 6px !important; }
+.inquiry-tab, .floating-inquiry button { background: var(--lx-gold) !important; }
+
+/* hero: show the real photo, lighter tint, no glow */
+.hero-bg img, .hero-bg { filter: brightness(.6) !important; }
+.hero-section::before, .page-hero::before, .article-hero::before { background: linear-gradient(90deg, rgba(7, 6, 11, .78), rgba(7, 6, 11, .35)) !important; }
+.hero-v2 { min-height: auto; padding-bottom: 4rem !important; }
+.page-hero, .article-hero { background: var(--lx-night) !important; }
+.lx-promise, .topic-cluster-section { background-image: none !important; }
+
+/* cards: simple border, small radius, no glow / engraved frames / pointer light */
+.feature-card::before, .service-card::before, .course-card::before, .step-card::before, .audience-panel::before, .blog-card::before, .cluster-card::before,
+.feature-card::after, .service-card::after, .course-card::after, .step-card::after, .audience-panel::after, .blog-card::after, .cluster-card::after,
+.lx-frame::before, .bg-cream::after { display: none !important; }
+.feature-card, .service-card, .course-card, .step-card, .audience-panel, .blog-card, .cluster-card, .cta-panel, .ai-summary-box, .accordion-item, .testimonial, .audience-card, .hero-request-card, .lead-form {
+  border-radius: 8px !important; box-shadow: none !important;
+}
+.feature-card:hover, .service-card:hover, .course-card:hover, .step-card:hover, .audience-panel:hover, .blog-card:hover, .cluster-card:hover,
+.audience-card:hover, .topic-cluster-link:hover, .location-card:hover { transform: none !important; box-shadow: none !important; }
+.blog-card:hover img { transform: none; }
+.rounded-media, .article-content img, .blog-card img, img.rounded-4 { border-radius: 8px !important; box-shadow: none !important; }
+.step-num { box-shadow: none !important; }
+.navbar-brand img { box-shadow: none !important; }
+.lx-promise-list li { padding-top: 2rem; }
