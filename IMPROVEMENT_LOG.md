@@ -82,3 +82,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals / AI-content validators unchanged (pre-existing marker issue).
 - Files: `cbse-board-exam-home-tuition-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 89 other pages still carry the template text.
+
+## 2026-12-14
+- Rewrote the templated blog article `tutor-matching-checklist-for-parents.html` into a genuinely helpful parent guide ("Tutor Matching Checklist for Parents: What to Share"): quick answer, details to share before matching, questions to ask about the tutor, a 6-step matching routine, home/online/one-to-one/group comparison table, how to review the match, mistakes to avoid, links to existing related guides, and 9 new FAQs (HTML + FAQPage schema). No prices, results, dates or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, review date and the matching card in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content no longer flags this page; trust-signals unchanged (pre-existing marker issue).
+- Files: `tutor-matching-checklist-for-parents.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 88 other pages still carry the template text.
