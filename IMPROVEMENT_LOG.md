@@ -88,3 +88,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content no longer flags this page; trust-signals unchanged (pre-existing marker issue).
 - Files: `tutor-matching-checklist-for-parents.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 88 other pages still carry the template text.
+
+## 2026-12-15
+- Rewrote the templated blog article `tutor-verification-process-parent-confidence-guide.html` into a genuinely helpful, honest parent guide ("Tutor Verification Process: What Parents Should Check"): quick answer, what the profile review covers, what it does not mean (no police-check, no certificate-confirmation, no marks claim), a 6-step parent check, a question table, mistakes to avoid and 9 new FAQs (HTML + FAQPage schema). All claims come from the existing `/how-we-verify-tutors` page; no numbers, results or credentials invented. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures for this page; trust-signals unchanged (pre-existing marker issue).
+- Files: `tutor-verification-process-parent-confidence-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 87 other pages still carry the template text.
