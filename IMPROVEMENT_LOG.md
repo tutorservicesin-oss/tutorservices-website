@@ -94,3 +94,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures for this page; trust-signals unchanged (pre-existing marker issue).
 - Files: `tutor-verification-process-parent-confidence-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 87 other pages still carry the template text.
+
+## 2026-12-16
+- Rewrote the templated blog article `demo-class-preparation-new-tutor.html` into a genuinely helpful parent guide ("How to Prepare for a Demo Class with a New Tutor"): quick answer, what to share with the tutor beforehand, getting the child ready, setting up the space (home/online), a 6-step routine for the day, a "what you noticed / next step" table, mistakes to avoid, links to the related demo-class, matching-checklist and verification guides, and 10 new FAQs (HTML + FAQPage schema). The free-demo mention comes from the existing Request a Tutor page; no prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching card in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; validate-ai-content has 3 fewer failures (this page no longer flagged); trust-signals unchanged (pre-existing marker issue).
+- Files: `demo-class-preparation-new-tutor.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 86 other pages still carry the template text.
