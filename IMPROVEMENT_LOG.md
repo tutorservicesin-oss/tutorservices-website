@@ -103,6 +103,6 @@
 
 ## 2026-12-17
 - Rewrote the templated blog article `tuition-fees-discussion-parent-guide.html` into a genuinely helpful parent guide ("How to Discuss Tuition Fees with a Tutor: Parent Guide"): quick answer, what to agree before classes begin, why to speak up early, a 6-step conversation routine, an hourly/monthly/per-course comparison table, mistakes to avoid, links to the existing fee, tuition-mode and matching-checklist guides, and 10 new FAQs (HTML + FAQPage schema). The hourly/monthly/per-course options and "no online registration payment" come from the existing Student Registration page; no prices, fee figures, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching card in `blog.html`.
-- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content no longer flags this page.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content failures for this page drop from 5 to 2 (answer guide, concise definition).
 - Files: `tuition-fees-discussion-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 85 other pages still carry the template text.
