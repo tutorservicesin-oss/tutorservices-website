@@ -61,9 +61,15 @@ git push origin main
 - **Daily Claude cloud routine** ("TutorServices daily website improvement", 6:00 AM IST). It makes small improvements and pushes straight to `main`; the owner chose this on 2 Dec 2026. Its changes are logged in `IMPROVEMENT_LOG.md`. This is why you always pull before pushing.
 - **Old OpenAI blog bot.** A Vercel cron (`/api/trigger-daily-blogs`) starts the GitHub Action `.github/workflows/daily-blogs.yml`, which writes blogs with OpenAI and commits and pushes them without approval. It has not published since 27 Oct 2026, because its OpenAI key was leaked and must be replaced. Do not restart or rely on it without asking the owner.
 
-## Old copy: do not use
+## Which folder to work in
 
-There is an outdated copy at `C:\Users\Meenakshi Sharma\OneDrive\Documents\tutorservices.in`, frozen around 3 Oct 2026 and with a broken `.git` folder. Always work in `...\Documents\New project\tutorservices.in`.
+Since 15 Dec 2026 the real website folder sits **inside** an old copy of the site:
+
+- **Work here (correct):** `C:\Users\Meenakshi Sharma\OneDrive\Documents\tutorservices.in\tutorservices.in`, with `tutorservices.in` twice. It has this AGENTS.md, `luxe.css` and a working `.git` that matches GitHub.
+- **Do not use:** the outer folder `C:\Users\Meenakshi Sharma\OneDrive\Documents\tutorservices.in`. It is an outdated copy, frozen around 3 Oct 2026, with no `luxe.css` and a broken `.git` folder.
+- The old `Documents\New project\tutorservices.in` location no longer exists.
+
+If you were opened on the outer folder, switch to the inner one before changing anything.
 
 ## Old reports
 
