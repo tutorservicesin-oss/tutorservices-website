@@ -1,11 +1,11 @@
 # Comprehensive SEO QA Report
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 
 ## Coverage
 
 - HTML pages: 192
-- Internal links checked: 5574
+- Internal links checked: 5581
 - Canonical URLs: 192
 - JSON-LD blocks parsed: 192
 - Orphan pages: 0

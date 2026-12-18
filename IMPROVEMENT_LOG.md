@@ -106,3 +106,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content failures for this page drop from 5 to 2 (answer guide, concise definition).
 - Files: `tuition-fees-discussion-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 85 other pages still carry the template text.
+
+## 2026-12-18
+- Rewrote the templated blog article `how-parents-track-tuition-progress.html` into a genuinely helpful parent guide ("How Parents Can Track Tuition Progress: A Practical Guide"): quick answer, what to look at besides marks, why early signs matter, a 6-step review routine, a table of questions to ask the tutor, what to do if progress is slow, mistakes to avoid, links to the existing progress-report, assessment, demo-class and matching-checklist guides, and 10 new FAQs (HTML + FAQPage schema). No prices, results, dates or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), down from the template baseline.
+- Files: `how-parents-track-tuition-progress.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 84 other pages still carry the template text.
