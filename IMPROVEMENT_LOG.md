@@ -112,3 +112,9 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), down from the template baseline.
 - Files: `how-parents-track-tuition-progress.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 84 other pages still carry the template text.
+
+## 2026-12-19
+- Rewrote the templated blog article `academic-coaching-vs-tuition-parent-guide.html` into a genuinely helpful parent guide ("Academic Coaching vs Tuition: How Parents Can Choose"): quick answer, key differences, when tuition vs coaching fits, a 6-step decision routine, comparison table, mistakes to avoid, links to the academic coaching, study-planning, format and progress-tracking pages, and 10 new FAQs (HTML + FAQPage schema). Definitions come from the existing `/academic-coaching` page; no prices, results or counts invented; no guaranteed marks. Updated title, meta, schema, keywords, dates and the matching link text in `blog.html`.
+- Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), down from 5.
+- Files: `academic-coaching-vs-tuition-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- About 83 other pages still carry the template text.
