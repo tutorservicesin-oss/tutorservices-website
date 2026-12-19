@@ -9,64 +9,47 @@ const endMarker = '          <!-- /Comprehensive Guide Directory: generated -->'
 const groups = [
   {
     title: 'Choosing and working with a tutor',
-    description: 'Practical guidance for comparing tutors, setting expectations and reviewing progress.',
+    description: 'How to compare tutors, what to ask, fees, demo classes and reviewing progress.',
     routes: [
-      'academic-coaching-vs-tuition-parent-guide', 'choose-tuition-mode-home-online-group',
-      'demo-class-for-tuition-tutor-fit-guide', 'expected-tuition-fees-before-starting-classes',
-      'flexible-tuition-timings-for-students', 'how-parents-track-tuition-progress',
-      'how-to-compare-home-tutors-parent-guide',
-      'questions-parents-should-ask-before-hiring-tutor', 'regular-tuition-assessments-improve-learning',
-      'tuition-progress-reports-parent-guide', 'tutor-verification-process-parent-confidence-guide'
+      'questions-parents-should-ask-before-hiring-tutor', 'tips-before-hiring-home-tutor', 'tutor-matching-checklist-for-parents',
+      'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor', 'tutor-verification-process-parent-confidence-guide',
+      'verified-tutors-build-parent-confidence', 'tuition-fees-discussion-parent-guide', 'affordable-home-tuition-parent-guide',
+      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'best-home-tuition-services-india'
     ]
   },
   {
     title: 'Home, online and group tuition',
-    description: 'Compare learning formats and plan tuition around each student’s confidence, routine and goals.',
+    description: 'Compare tuition formats and set up online classes properly.',
     routes: [
-      'cbse-board-exam-home-tuition-guide', 'cbse-home-tuition-class-1-to-12',
-      'home-tuition-for-class-6-to-8-students', 'home-tuition-for-weak-students',
-      'home-tuition-vs-offline-coaching-parent-guide', 'home-tutor-near-me-local-matching-guide',
-      'homework-support-tuition-study-discipline', 'one-to-one-tuition-for-doubt-solving',
-      'online-tuition-across-india-board-exam-students', 'online-tuition-setup-checklist',
-      'online-tuition-support-for-parents', 'private-tutor-for-better-study-habits',
-      'private-tutor-for-primary-students-guide', 'small-group-tuition-benefits-guide'
+      'choose-tuition-mode-home-online-group', 'online-tuition-vs-home-tuition', 'home-tuition-vs-offline-coaching-parent-guide',
+      'one-to-one-vs-group-tuition', 'academic-coaching-vs-tuition-parent-guide', 'benefits-of-home-tuition',
+      'online-tuition-setup-checklist', 'online-learning-tips', 'home-tutor-near-me-cbse-students'
     ]
   },
   {
-    title: 'Classes, boards and exam preparation',
-    description: 'Class-wise and board-focused planning for school learning, revision and entrance foundations.',
+    title: 'Study skills, boards and exams',
+    description: 'Timetables, revision, NCERT study and board exam preparation.',
     routes: [
-      'cbse-vs-icse-tuition', 'class-10-board-exam-revision-strategy',
-      'class-10-tuition-school-revision-tests-guide', 'class-11-tuition-senior-secondary-adjustment-guide',
-      'class-12-science-tuition-planning-guide', 'class-12-tuition-board-entrance-balance',
-      'class-9-maths-and-science-tuition-guide', 'cuet-preparation-class-12-planning-guide',
-      'icse-tuition-guide-english-science-mathematics', 'jee-foundation-classes-class-9-and-10-guide',
-      'middle-school-tuition-classes-6-7-8-guide', 'neet-foundation-preparation-school-students',
-      'olympiad-preparation-for-school-students-parent-guide', 'state-board-tuition-parent-guide'
+      'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
+      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-home-tuition-class-1-to-12', 'cbse-vs-icse-tuition'
     ]
   },
   {
-    title: 'Subjects and study skills',
-    description: 'Subject-specific learning plans plus revision and study-routine guidance for students.',
+    title: 'Subjects and competitive exams',
+    description: 'Subject-specific methods for maths, science, English and entrance foundations.',
     routes: [
-      'biology-tuition-diagrams-terms-ncert-revision', 'chemistry-tuition-organic-inorganic-physical-plan',
-      'coding-for-kids-parent-starting-guide', 'computer-science-tuition-for-school-students',
-      'english-grammar-classes-practical-learning-plan', 'english-grammar-practice-for-school-students',
-      'english-tuition-reading-writing-grammar-confidence', 'how-to-choose-class-10-maths-tutor',
-      'how-to-know-child-needs-extra-academic-support', 'maths-tuition-for-students-who-fear-numbers',
-      'physics-tuition-for-numericals-and-concepts', 'revision-planning-for-students-before-exams',
-      'science-tuition-class-9-and-10', 'science-tuition-for-concept-clarity',
-      'spoken-english-classes-for-students-and-beginners', 'study-timetable-for-school-students',
-      'tips-before-hiring-home-tutor'
+      'maths-tuition-for-students-who-fear-numbers', 'how-to-choose-class-10-maths-tutor', 'physics-numericals-practice-class-11-students',
+      'chemistry-formula-revision-board-students', 'biology-diagram-practice-class-10-12', 'english-grammar-mistakes-students-fix-early',
+      'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'math-olympiad-preparation-school-students'
     ]
   },
   {
-    title: 'Delhi NCR local tuition guides',
-    description: 'Local parent guides for established TutorServices coverage areas, subject to tutor availability.',
+    title: 'Home tuition by location',
+    description: 'Local pages for Delhi NCR areas, with practical notes on travel and tutor availability.',
     routes: [
-      'home-tuition-connaught-place-central-delhi-guide', 'home-tuition-dwarka-family-guide',
-      'home-tuition-in-delhi-parent-checklist', 'home-tuition-rohini-parent-checklist',
-      'home-tuition-south-delhi-parent-guide'
+      'cities/delhi', 'cities/delhi/south-delhi-home-tuition', 'cities/delhi/dwarka-home-tuition', 'cities/delhi/rohini-home-tuition',
+      'cities/delhi/connaught-place-home-tuition', 'cities/noida', 'home-tuition-in-greater-noida-guide', 'cities/gurugram',
+      'cities/faridabad', 'cities/ghaziabad'
     ]
   }
 ];
@@ -100,7 +83,7 @@ const section = `${startMarker}
               <div class="text-center mb-5">
                 <span class="section-kicker">Complete Learning Library</span>
                 <h2 id="complete-guide-directory">Browse all tuition and study guides</h2>
-                <p class="mx-auto" style="max-width: 760px;">Explore practical resources by learning format, class, board, subject and service area. Each guide answers a distinct parent or student question.</p>
+                <p class="mx-auto" style="max-width: 760px;">Explore practical resources by learning format, class, board, subject and service area. Each guide answers one distinct parent or student question.</p>
               </div>
               <div class="row g-4">
 ${cards}

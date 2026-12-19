@@ -59,11 +59,11 @@ Tick them off as they go live.
 
 Each points to a page that already exists on the site.
 
-- *"How do I find a good home tutor in Delhi?"* → https://www.tutorservices.in/home-tuition-in-delhi-parent-guide
+- *"How do I find a good home tutor in Delhi?"* → https://www.tutorservices.in/cities/delhi
 - *"Is home tuition better than online tuition?"* → https://www.tutorservices.in/online-tuition-vs-home-tuition
 - *"What questions should I ask before hiring a tutor?"* → https://www.tutorservices.in/questions-parents-should-ask-before-hiring-tutor
 - *"How much does home tuition cost?"* → https://www.tutorservices.in/home-tuition-fees
-- *"How should a Class 10 student revise for boards?"* → https://www.tutorservices.in/class-10-board-exam-revision-strategy
+- *"How should a Class 10 student revise for boards?"* → https://www.tutorservices.in/class-10-board-exam-preparation
 - *"CBSE or ICSE, which is better?"* → https://www.tutorservices.in/cbse-vs-icse-tuition
 
 Write the answer in your own words first (3–5 useful points), then add:

@@ -9,28 +9,398 @@
       "permanent": true
     },
     {
-      "source": "/how-to-find-home-tutor-near-me-safely",
-      "destination": "/home-tutor-near-me-local-matching-guide",
+      "source": "/home-tuition-in-south-delhi-guide",
+      "destination": "/cities/delhi/south-delhi-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-south-delhi-parent-guide",
+      "destination": "/cities/delhi/south-delhi-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-south-delhi-choose-by-subject",
+      "destination": "/cities/delhi/south-delhi-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-in-delhi-parent-guide",
+      "destination": "/cities/delhi",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-in-delhi-parent-checklist",
+      "destination": "/cities/delhi",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-delhi-ncr-family-guide",
+      "destination": "/cities",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-dwarka-family-guide",
+      "destination": "/cities/delhi/dwarka-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-in-dwarka-parent-checklist",
+      "destination": "/cities/delhi/dwarka-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-dwarka-school-students",
+      "destination": "/cities/delhi/dwarka-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-rohini-parent-checklist",
+      "destination": "/cities/delhi/rohini-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-rohini-parent-selection-guide",
+      "destination": "/cities/delhi/rohini-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/private-tutor-in-rohini-school-students",
+      "destination": "/cities/delhi/rohini-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-connaught-place-central-delhi-guide",
+      "destination": "/cities/delhi/connaught-place-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/private-tutor-central-delhi-classes-9-to-12",
+      "destination": "/cities/delhi/connaught-place-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-in-noida-parent-guide",
+      "destination": "/cities/noida",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-in-noida-sector-62",
+      "destination": "/cities/noida",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-in-noida-sector-137",
+      "destination": "/cities/noida",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-in-gurugram-parent-guide",
+      "destination": "/cities/gurugram",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-in-dlf-phase-2-gurugram",
+      "destination": "/cities/gurugram",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-on-golf-course-road-gurugram",
+      "destination": "/cities/gurugram",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-in-greater-noida-west",
+      "destination": "/home-tuition-in-greater-noida-guide",
+      "permanent": true
+    },
+    {
+      "source": "/spoken-english-guide",
+      "destination": "/spoken-english-practice-routine-beginners",
+      "permanent": true
+    },
+    {
+      "source": "/spoken-english-classes-for-students-and-beginners",
+      "destination": "/languages/spoken-english-classes",
+      "permanent": true
+    },
+    {
+      "source": "/english-grammar-classes-practical-learning-plan",
+      "destination": "/languages/english-grammar-classes",
+      "permanent": true
+    },
+    {
+      "source": "/english-grammar-practice-for-school-students",
+      "destination": "/languages/english-grammar-classes",
+      "permanent": true
+    },
+    {
+      "source": "/class-10-board-exam-revision-strategy",
+      "destination": "/class-10-board-exam-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/class-10-tuition-school-revision-tests-guide",
+      "destination": "/classes/class-10-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-9-maths-and-science-tuition-guide",
+      "destination": "/classes/class-9-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-9-tuition-plan-maths-science-english",
+      "destination": "/classes/class-9-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-11-tuition-senior-secondary-adjustment-guide",
+      "destination": "/classes/class-11-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-11-science-tuition-avoid-backlogs",
+      "destination": "/classes/class-11-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-12-science-tuition-planning-guide",
+      "destination": "/classes/class-12-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-12-tuition-board-entrance-balance",
+      "destination": "/classes/class-12-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/class-8-tuition-preparing-for-class-9",
+      "destination": "/classes/class-6-to-8-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/middle-school-tuition-classes-6-7-8-guide",
+      "destination": "/classes/class-6-to-8-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tuition-for-class-6-to-8-students",
+      "destination": "/classes/class-6-to-8-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/primary-school-tuition-reading-habits",
+      "destination": "/classes/class-1-to-5-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/private-tutor-for-primary-students-guide",
+      "destination": "/classes/class-1-to-5-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/cuet-preparation-class-12-planning-guide",
+      "destination": "/competitive-exams/cuet-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/jee-foundation-classes-class-9-and-10-guide",
+      "destination": "/competitive-exams/jee-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/jee-foundation-preparation-school-study-balance",
+      "destination": "/competitive-exams/jee-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/neet-foundation-preparation-school-students",
+      "destination": "/competitive-exams/neet-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/neet-foundation-biology-study-plan-school-students",
+      "destination": "/competitive-exams/neet-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/olympiad-preparation-for-school-students-parent-guide",
+      "destination": "/competitive-exams/olympiad-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/science-tuition-class-9-and-10",
+      "destination": "/subjects/science-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/science-tuition-for-concept-clarity",
+      "destination": "/subjects/science-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/physics-tuition-for-numericals-and-concepts",
+      "destination": "/subjects/physics-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/chemistry-tuition-organic-inorganic-physical-plan",
+      "destination": "/subjects/chemistry-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/biology-tuition-diagrams-terms-ncert-revision",
+      "destination": "/subjects/biology-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/english-tuition-reading-writing-grammar-confidence",
+      "destination": "/subjects/english-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/computer-science-tuition-for-school-students",
+      "destination": "/subjects/computer-science-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/coding-for-kids-parent-starting-guide",
+      "destination": "/subjects/coding-for-kids",
+      "permanent": true
+    },
+    {
+      "source": "/computer-courses-school-students-beginners",
+      "destination": "/computer-courses",
+      "permanent": true
+    },
+    {
+      "source": "/hobby-classes-children-creativity-studies",
+      "destination": "/hobby-classes",
+      "permanent": true
+    },
+    {
+      "source": "/group-tuition-students-peer-learning",
+      "destination": "/group-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/small-group-tuition-benefits-guide",
+      "destination": "/group-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/one-to-one-tuition-for-doubt-solving",
+      "destination": "/one-to-one-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/one-to-one-tuition-slow-learners-parent-guide",
+      "destination": "/one-to-one-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/offline-tuition-classes-classroom-learning-guide",
+      "destination": "/offline-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/online-tuition-across-india-board-exam-students",
+      "destination": "/online-tuition",
       "permanent": true
     },
     {
       "source": "/online-tuition-across-india-student-guide",
-      "destination": "/online-tuition-across-india-board-exam-students",
+      "destination": "/online-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/online-tuition-small-town-students",
+      "destination": "/online-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/online-tuition-support-for-parents",
+      "destination": "/online-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/icse-tuition-guide-english-science-mathematics",
+      "destination": "/boards/icse-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/state-board-tuition-parent-guide",
+      "destination": "/boards/state-board-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/state-board-exam-preparation-personalized-tuition",
+      "destination": "/boards/state-board-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-compare-home-tutors-parent-guide",
+      "destination": "/tips-before-hiring-home-tutor",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-find-home-tutor-near-me-safely",
+      "destination": "/tutors-near-me",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-near-me-local-matching-guide",
+      "destination": "/tutors-near-me",
+      "permanent": true
+    },
+    {
+      "source": "/expected-tuition-fees-before-starting-classes",
+      "destination": "/home-tuition-fees",
+      "permanent": true
+    },
+    {
+      "source": "/tuition-progress-reports-parent-guide",
+      "destination": "/how-parents-track-tuition-progress",
+      "permanent": true
+    },
+    {
+      "source": "/exam-confidence-with-regular-tuition",
+      "destination": "/exam-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/academic-coaching-better-study-planning",
+      "destination": "/academic-coaching",
       "permanent": true
     }
   ],
   "headers": [
     {
       "source": "/vendor/fontawesome/webfonts/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.(jpg|jpeg|png|webp|svg|ico|woff2)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
     },
     {
       "source": "/(.*)\\.(css|js)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=604800"
+        }
+      ]
     }
   ],
   "crons": [

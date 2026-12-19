@@ -139,7 +139,7 @@ const guidance = [
   ['Tuition comparison', 'one-to-one tuition vs group tuition', '/one-to-one-vs-group-tuition'],
   ['Tuition comparison', 'academic coaching vs tuition', '/academic-coaching-vs-tuition-parent-guide'],
   ['Tutor fees', 'how are home tuition fees decided', '/home-tuition-fees'],
-  ['Tutor fees', 'expected tuition fees before starting classes', '/expected-tuition-fees-before-starting-classes'],
+  ['Tutor fees', 'expected tuition fees before starting classes', '/home-tuition-fees'],
   ['Demo classes', 'what happens in a tuition demo class', '/demo-class-for-tuition-tutor-fit-guide'],
   ['Progress tracking', 'how parents can track tuition progress', '/how-parents-track-tuition-progress'],
   ['Study support', 'tuition for weak students', '/home-tuition-for-weak-students'],

@@ -1067,7 +1067,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
       {
         "@type": "Organization",
         "@id": "https://www.tutorservices.in/#business",
-        "name": "Tutorservices",
+        "name": "TutorServices",
         "url": "https://www.tutorservices.in/",
         "logo": {
           "@type": "ImageObject",
@@ -1080,7 +1080,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
         "@type": "WebSite",
         "@id": "https://www.tutorservices.in/#website",
         "url": "https://www.tutorservices.in/",
-        "name": "Tutorservices",
+        "name": "TutorServices",
         "inLanguage": "en-IN",
         "publisher": {
           "@id": "https://www.tutorservices.in/#business"
@@ -1141,7 +1141,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
         "image": `https://www.tutorservices.in${imageUrl}`,
         "author": {
           "@type": "Organization",
-          "name": "Tutorservices Editorial Team",
+          "name": "TutorServices Editorial Team",
           "url": "https://www.tutorservices.in/editorial-policy"
         },
         "publisher": {
@@ -1206,14 +1206,14 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
   <title>${escapeHtml(article.seoTitle || article.metaTitle || article.h1)}</title>
   <meta name="description" content="${escapeHtml(article.metaDescription)}">
   <meta name="keywords" content="${escapeHtml([topicInfo.primaryKeyword, ...(article.longTailKeywords || [])].join(", "))}">
-  <meta name="author" content="Tutorservices Editorial Team">
+  <meta name="author" content="TutorServices Editorial Team">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="article">
   <meta property="og:title" content="${escapeHtml(article.metaTitle || article.h1)}">
   <meta property="og:description" content="${escapeHtml(article.metaDescription)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:site_name" content="Tutorservices">
+  <meta property="og:site_name" content="TutorServices">
   <meta property="og:image" content="https://www.tutorservices.in${imageUrl}">
   <meta property="og:image:alt" content="${escapeHtml(article.imageAlt || article.h1)}">
   <meta name="twitter:card" content="summary_large_image">
@@ -1242,7 +1242,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
   <header class="site-header">
     <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="Tutorservices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">tutorservices<small>Learn Smarter, Achieve Faster</small></span></a>
+        <a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="TutorServices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">TutorServices<small>Learn Smarter, Achieve Faster</small></span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav ms-auto align-items-lg-center">
@@ -1266,15 +1266,15 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
         <span class="section-kicker">${escapeHtml(topicInfo.category)}</span>
         <h1>${escapeHtml(article.h1)}</h1>
         <p class="lead">${escapeHtml(article.metaDescription)}</p>
-        <div class="article-meta"><span><i class="fa-regular fa-calendar"></i> ${localDate}</span><span><i class="fa-regular fa-clock"></i> 12 minute read</span><span><i class="fa-regular fa-user"></i> Tutorservices Editorial Team</span></div>
+        <div class="article-meta"><span><i class="fa-regular fa-calendar"></i> ${localDate}</span><span><i class="fa-regular fa-clock"></i> 12 minute read</span><span><i class="fa-regular fa-user"></i> TutorServices Editorial Team</span></div>
       </div>
     </section>
 
     <article class="article-content container">
       <div class="article-body">
         <aside class="article-author" aria-label="Article author and review information">
-          <img src="/assets/tutor-services-logo.png" alt="Tutorservices Editorial Team logo" width="128" height="128" loading="lazy" decoding="async">
-          <div><span class="section-kicker">Written by</span><h2>Tutorservices Editorial Team</h2><p>Prepared from common parent and student questions and reviewed for service accuracy. Tutor matching depends on class, subject, mode, location and availability.</p><div class="article-author-meta"><time datetime="${isoDate}">Last reviewed: ${localDate}</time><a href="/editorial-policy">Editorial Policy</a></div></div>
+          <img src="/assets/tutor-services-logo.png" alt="TutorServices Editorial Team logo" width="128" height="128" loading="lazy" decoding="async">
+          <div><span class="section-kicker">Written by</span><h2>TutorServices Editorial Team</h2><p>Prepared from common parent and student questions and reviewed for service accuracy. Tutor matching depends on class, subject, mode, location and availability.</p><div class="article-author-meta"><time datetime="${isoDate}">Last reviewed: ${localDate}</time><a href="/editorial-policy">Editorial Policy</a></div></div>
         </aside>
         <img class="article-cover" src="${imageUrl}" alt="${escapeHtml(article.imageAlt || article.h1)}" width="1200" height="750" loading="eager" decoding="async">
         ${(article.introParagraphs || []).map((paragraph) => `<p>${paragraph}</p>`).join("\n        ")}
@@ -1285,15 +1285,15 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
         ${faqHtml}
         <h2>Conclusion</h2>
         ${(article.conclusion || []).map((paragraph) => `<p>${paragraph}</p>`).join("\n        ")}
-        <aside class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">Related Tutorservices links</h2><div class="related-guide-links"><a href="/services">Explore tuition services</a><a href="/about">About Tutorservices</a><a href="/contact">Contact Tutorservices</a><a href="/student-registration">Request a tutor</a><a href="/classes">Class-wise tuition</a><a href="/subjects">Subject-wise tuition</a></div></aside>
-        <section aria-labelledby="next-step-title"><h2 id="next-step-title">Get Learning Support with Tutorservices</h2><p>Share the student's class, subject, board, preferred mode, timing and expected fee. Tutor matching depends on the exact requirement and tutor availability.</p><p><a class="btn btn-primary-custom" href="/student-registration">Request a Tutor</a> <a class="btn btn-outline-custom" href="https://www.tutorservices.in/contact">Contact Tutorservices</a></p></section>
+        <aside class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">Related TutorServices links</h2><div class="related-guide-links"><a href="/services">Explore tuition services</a><a href="/about">About TutorServices</a><a href="/contact">Contact TutorServices</a><a href="/student-registration">Request a tutor</a><a href="/classes">Class-wise tuition</a><a href="/subjects">Subject-wise tuition</a></div></aside>
+        <section aria-labelledby="next-step-title"><h2 id="next-step-title">Get Learning Support with TutorServices</h2><p>Share the student's class, subject, board, preferred mode, timing and expected fee. Tutor matching depends on the exact requirement and tutor availability.</p><p><a class="btn btn-primary-custom" href="/student-registration">Request a Tutor</a> <a class="btn btn-outline-custom" href="https://www.tutorservices.in/contact">Contact TutorServices</a></p></section>
       </div>
     </article>
 
-    <section class="business-trust" aria-labelledby="business-trust-title"><div class="container"><h2 id="business-trust-title" class="visually-hidden">Tutorservices business information</h2><div class="business-trust-grid"><div><i class="fa-solid fa-user-shield" aria-hidden="true"></i><span><strong>Founder-led service</strong>Meenakshi Sharma</span></div><a href="tel:+917011090796"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>Call for enquiries</strong>+91 7011090796</span></a><a href="mailto:tutorservices.in@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><strong>Email support</strong>tutorservices.in@gmail.com</span></a><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><strong>Service area</strong>Delhi NCR and ALL across India</span></div></div></div></section>
+    <section class="business-trust" aria-labelledby="business-trust-title"><div class="container"><h2 id="business-trust-title" class="visually-hidden">TutorServices business information</h2><div class="business-trust-grid"><div><i class="fa-solid fa-user-shield" aria-hidden="true"></i><span><strong>Founder-led service</strong>Meenakshi Sharma</span></div><a href="tel:+917011090796"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>Call for enquiries</strong>+91 7011090796</span></a><a href="mailto:tutorservices.in@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><strong>Email support</strong>tutorservices.in@gmail.com</span></a><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><strong>Service area</strong>Delhi NCR and ALL across India</span></div></div></div></section>
   </main>
-  <footer class="site-footer"><div class="container"><div class="footer-bottom">&copy; 2026 Tutorservices. Learn Smarter, Achieve Faster. Contact: tutorservices.in@gmail.com</div></div></footer>
-  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call Tutorservices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="script.min.js"></script>
+  <footer class="site-footer"><div class="container"><div class="footer-bottom">&copy; 2026 TutorServices. Learn Smarter, Achieve Faster. Contact: tutorservices.in@gmail.com</div></div></footer>
+  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="script.min.js"></script>
   <script src="/luxe.js?v=3" defer></script>
 </body>
 </html>
@@ -1343,7 +1343,13 @@ function updateSitemap(articles) {
 
 const generated = [];
 
+const mergedSlugs = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(root, "seo-redirect-map.json"), "utf8"))));
 for (const topicInfo of selectedTopics) {
+  // Pages in seo-redirect-map.json were merged into a main page; never recreate them.
+  if (mergedSlugs.has(topicInfo.slug)) {
+    console.log(`Skipping ${topicInfo.slug}: merged into ${JSON.parse(fs.readFileSync(path.join(root, "seo-redirect-map.json"), "utf8"))[topicInfo.slug]}.`);
+    continue;
+  }
   const article = await generateArticle(topicInfo);
   const imageUrl = await createBlogImage(topicInfo, article);
   const html = renderArticleHtml(topicInfo, article, imageUrl);

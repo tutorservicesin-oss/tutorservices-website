@@ -118,3 +118,13 @@
 - Result: SEO audit 0 errors/0 warnings; topic clusters and URL audit pass; trust-signals unchanged (pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), down from 5.
 - Files: `academic-coaching-vs-tuition-parent-guide.html`, `blog.html`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - About 83 other pages still carry the template text.
+
+## 2026-12-19 (SEO consolidation, branch `seo/consolidation-dec-2026`, not yet live)
+Work from the 13 Dec 2026 SEO health check, done in a manual session (not the daily routine).
+- **Merged competing pages:** 73 guide URLs that competed with a main page for the same search now 301-redirect to it (list in `seo-redirect-map.json`, rules in `vercel.json`). Files, unused images and blog cards removed; internal links repointed. Covers the city/locality guides, class-wise, board, subject, competitive-exam, spoken English and grammar duplicates.
+- **Rewrote 17 guides** around specific, useful content (no repeated paragraphs, no invented prices or results): questions before hiring a tutor, study timetable, revision planning, 12 grammar mistakes, spoken English routine, signs a child needs support, maths anxiety, online tuition setup, Class 11 physics numericals, chemistry formula revision, biology diagrams, maths olympiad, CUET English, NCERT study plan, home tuition vs coaching centre, one-to-one vs group, Greater Noida home tuition.
+- **12 templated guides left** are stripped of the 10x repeated "Parent checklist" block and the stray Hindi line, and set to `noindex, follow` until rewritten.
+- **City and locality pages:** replaced the copy-paste locality cards on Noida, Gurugram, Faridabad, Ghaziabad, South Delhi, Dwarka, Rohini and Connaught Place with checkable local facts (metro lines, layout, travel) and added a "practical notes" section to each. No fees or tutor counts.
+- **Structured data and meta:** removed self-serving Review/AggregateRating markup from the homepage (visible testimonials kept); brand spelled TutorServices everywhere; removed 91 meta keywords tags; shortened 6 long descriptions; fixed `/subjects#...` links to real subject pages; removed the embedded article from the homepage; rebuilt the blog's `blogPost` list and guide directory (grouped by topic with local pages).
+- **Sitemap:** 109 URLs; `generate-sitemap.js` now skips noindexed/redirected pages and uses each page's `dateModified` instead of file times.
+- Result: URL audit, SEO audit and topic clusters pass (109 pages, 3,742 links, 0 errors). Trust-signal and AI-content validators have fewer failures than before.

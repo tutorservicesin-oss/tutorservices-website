@@ -7,15 +7,14 @@ const articleFiles = new Set([
   'benefits-of-home-tuition.html',
   'best-home-tuition-services-india.html',
   'online-learning-tips.html',
-  'class-10-board-exam-preparation.html',
-  'spoken-english-guide.html'
+  'class-10-board-exam-preparation.html'
 ]);
 
 function businessTrustSection() {
   return `<!-- Business trust signals -->
     <section class="business-trust" aria-labelledby="business-trust-title">
       <div class="container">
-        <h2 id="business-trust-title" class="visually-hidden">Tutorservices business information</h2>
+        <h2 id="business-trust-title" class="visually-hidden">TutorServices business information</h2>
         <div class="business-trust-grid">
           <div><i class="fa-solid fa-user-shield" aria-hidden="true"></i><span><strong>Founder-led service</strong>Meenakshi Sharma</span></div>
           <a href="tel:+917011090796"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>Call for enquiries</strong>+91 7011090796</span></a>
@@ -32,7 +31,7 @@ function authorBox() {
   return `<!-- Article author information -->
       <aside class="article-author" aria-label="Article author and review information">
         <div class="article-author-icon"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></div>
-        <div><span class="section-kicker">Written by</span><h2>Tutorservices Editorial Team</h2><p>Prepared from common parent and student enquiries and reviewed for service accuracy by Meenakshi Sharma, Founder of Tutorservices.</p><div class="article-author-meta"><time datetime="2026-07-21">Last reviewed: 21 July 2026</time><a href="/about">About Tutorservices</a></div></div>
+        <div><span class="section-kicker">Written by</span><h2>TutorServices Editorial Team</h2><p>Prepared from common parent and student enquiries and reviewed for service accuracy by Meenakshi Sharma, Founder of TutorServices.</p><div class="article-author-meta"><time datetime="2026-07-21">Last reviewed: 21 July 2026</time><a href="/about">About TutorServices</a></div></div>
       </aside>
       <!-- /Article author information -->`;
 }

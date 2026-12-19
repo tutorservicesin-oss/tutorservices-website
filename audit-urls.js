@@ -6,13 +6,15 @@ const siteUrl = 'https://www.tutorservices.in';
 const excludedFiles = new Set(['google4e98645dcf787467.html', 'how-to-find-home-tutor-near-me-safely.html', 'online-tuition-across-india-student-guide.html']);
 const ignoredDirectories = new Set(['.git', 'vendor', 'scripts', 'node_modules']);
 
+// Noindexed pages (templated guides waiting for a rewrite) are kept out of the sitemap and crawl checks on purpose.
+const isNoindex = (file) => /<meta\s+name="robots"\s+content="[^"]*noindex/i.test(fs.readFileSync(file, 'utf8'));
 function collectHtml(directory) {
   const files = [];
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     if (ignoredDirectories.has(entry.name)) continue;
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) files.push(...collectHtml(absolute));
-    else if (entry.name.endsWith('.html') && !excludedFiles.has(entry.name)) {
+    else if (entry.name.endsWith('.html') && !excludedFiles.has(entry.name) && !isNoindex(absolute)) {
       files.push(path.relative(root, absolute).replace(/\\/g, '/'));
     }
   }

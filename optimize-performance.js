@@ -116,7 +116,7 @@ function optimizeImages(html) {
     updated = updated.replace(/>$/, ` width="${width}" height="${height}">`);
 
     if (isLogo) {
-      updated = updated.replace(/\s+alt=["'][^"']*["']/i, ' alt="Tutorservices home tuition and online tutoring logo"');
+      updated = updated.replace(/\s+alt=["'][^"']*["']/i, ' alt="TutorServices home tuition and online tutoring logo"');
     } else if (localDetails) {
       updated = updated.replace(/\s+alt=["'][^"']*["']/i, ` alt="${localDetails.alt}"`);
     }

@@ -43,7 +43,7 @@ const clusters = {
       ['services.html', 'Compare learning formats', 'See home, online, offline, individual and group tuition.'],
       ['locations.html', 'Find support in your area', 'Check Delhi tutor matching and online tuition across India.'],
       ['class-10-board-exam-preparation.html', 'Build a board-exam plan', 'Organise revision, written practice and sample papers.'],
-      ['spoken-english-guide.html', 'Practise confident English', 'Follow a simple routine for speaking and listening skills.']
+      ['spoken-english-practice-routine-beginners.html', 'Practise confident English', 'Follow a simple routine for speaking and listening skills.']
     ]
   },
   'student-registration.html': {
@@ -58,7 +58,7 @@ const clusters = {
   },
   'tutor-registration.html': {
     heading: 'Understand student and service needs',
-    intro: 'Review the services, areas and parent expectations connected with Tutorservices enquiries.',
+    intro: 'Review the services, areas and parent expectations connected with TutorServices enquiries.',
     links: [
       ['services.html', 'Review teaching opportunities', 'See the academic and skill-learning services offered to families.'],
       ['locations.html', 'Explore service areas', 'Understand local Delhi enquiries and online teaching reach.'],
@@ -116,7 +116,7 @@ const clusters = {
     heading: 'Build an effective online learning plan',
     intro: 'Connect better study habits with the right service, location flexibility and tutor request.',
     links: [
-      ['services.html', 'Review online and personal tuition', 'Compare the formats available through Tutorservices.'],
+      ['services.html', 'Review online and personal tuition', 'Compare the formats available through TutorServices.'],
       ['locations.html', 'Learn where online support reaches', 'See local Delhi matching and online tuition across India.'],
       ['student-registration.html', 'Request an online tutor', 'Share the student’s class, subjects and preferred schedule.']
     ]
@@ -128,15 +128,6 @@ const clusters = {
       ['courses.html', 'Review Class 10 subjects', 'Browse mathematics, science, languages and computer learning.'],
       ['locations.html', 'Check tutor availability', 'Explore Delhi home tuition or online support across India.'],
       ['student-registration.html', 'Ask for exam support', 'Share weak subjects, board and preferred class timings.']
-    ]
-  },
-  'spoken-english-guide.html': {
-    heading: 'Continue building communication skills',
-    intro: 'Connect daily practice with available learning services, flexible locations and online guidance.',
-    links: [
-      ['services.html', 'Explore spoken-English support', 'Review personal, online and group learning formats.'],
-      ['locations.html', 'Check local or online options', 'See Delhi service areas and nationwide online availability.'],
-      ['student-registration.html', 'Enquire about English classes', 'Share the learner’s level, goals and preferred timings.']
     ]
   }
 };
@@ -158,7 +149,7 @@ Object.assign(clusters, {
     links: [
       ['online-learning-tips.html', 'Build better online habits', 'Prepare the device, participate actively and revise after class.'],
       ['courses.html', 'Browse online subjects', 'Explore academic, language, commerce and technology learning.'],
-      ['spoken-english-guide.html', 'Practise spoken English online', 'Use guided conversation, listening and feedback.'],
+      ['spoken-english-practice-routine-beginners.html', 'Practise spoken English online', 'Use guided conversation, listening and feedback.'],
       ['student-registration.html', 'Request an online tutor', 'Share subjects, class level, goals and preferred timing.']
     ]
   },

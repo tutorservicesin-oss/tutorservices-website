@@ -6,7 +6,7 @@ const siteUrl = 'https://www.tutorservices.in';
 
 const pages = {
   'home-tuition.html': {
-    title: 'Home Tuition in India | Personal Home Tutors | Tutorservices',
+    title: 'Home Tuition in India | Personal Home Tutors | TutorServices',
     description: 'Find home tuition for Class 1 to 12, CBSE, ICSE and State Boards. Request a personal tutor by subject, class, locality and preferred timing.',
     keywords: 'home tuition India, home tutor near me, private tutor, one to one home tuition',
     heading: 'Personalised home tuition for every class and subject.',
@@ -20,7 +20,7 @@ const pages = {
     audiences: [['Primary learners', 'Build reading, writing, numeracy and confident study habits.'], ['Middle-school students', 'Strengthen concepts as subjects become more specialised.'], ['Board-exam students', 'Combine chapter revision, written practice and regular tests.']]
   },
   'online-tuition.html': {
-    title: 'Online Tuition in India | Live Online Tutors | Tutorservices',
+    title: 'Online Tuition in India | Live Online Tutors | TutorServices',
     description: 'Find online tuition for school subjects, spoken English, coding and exam preparation. Learn from home with flexible tutor matching across India.',
     keywords: 'online tuition India, online tutor, live online classes, online classes for students',
     heading: 'Live online tuition from anywhere in India.',
@@ -34,7 +34,7 @@ const pages = {
     audiences: [['Students outside major cities', 'Access subject tutors without depending only on local supply.'], ['Busy school students', 'Reduce travel and fit lessons into a practical weekly schedule.'], ['Skill learners', 'Learn spoken English, coding or computers through guided online practice.']]
   },
   'classes.html': {
-    title: 'Tuition by Class | Class 1 to 12 Tutors | Tutorservices',
+    title: 'Tuition by Class | Class 1 to 12 Tutors | TutorServices',
     description: 'Explore tuition support by class from primary school to Class 12 for CBSE, ICSE and State Boards, with home and online tutor options.',
     keywords: 'tuition by class, Class 1 to 12 tutor, primary tuition, Class 10 tutor, Class 12 tutor',
     heading: 'Tuition support from primary school to Class 12.',
@@ -48,7 +48,7 @@ const pages = {
     audiences: [['Primary stage', 'Use simple explanations, repetition and regular foundational practice.'], ['Secondary stage', 'Connect concepts across chapters and improve answer-writing accuracy.'], ['Senior-secondary stage', 'Focus on stream subjects, board patterns and future entrance goals.']]
   },
   'exam-preparation.html': {
-    title: 'Exam Preparation Tuition | Board and Competitive Exams | Tutorservices',
+    title: 'Exam Preparation Tuition | Board and Competitive Exams | TutorServices',
     description: 'Find tutoring for school tests, Class 10 and 12 board exams and competitive-exam foundations with revision, practice tests and personalised guidance.',
     keywords: 'exam preparation tuition, board exam tutor, Class 10 coaching, Class 12 tuition, competitive exam foundation',
     heading: 'Structured tuition for school, board and foundation exams.',
@@ -68,11 +68,11 @@ function analytics() {
 }
 
 function navbar() {
-  return `<header class="site-header"><nav class="navbar navbar-expand-lg fixed-top"><div class="container"><a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="Tutorservices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">tutorservices<small>Learn Smarter, Achieve Faster</small></span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link" href="/">Home</a></li><li class="nav-item"><a class="nav-link" href="/home-tuition">Home Tuition</a></li><li class="nav-item"><a class="nav-link" href="/online-tuition">Online Tuition</a></li><li class="nav-item"><a class="nav-link" href="/courses">Subjects</a></li><li class="nav-item"><a class="nav-link" href="/classes">Classes</a></li><li class="nav-item"><a class="btn btn-sm btn-brand ms-lg-3" href="/student-registration">Book Demo</a></li></ul></div></div></nav></header>`;
+  return `<header class="site-header"><nav class="navbar navbar-expand-lg fixed-top"><div class="container"><a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="TutorServices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">TutorServices<small>Learn Smarter, Achieve Faster</small></span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link" href="/">Home</a></li><li class="nav-item"><a class="nav-link" href="/home-tuition">Home Tuition</a></li><li class="nav-item"><a class="nav-link" href="/online-tuition">Online Tuition</a></li><li class="nav-item"><a class="nav-link" href="/courses">Subjects</a></li><li class="nav-item"><a class="nav-link" href="/classes">Classes</a></li><li class="nav-item"><a class="btn btn-sm btn-brand ms-lg-3" href="/student-registration">Book Demo</a></li></ul></div></div></nav></header>`;
 }
 
 function footer() {
-  return `<footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-4"><a class="footer-brand" href="/">tutorservices</a><p>Home, online and exam-focused tutoring support across India.</p></div><div class="col-6 col-lg-2"><h3>Topics</h3><a href="/home-tuition">Home Tuition</a><a href="/online-tuition">Online Tuition</a><a href="/courses">Subjects</a></div><div class="col-6 col-lg-2"><h3>Explore</h3><a href="/classes">Classes</a><a href="/exam-preparation">Exams</a><a href="/locations">Cities</a></div><div class="col-lg-4"><h3>Enquire</h3><a href="/student-registration">Book a Free Demo</a><a href="/tutor-registration">Become a Tutor</a><a href="/contact">Contact</a></div></div><div class="footer-bottom">&copy; 2026 Tutorservices. Learn Smarter, Achieve Faster.</div></div></footer>`;
+  return `<footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-4"><a class="footer-brand" href="/">TutorServices</a><p>Home, online and exam-focused tutoring support across India.</p></div><div class="col-6 col-lg-2"><h3>Topics</h3><a href="/home-tuition">Home Tuition</a><a href="/online-tuition">Online Tuition</a><a href="/courses">Subjects</a></div><div class="col-6 col-lg-2"><h3>Explore</h3><a href="/classes">Classes</a><a href="/exam-preparation">Exams</a><a href="/locations">Cities</a></div><div class="col-lg-4"><h3>Enquire</h3><a href="/student-registration">Book a Free Demo</a><a href="/tutor-registration">Become a Tutor</a><a href="/contact">Contact</a></div></div><div class="footer-bottom">&copy; 2026 TutorServices. Learn Smarter, Achieve Faster.</div></div></footer>`;
 }
 
 function renderPage(fileName, page) {
@@ -87,7 +87,7 @@ function renderPage(fileName, page) {
   <title>${page.title}</title>
   <meta name="description" content="${page.description}"><meta name="keywords" content="${page.keywords}"><meta name="robots" content="index, follow">
   <link rel="canonical" href="${siteUrl}${route}">
-  <meta property="og:title" content="${page.title}"><meta property="og:description" content="${page.description}"><meta property="og:type" content="website"><meta property="og:url" content="${siteUrl}${route}"><meta property="og:site_name" content="Tutorservices"><meta property="og:image" content="${siteUrl}${page.image}"><meta property="og:image:alt" content="${page.imageAlt}">
+  <meta property="og:title" content="${page.title}"><meta property="og:description" content="${page.description}"><meta property="og:type" content="website"><meta property="og:url" content="${siteUrl}${route}"><meta property="og:site_name" content="TutorServices"><meta property="og:image" content="${siteUrl}${page.image}"><meta property="og:image:alt" content="${page.imageAlt}">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${page.title}"><meta name="twitter:description" content="${page.description}"><meta name="twitter:image" content="${siteUrl}${page.image}"><meta name="twitter:image:alt" content="${page.imageAlt}"><meta name="theme-color" content="#050816">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Poppins:wght@400;500;600;700&amp;display=optional" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Poppins:wght@400;500;600;700&amp;display=optional"></noscript>
   <link rel="stylesheet" href="layout.min.css"><link rel="stylesheet" href="style.min.css?v=20260721-neon3">
@@ -99,15 +99,15 @@ function renderPage(fileName, page) {
 <body>
   ${navbar()}
   <main>
-    <section class="page-hero"><div class="container"><span class="eyebrow">Tutorservices Learning Hub</span><h1>${page.heading}</h1><p>${page.lead}</p><div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-brand" href="/student-registration">Request a Tutor</a><a class="btn btn-light" href="/contact">Ask a Question</a></div></div></section>
+    <section class="page-hero"><div class="container"><span class="eyebrow">TutorServices Learning Hub</span><h1>${page.heading}</h1><p>${page.lead}</p><div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-brand" href="/student-registration">Request a Tutor</a><a class="btn btn-light" href="/contact">Ask a Question</a></div></div></section>
     <section class="section-padding"><div class="container"><div class="row g-5 align-items-center"><div class="col-lg-6"><img class="rounded-media" src="${page.image}" alt="${page.imageAlt}" width="1000" height="750"></div><div class="col-lg-6"><span class="section-kicker">Pillar Guide</span><h2>${page.introTitle}</h2><p>${page.intro}</p><a class="btn btn-outline-brand" href="/student-registration">Share Learning Requirements</a></div></div></div></section>
     <section class="section-padding bg-cream"><div class="container"><div class="section-title text-center"><span class="section-kicker">Core Benefits</span><h2>What this learning option covers</h2></div><div class="row g-4">${cards}</div></div></section>
     <section class="section-padding"><div class="container"><div class="section-title"><span class="section-kicker">Learning Needs</span><h2>${page.audienceTitle}</h2></div><div class="row g-4">${audiences}</div></div></section>
-    <section class="cta-split"><div class="container"><div class="cta-panel dark"><span class="section-kicker">Next Step</span><h2>Tell us the class, subject, board and preferred mode.</h2><p>Submit a complete requirement so Tutorservices can review the most relevant tutor options.</p><a class="btn btn-light" href="/student-registration">Book a Free Demo</a></div></div></section>
+    <section class="cta-split"><div class="container"><div class="cta-panel dark"><span class="section-kicker">Next Step</span><h2>Tell us the class, subject, board and preferred mode.</h2><p>Submit a complete requirement so TutorServices can review the most relevant tutor options.</p><a class="btn btn-light" href="/student-registration">Book a Free Demo</a></div></div></section>
     <!-- Topic cluster links -->
   </main>
   ${footer()}
-  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call Tutorservices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
   <script src="script.min.js"></script>
   <script src="/luxe.js?v=3" defer></script>
 </body>

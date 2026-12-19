@@ -25,7 +25,7 @@ const clusters = {
       ['online-learning-tips.html', 'Online learning tips', 'Prepare, participate and revise effectively.'],
       ['courses.html', 'Online subjects and courses', 'Browse academic and skill-learning options.'],
       ['student-registration.html', 'Request an online tutor', 'Submit class, subject and timing details.'],
-      ['spoken-english-guide.html', 'Online spoken English practice', 'Build fluency through guided conversation.']
+      ['spoken-english-practice-routine-beginners.html', 'Online spoken English practice', 'Build fluency through guided conversation.']
     ],
     related: ['subjects', 'classes']
   },
@@ -41,7 +41,7 @@ const clusters = {
       ['subjects/chemistry-tuition.html', 'Chemistry tuition', 'Build concepts, reactions, numericals and exam readiness.'],
       ['subjects/biology-tuition.html', 'Biology tuition', 'Build concepts, diagrams, recall and exam readiness.'],
       ['courses.html', 'Browse current subject options', 'Review academic, language, commerce and technology courses.'],
-      ['spoken-english-guide.html', 'Spoken English guide', 'Improve speaking, listening and vocabulary.'],
+      ['spoken-english-practice-routine-beginners.html', 'Spoken English guide', 'Improve speaking, listening and vocabulary.'],
       ['class-10-board-exam-preparation.html', 'Class 10 subject preparation', 'Plan revision across board subjects.'],
       ['student-registration.html', 'Request a subject tutor', 'State the exact subject and learning goal.']
     ],
@@ -109,7 +109,7 @@ const clusters = {
     members: [
       ['languages/spoken-english-classes.html', 'Spoken English classes', 'Build practical fluency, pronunciation, vocabulary and communication confidence.'],
       ['languages/english-grammar-classes.html', 'English grammar classes', 'Strengthen sentence construction, grammar accuracy and practical writing.'],
-      ['spoken-english-guide.html', 'Spoken English guide', 'Build fluency through conversation, listening and vocabulary practice.'],
+      ['spoken-english-practice-routine-beginners.html', 'Spoken English guide', 'Build fluency through conversation, listening and vocabulary practice.'],
       ['subjects/english-tuition.html', 'Academic English tuition', 'Strengthen grammar, comprehension, writing and literature.']
     ],
     related: ['subjects', 'onlineTuition']
@@ -150,7 +150,6 @@ const pageCluster = {
   'subjects/chemistry-tuition.html': 'subjects',
   'subjects/biology-tuition.html': 'subjects',
   'courses.html': 'subjects',
-  'spoken-english-guide.html': 'subjects',
   'boards.html': 'boards',
   'boards/cbse-tuition.html': 'boards',
   'boards/icse-tuition.html': 'boards',

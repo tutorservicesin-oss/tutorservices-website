@@ -14,7 +14,7 @@ Read this before changing anything in this folder.
 
 - A plain static website (HTML, CSS and JS, no build step) hosted on **Vercel**. Every push to `main` on GitHub deploys live.
 - `vercel.json` sets clean URLs (`/about` serves `about.html`), no trailing slash, redirects and cache headers. CSS and JS are cached for 1 hour, so returning visitors may see changes up to an hour late.
-- About 194 pages: main pages, plus guides and blog posts at the top level, plus the folders `boards/`, `cities/`, `classes/`, `subjects/`, `languages/` and `competitive-exams/`.
+- About 121 page files (109 indexable after the Dec 2026 SEO consolidation): main pages, plus guides at the top level, plus the folders `boards/`, `cities/`, `classes/`, `subjects/`, `languages/` and `competitive-exams/`.
 
 ## Current design (live since 5 Dec 2026)
 
@@ -71,9 +71,22 @@ Since 15 Dec 2026 the real website folder sits **inside** an old copy of the sit
 
 If you were opened on the outer folder, switch to the inner one before changing anything.
 
+## SEO structure (since the Dec 2026 consolidation)
+
+Based on the 13 Dec 2026 SEO health check, pages that competed for the same search were merged:
+
+- **`seo-redirect-map.json`** lists 73 retired guide URLs and the main page each one now 301-redirects to (the redirects live in `vercel.json`). These are the one exception to "keep the page URLs": **never recreate any URL in that file**, and never add a new guide that targets the same search as an existing main page. Improve the main page instead.
+- **One main page per topic:** the `/cities/`, `/classes/`, `/boards/`, `/subjects/`, `/languages/` and `/competitive-exams/` pages are the main pages. Guides should answer a different, specific question (a how-to, a comparison, a checklist) and link to their main page.
+- **Templated guides still waiting for a rewrite are `noindex, follow`** (12 pages, e.g. `flexible-tuition-timings-for-students`). To bring one back: rewrite it with real, specific content (no repeated paragraphs, no swapped-in topic phrase), set robots to `index, follow`, update `dateModified`, add it to a group in `generate-blog-resource-index.js`, then run `node generate-blog-resource-index.js` and `node generate-sitemap.js`. If it cannot be made specific, add it to the redirect map instead.
+- **Sitemap:** `generate-sitemap.js` skips noindexed and redirected pages and takes `lastmod` from each page's own `dateModified`. Change `dateModified` only when the content really changes.
+- **Structured data:** do not add Review or AggregateRating markup about TutorServices itself (Google treats it as self-serving; `validate-trust-signals.js` now fails if it appears). Visible testimonials are fine.
+- **Brand spelling:** always **TutorServices**.
+- **No meta keywords tags** (removed sitewide). Keep meta descriptions around 120 to 155 characters.
+- `scripts/generate-location-blogs.mjs` is retired (it produced the duplicate location guides).
+
 ## Old reports
 
-`crawlability-audit-report.md`, `url-audit-report.md`, `seo-discoverability-report.md`, `phase-2-*` and similar reports are old snapshots with outdated page counts. For current numbers, run `node audit-urls.js` and `node audit-seo-site.js`: on 5 Dec 2026 they reported 192 pages, 5,478 internal links and 0 problems.
+`crawlability-audit-report.md`, `url-audit-report.md`, `seo-discoverability-report.md`, `phase-2-*`, `seo-page-inventory.csv` and similar reports are old snapshots with outdated page counts and URLs. For current numbers, run `node audit-urls.js` and `node audit-seo-site.js`: on 19 Dec 2026 they reported 109 indexable pages, 3,742 internal links and 0 problems.
 
 ## Useful files
 
@@ -82,7 +95,12 @@ If you were opened on the outer folder, switch to the inner one before changing 
 - `IMPROVEMENT_LOG.md`: log of the daily automated improvements.
 - `validate-*.js` and `audit-*.js`: site checks. Run them with Node.
 
-## Still open (as of 9 Dec 2026)
+## Still open (as of 19 Dec 2026)
+
+- SEO: a real author for guides. Articles are credited to the TutorServices Editorial Team; switching to a named person needs the owner's confirmed bio and qualifications.
+- SEO: real local details for the city pages (areas where tutors are currently active, typical fee ranges by class). Do not invent these.
+- SEO: rewrite the 12 noindexed templated guides one at a time (see "SEO structure").
+- SEO: after the merge goes live, check Google Search Console (Pages report) and resubmit the sitemap.
 
 - AI photos for the main pages, waiting on image credits.
 - Google Business Profile: the profile already exists under another Google account, which the owner needs to find.

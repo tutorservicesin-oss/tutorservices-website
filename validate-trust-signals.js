@@ -3,7 +3,7 @@ const path = require('path');
 
 const root = __dirname;
 const excludedFiles = new Set(['google4e98645dcf787467.html']);
-const articles = new Set(['benefits-of-home-tuition.html', 'best-home-tuition-services-india.html', 'online-learning-tips.html', 'class-10-board-exam-preparation.html', 'spoken-english-guide.html']);
+const articles = new Set(['benefits-of-home-tuition.html', 'best-home-tuition-services-india.html', 'online-learning-tips.html', 'class-10-board-exam-preparation.html']);
 const files = fs.readdirSync(root).filter((fileName) => fileName.endsWith('.html') && !excludedFiles.has(fileName));
 const errors = [];
 let reviewCount = 0;
@@ -39,7 +39,8 @@ for (const fileName of files) {
 const servicesHtml = fs.readFileSync(path.join(root, 'services.html'), 'utf8');
 const profileCount = (servicesHtml.match(/class="tutor-profile-card"/g) || []).length;
 if (profileCount !== 3 || !servicesHtml.includes('These are capability categories, not fictional individual tutor endorsements')) errors.push('services.html: tutor capability profiles or disclosure missing');
-if (reviewCount < 1) errors.push('No Review schema found for visible testimonials');
+// Google does not allow review or rating markup that a business adds about itself (self-serving reviews).
+if (reviewCount > 0) errors.push('Remove Review/AggregateRating schema about TutorServices itself: self-serving review markup is not eligible and risks a manual action');
 
 if (errors.length) {
   console.error(errors.join('\n'));

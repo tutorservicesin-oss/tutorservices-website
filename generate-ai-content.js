@@ -4,38 +4,29 @@ const path = require('path');
 const root = __dirname;
 
 const pages = {
-  'index.html': {
-    term: 'home tuition bureau',
-    definition: 'A home tuition bureau connects students and parents with tutors based on class, board, subject, location, schedule and preferred learning mode.',
-    summary: 'Tutorservices accepts the learning requirement, identifies a suitable tutor and helps the family arrange a demo before regular classes begin.',
-    takeaways: ['Home, online, offline and group options are available.', 'Tutor matching uses the student’s academic and scheduling needs.', 'Parents can request a demo before deciding.'],
-    steps: ['Share the class, board, subjects, city and preferred timing.', 'Review the tutor match suggested for the requirement.', 'Attend a demo and discuss learning goals.', 'Confirm the schedule and monitor progress.'],
-    comparisonTitle: 'Compare tuition formats',
-    comparison: [['Home tuition', 'Personal face-to-face support', 'Learning at the student’s home'], ['Online tuition', 'Flexible location and scheduling', 'Access from anywhere in India'], ['Group classes', 'Students comfortable learning together', 'Peer discussion and shared practice']]
-  },
   'about.html': {
-    term: 'Tutorservices',
-    definition: 'Tutorservices is a tuition-matching service that helps students and parents find tutors for school subjects, skills and exam preparation in India.',
+    term: 'TutorServices',
+    definition: 'TutorServices is a tuition-matching service that helps students and parents find tutors for school subjects, skills and exam preparation in India.',
     summary: 'Founded by Meenakshi Sharma, the service supports home and online learning while also helping tutors connect with relevant teaching enquiries.',
     takeaways: ['The service supports students, parents and tutors.', 'Matching considers subject, board, location and timing.', 'Academic and skill-based learning options are included.'],
-    steps: ['A family submits a clear learning requirement.', 'Tutorservices reviews the subject and location details.', 'A suitable tutor is identified for discussion or demo.', 'The family and tutor agree on goals, schedule and classes.'],
-    comparisonTitle: 'Tutorservices roles at a glance',
+    steps: ['A family submits a clear learning requirement.', 'TutorServices reviews the subject and location details.', 'A suitable tutor is identified for discussion or demo.', 'The family and tutor agree on goals, schedule and classes.'],
+    comparisonTitle: 'TutorServices roles at a glance',
     comparison: [['Students', 'Clear concepts and regular practice', 'Matched learning support'], ['Parents', 'A simpler tutor search', 'Requirement-based assistance'], ['Tutors', 'Relevant teaching opportunities', 'Student enquiry connections']],
-    faqs: [['Who founded Tutorservices?', 'Tutorservices was founded by Meenakshi Sharma to help families find suitable tutors and help educators connect with teaching enquiries.'], ['Does Tutorservices teach students directly?', 'Tutorservices primarily helps match students with tutors. The selected tutor delivers the classes in the agreed mode and schedule.'], ['Which learners can use Tutorservices?', 'School students, exam learners, spoken English learners and students seeking computer or hobby classes can submit an enquiry.']]
+    faqs: [['Who founded TutorServices?', 'TutorServices was founded by Meenakshi Sharma to help families find suitable tutors and help educators connect with teaching enquiries.'], ['Does TutorServices teach students directly?', 'TutorServices primarily helps match students with tutors. The selected tutor delivers the classes in the agreed mode and schedule.'], ['Which learners can use TutorServices?', 'School students, exam learners, spoken English learners and students seeking computer or hobby classes can submit an enquiry.']]
   },
   'services.html': {
     term: 'tuition service',
     definition: 'A tuition service provides additional teaching support outside regular school through home, online, offline, individual or group classes.',
-    summary: 'Tutorservices covers Class 1 to 12 academics, competitive-exam preparation, spoken English, computer courses and selected hobby classes.',
+    summary: 'TutorServices covers Class 1 to 12 academics, competitive-exam preparation, spoken English, computer courses and selected hobby classes.',
     takeaways: ['Students can choose personal or group learning.', 'Home and online formats support different schedules.', 'Requirements can be subject-specific or cover several subjects.'],
     steps: ['Identify the student’s class, board and weak subjects.', 'Choose home, online, offline or group tuition.', 'Share the city, timing and learning goals.', 'Attend a demo and confirm the most suitable plan.'],
-    comparisonTitle: 'Compare Tutorservices learning options',
+    comparisonTitle: 'Compare TutorServices learning options',
     comparison: [['One-to-one classes', 'Focused help and doubt solving', 'One student'], ['Group classes', 'Discussion and shared practice', 'Small learner group'], ['Skill classes', 'English, computers or hobbies', 'Goal-based learners']],
     faqs: [['Which classes and boards are supported?', 'Tutor enquiries are accepted for Class 1 to 12 students studying under CBSE, ICSE and State Board syllabi.'], ['Can a student request only one subject?', 'Yes. Families can request a tutor for one subject, several subjects or a specific exam-preparation need.'], ['Are both online and offline services available?', 'Yes. Availability depends on the subject, tutor, city and preferred schedule stated in the enquiry.']]
   },
   'courses.html': {
-    term: 'Tutorservices course',
-    definition: 'A Tutorservices course is tutor-led learning support for an academic subject or practical skill, selected according to the learner’s level and goals.',
+    term: 'TutorServices course',
+    definition: 'A TutorServices course is tutor-led learning support for an academic subject or practical skill, selected according to the learner’s level and goals.',
     summary: 'Available areas include mathematics, science, languages, commerce, computer science, coding for children and spoken English.',
     takeaways: ['Course selection should match class level and learning goal.', 'Academic courses can follow school-board syllabi.', 'Skill courses focus on practical ability and regular practice.'],
     steps: ['Select the subject or skill the learner needs.', 'State the present level, class and board where relevant.', 'Choose a suitable learning mode and schedule.', 'Use the demo to confirm teaching style and course scope.'],
@@ -61,7 +52,7 @@ const pages = {
     steps: ['Enter personal and contact information.', 'Add qualifications and teaching experience.', 'List subject expertise and preferred location.', 'Upload the resume and submit the registration.'],
     comparisonTitle: 'What families assess in a tutor',
     comparison: [['Subject knowledge', 'Accurate explanations', 'Relevant qualification and expertise'], ['Teaching ability', 'Clear and patient instruction', 'Experience and demo performance'], ['Reliability', 'Regular classes and communication', 'Availability and professional conduct']],
-    faqs: [['Does registration guarantee student leads?', 'No. Registration allows Tutorservices to consider the tutor for suitable enquiries, but availability and matching are not guaranteed.'], ['Which resume details are useful?', 'Include qualifications, teaching experience, subjects, class levels, boards, locations and any relevant certifications.'], ['Can tutors teach online?', 'Yes. Tutors can indicate online teaching preferences along with offline or home-tuition locations.']]
+    faqs: [['Does registration guarantee student leads?', 'No. Registration allows TutorServices to consider the tutor for suitable enquiries, but availability and matching are not guaranteed.'], ['Which resume details are useful?', 'Include qualifications, teaching experience, subjects, class levels, boards, locations and any relevant certifications.'], ['Can tutors teach online?', 'Yes. Tutors can indicate online teaching preferences along with offline or home-tuition locations.']]
   },
   'contact.html': {
     term: 'tuition consultation',
@@ -71,11 +62,11 @@ const pages = {
     steps: ['Choose whether the enquiry concerns a student or tutor.', 'Provide complete and accurate requirement details.', 'Submit the relevant form or contact the team.', 'Confirm the next action during the follow-up.'],
     comparisonTitle: 'Choose the correct contact method',
     comparison: [['Student form', 'Tutor or demo requirement', 'Complete academic details'], ['Tutor form', 'Teaching registration', 'Qualifications and experience'], ['Phone or WhatsApp', 'Quick clarification', 'Short follow-up questions']],
-    faqs: [['What details should parents provide?', 'Share the student’s class, board, subjects, city, preferred mode, timings and main learning difficulty.'], ['How quickly will Tutorservices respond?', 'Response time depends on enquiry volume and tutor availability. Keep the submitted phone number reachable for follow-up.'], ['Can an enquiry be sent by WhatsApp?', 'Yes. WhatsApp can be used for an initial enquiry, although the registration forms collect more complete matching information.']]
+    faqs: [['What details should parents provide?', 'Share the student’s class, board, subjects, city, preferred mode, timings and main learning difficulty.'], ['How quickly will TutorServices respond?', 'Response time depends on enquiry volume and tutor availability. Keep the submitted phone number reachable for follow-up.'], ['Can an enquiry be sent by WhatsApp?', 'Yes. WhatsApp can be used for an initial enquiry, although the registration forms collect more complete matching information.']]
   },
   'blog.html': {
-    term: 'Tutorservices education blog',
-    definition: 'The Tutorservices education blog is a practical resource for parents, students and tutors covering tuition choices, study methods, exams and communication skills.',
+    term: 'TutorServices education blog',
+    definition: 'The TutorServices education blog is a practical resource for parents, students and tutors covering tuition choices, study methods, exams and communication skills.',
     summary: 'Articles are organised around common questions so readers can understand an issue, compare options and take a clear next step.',
     takeaways: ['Parent guides explain tutor selection and tuition formats.', 'Student guides cover revision, exams and online learning.', 'Skill guides support spoken English and computer learning.'],
     steps: ['Choose the topic closest to the current learning need.', 'Read the definition and key recommendations first.', 'Use the steps or comparison to make a practical plan.', 'Visit the related service or registration page if support is needed.'],
@@ -86,7 +77,7 @@ const pages = {
   'locations.html': {
     term: 'tuition service area',
     definition: 'A tuition service area is a city or locality where home or offline tutor matching may be available; online tuition can serve learners beyond those local boundaries.',
-    summary: 'Tutorservices focuses on Delhi-area home tuition enquiries and supports online tuition requirements from students across India.',
+    summary: 'TutorServices focuses on Delhi-area home tuition enquiries and supports online tuition requirements from students across India.',
     takeaways: ['Local availability depends on tutor supply and timing.', 'Online tuition is not limited by neighbourhood.', 'Always provide a precise city and locality in the enquiry.'],
     steps: ['Check whether home or online tuition is preferred.', 'Provide the city, locality and nearby landmark where useful.', 'Add the subject, class and preferred schedule.', 'Review the available tutor option before confirming.'],
     comparisonTitle: 'Compare location-based options',
@@ -128,15 +119,6 @@ const pages = {
     steps: ['List every chapter and mark current confidence.', 'Set weekly targets for concepts and written practice.', 'Begin timed sample papers after core revision.', 'Analyse mistakes and repeat weak question types.'],
     comparisonTitle: 'Board-exam preparation phases',
     comparison: [['Concept phase', 'Complete chapters and doubts', 'Textbook questions and notes'], ['Revision phase', 'Strengthen recall and connections', 'Short notes and mixed practice'], ['Mock phase', 'Improve speed and accuracy', 'Timed papers and error logs']]
-  },
-  'spoken-english-guide.html': {
-    term: 'spoken English fluency',
-    definition: 'Spoken English fluency is the ability to express ideas clearly and naturally with understandable pronunciation, suitable vocabulary and practical grammar.',
-    summary: 'Fluency improves through frequent speaking, careful listening, useful phrase practice and specific feedback.',
-    takeaways: ['Speak every day instead of waiting for perfect grammar.', 'Learn phrases in context rather than isolated words.', 'Record, review and correct repeated mistakes.'],
-    steps: ['Choose a familiar topic and prepare key phrases.', 'Speak aloud for several minutes without stopping.', 'Listen to the recording and note unclear parts.', 'Repeat the task using corrected vocabulary and pronunciation.'],
-    comparisonTitle: 'Compare spoken-English learning formats',
-    comparison: [['Self-practice', 'Building a daily habit', 'Flexible but limited feedback'], ['One-to-one class', 'Personal correction and goals', 'Focused speaking time'], ['Group class', 'Conversation with several learners', 'Varied interaction and confidence practice']]
   }
 };
 

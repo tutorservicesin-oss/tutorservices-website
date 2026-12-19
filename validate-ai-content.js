@@ -2,7 +2,9 @@ const fs = require('fs');
 const path = require('path');
 
 const root = __dirname;
-const excludedFiles = new Set(['google4e98645dcf787467.html']);
+// index.html is excluded on purpose: the embedded 'What is a home tuition bureau' article was removed from the
+// homepage in the Dec 2026 SEO work so the homepage stays focused on the service.
+const excludedFiles = new Set(['google4e98645dcf787467.html', 'index.html']);
 const pages = fs.readdirSync(root)
   .filter((fileName) => fileName.endsWith('.html') && !excludedFiles.has(fileName))
   .sort();

@@ -7,7 +7,7 @@ This non-destructive map assigns existing pages to natural keyword clusters for 
 Primary vocabulary: parent guides, tutor selection, study planning, tuition tips, exam preparation guides
 
 - `/blog` -> `blog.html` | Title: Education Blog | Tuition, Study & Exam Guides India
-- `/spoken-english-guide` -> `spoken-english-guide.html` | Title: Spoken English Guide to Fluency | TutorServices India
+- `/spoken-english-practice-routine-beginners` -> `spoken-english-practice-routine-beginners.html` | Title: Spoken English Guide to Fluency | TutorServices India
 
 ## Board tuition
 
@@ -66,7 +66,7 @@ Primary vocabulary: tuition services, academic coaching, group tuition, one-to-o
 - `/offline-tuition` -> `offline-tuition.html` | Title: Offline Tuition in India | Local Classes & Tutors
 - `/one-to-one-tuition` -> `one-to-one-tuition.html` | Title: One-to-One Tuition in India | Verified Personal Tutors
 - `/one-to-one-vs-group-tuition` -> `one-to-one-vs-group-tuition.html` | Title: One-to-One Tuition vs Group Tuition: A Practical TutorServices Guide
-- `/private-tutor-in-rohini-school-students` -> `private-tutor-in-rohini-school-students.html` | Title: Rohini Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/delhi/rohini-home-tuition` -> `cities/delhi/rohini-home-tuition.html` | Title: Rohini Home Tuition Guide | Find Tutors with TutorServices
 - `/services` -> `services.html` | Title: Tuition Services in India | Home & Online Tutors Today
 - `/student-registration` -> `student-registration.html` | Title: Request a Tutor | Book a Free Demo Class Today India
 - `/tutor-matching-checklist-for-parents` -> `tutor-matching-checklist-for-parents.html` | Title: Tutor Matching Checklist: A Practical TutorServices Guide
@@ -78,7 +78,7 @@ Primary vocabulary: home tuition, home tutor, private tutor, tuition at home, ho
 
 - `/benefits-of-home-tuition` -> `benefits-of-home-tuition.html` | Title: Benefits of Home Tuition for Students | TutorServices
 - `/best-home-tuition-services-india` -> `best-home-tuition-services-india.html` | Title: How to Choose Home Tuition Services in India | Parent Guide
-- `/home-tuition-on-golf-course-road-gurugram` -> `home-tuition-on-golf-course-road-gurugram.html` | Title: Golf Course Road, Gurugram Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/gurugram` -> `cities/gurugram.html` | Title: Golf Course Road, Gurugram Home Tuition Guide | Find Tutors with TutorServices
 - `/home-tuition` -> `home-tuition.html` | Title: Home Tuition in India | Verified Personal Tutors Near You
 
 ## Homepage / core tutor discovery
@@ -97,16 +97,16 @@ Primary vocabulary: home tuition in Delhi NCR, home tutor in Delhi, tutor in Gur
 - `/cities/delhi/south-delhi-home-tuition` -> `cities/delhi/south-delhi-home-tuition.html` | Title: Verified Home Tuition in South Delhi | TutorServices India
 - `/cities/delhi` -> `cities/delhi.html` | Title: Home Tuition in Delhi with Verified Tutors | TutorServices
 - `/cities` -> `cities.html` | Title: Home Tuition Locations and Verified Tutors | TutorServices
-- `/home-tuition-in-delhi-parent-guide` -> `home-tuition-in-delhi-parent-guide.html` | Title: Delhi Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/delhi` -> `cities/delhi.html` | Title: Delhi Home Tuition Guide | Find Tutors with TutorServices
 - `/home-tuition-in-greater-noida-guide` -> `home-tuition-in-greater-noida-guide.html` | Title: Greater Noida Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tuition-in-gurugram-parent-guide` -> `home-tuition-in-gurugram-parent-guide.html` | Title: Gurugram Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tuition-in-noida-parent-guide` -> `home-tuition-in-noida-parent-guide.html` | Title: Noida Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tuition-in-noida-sector-137` -> `home-tuition-in-noida-sector-137.html` | Title: Noida Sector 137 Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tuition-in-south-delhi-guide` -> `home-tuition-in-south-delhi-guide.html` | Title: South Delhi Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tutor-in-dlf-phase-2-gurugram` -> `home-tutor-in-dlf-phase-2-gurugram.html` | Title: DLF Phase 2, Gurugram Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tutor-in-dwarka-parent-checklist` -> `home-tutor-in-dwarka-parent-checklist.html` | Title: Dwarka Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tutor-in-greater-noida-west` -> `home-tutor-in-greater-noida-west.html` | Title: Greater Noida West Home Tuition Guide | Find Tutors with TutorServices
-- `/home-tutor-in-noida-sector-62` -> `home-tutor-in-noida-sector-62.html` | Title: Noida Sector 62 Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/gurugram` -> `cities/gurugram.html` | Title: Gurugram Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/noida` -> `cities/noida.html` | Title: Noida Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/noida` -> `cities/noida.html` | Title: Noida Sector 137 Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/delhi/south-delhi-home-tuition` -> `cities/delhi/south-delhi-home-tuition.html` | Title: South Delhi Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/gurugram` -> `cities/gurugram.html` | Title: DLF Phase 2, Gurugram Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/delhi/dwarka-home-tuition` -> `cities/delhi/dwarka-home-tuition.html` | Title: Dwarka Home Tuition Guide | Find Tutors with TutorServices
+- `/home-tuition-in-greater-noida-guide` -> `home-tuition-in-greater-noida-guide.html` | Title: Greater Noida West Home Tuition Guide | Find Tutors with TutorServices
+- `/cities/noida` -> `cities/noida.html` | Title: Noida Sector 62 Home Tuition Guide | Find Tutors with TutorServices
 
 ## Online tuition
 

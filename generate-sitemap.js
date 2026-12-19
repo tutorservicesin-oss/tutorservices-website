@@ -2,7 +2,15 @@ const fs = require('fs');
 const path = require('path');
 
 const projectRoot = __dirname;
-const excludedFiles = new Set(['google4e98645dcf787467.html', 'how-to-find-home-tutor-near-me-safely.html', 'online-tuition-across-india-student-guide.html']);
+const excludedFiles = new Set(['google4e98645dcf787467.html']);
+const excludedDirectories = new Set(['.git', 'node_modules', 'scripts', 'vendor', 'assets', 'api', 'marketing', 'v11', '.github', '.claude']);
+// Merged pages (301-redirected in vercel.json) never belong in the sitemap.
+const redirectedRoutes = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, 'seo-redirect-map.json'), 'utf8'))));
+// Keep each URL's previous lastmod when a page has no date of its own, so dates only move when content changes.
+const previousLastmod = new Map();
+if (fs.existsSync(path.join(__dirname, 'sitemap.xml'))) {
+  for (const m of fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) previousLastmod.set(m[1], m[2]);
+}
 const mainPages = [
   'index.html',
   'about.html',
@@ -53,9 +61,13 @@ function findHtmlFiles(directory, relativeDirectory = '') {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     const relativePath = path.join(relativeDirectory, entry.name);
     const absolutePath = path.join(directory, entry.name);
-    if (entry.isDirectory()) return findHtmlFiles(absolutePath, relativePath);
+    if (entry.isDirectory()) return excludedDirectories.has(entry.name) ? [] : findHtmlFiles(absolutePath, relativePath);
     if (!entry.name.endsWith('.html') || excludedFiles.has(entry.name)) return [];
-    return [relativePath.replaceAll('\\', '/')];
+    const route = relativePath.replaceAll('\\', '/');
+    if (redirectedRoutes.has(route.replace(/\.html$/, ''))) return [];
+    const html = fs.readFileSync(absolutePath, 'utf8');
+    if (/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html)) return [];
+    return [route];
   });
 }
 
@@ -73,7 +85,10 @@ const htmlFiles = findHtmlFiles(projectRoot)
 
 const entries = htmlFiles.map((fileName) => {
   const canonicalUrl = getCanonicalUrl(fileName);
-  const modifiedDate = fs.statSync(path.join(projectRoot, fileName)).mtime.toISOString().slice(0, 10);
+  const html = fs.readFileSync(path.join(projectRoot, fileName), 'utf8');
+  // Use the page's own stated modified date (JSON-LD dateModified or article:modified_time), not the file time.
+  const stated = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})/) || html.match(/article:modified_time"\s+content="(\d{4}-\d{2}-\d{2})/);
+  const modifiedDate = stated ? stated[1] : (previousLastmod.get(canonicalUrl) || new Date().toISOString().slice(0, 10));
   const { changefreq, priority } = getPageSettings(fileName);
   return `  <url>\n    <loc>${canonicalUrl}</loc>\n    <lastmod>${modifiedDate}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
 });

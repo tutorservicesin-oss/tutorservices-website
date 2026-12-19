@@ -1,6 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 
+// Retired in the Dec 2026 SEO consolidation: these location guides competed with the
+// /cities/ pages and were merged into them with 301 redirects (see seo-redirect-map.json).
+// Running this would recreate duplicate pages, so it stops here.
+console.error("generate-location-blogs.mjs is retired. Improve the /cities/ pages instead.");
+process.exit(1);
+
 const root = process.cwd();
 const site = "https://www.tutorservices.in";
 const publishedDate = "2026-09-02";
@@ -297,7 +303,7 @@ function renderBlog(blog) {
   <header class="site-header">
     <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="TutorServices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">tutorservices<small>Learn Smarter, Achieve Faster</small></span></a>
+        <a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.png" alt="TutorServices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">TutorServices<small>Learn Smarter, Achieve Faster</small></span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav ms-auto align-items-lg-center">

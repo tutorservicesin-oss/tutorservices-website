@@ -51,12 +51,6 @@ const pageConfig = {
     breadcrumbs: [['Home', '/'], ['Blog', '/blog.html'], ['Class 10 Board Exam Preparation', '/class-10-board-exam-preparation.html']],
     isArticle: true,
     datePublished: '2026-07-20T00:00:00+05:30'
-  },
-  'spoken-english-guide.html': {
-    pageType: 'WebPage',
-    breadcrumbs: [['Home', '/'], ['Blog', '/blog.html'], ['Spoken English Guide', '/spoken-english-guide.html']],
-    isArticle: true,
-    datePublished: '2026-07-20T00:00:00+05:30'
   }
 };
 
@@ -95,15 +89,15 @@ function createBusiness(includeReviews = []) {
   const business = {
     '@type': ['Organization', 'LocalBusiness', 'EducationalOrganization'],
     '@id': businessId,
-    name: 'Tutorservices',
-    alternateName: 'Tutorservices.in',
+    name: 'TutorServices',
+    alternateName: 'TutorServices.in',
     url: `${siteUrl}/`,
     logo: {
       '@type': 'ImageObject',
       '@id': `${siteUrl}/#logo`,
       url: `${siteUrl}/assets/tutor-services-logo.png`,
       contentUrl: `${siteUrl}/assets/tutor-services-logo.png`,
-      caption: 'Tutorservices logo'
+      caption: 'TutorServices logo'
     },
     image: { '@id': `${siteUrl}/#logo` },
     slogan: 'Learn Smarter, Achieve Faster',
@@ -167,8 +161,8 @@ function createEditorialTeam() {
   return {
     '@type': 'Organization',
     '@id': editorialTeamId,
-    name: 'Tutorservices Editorial Team',
-    description: 'The Tutorservices team prepares education guidance from common parent and student enquiries and reviews it for service accuracy.',
+    name: 'TutorServices Editorial Team',
+    description: 'The TutorServices team prepares education guidance from common parent and student enquiries and reviews it for service accuracy.',
     url: `${siteUrl}/about`,
     parentOrganization: { '@id': businessId }
   };
@@ -179,8 +173,8 @@ function createWebsite() {
     '@type': 'WebSite',
     '@id': websiteId,
     url: `${siteUrl}/`,
-    name: 'Tutorservices',
-    alternateName: 'Tutorservices.in',
+    name: 'TutorServices',
+    alternateName: 'TutorServices.in',
     description: 'Home tuition, online tuition and educational services for students across India.',
     inLanguage: 'en-IN',
     publisher: { '@id': businessId }
@@ -380,7 +374,7 @@ function createSchemaGraph(fileName, html, config) {
     const service = {
       '@type': 'Service',
       '@id': `${canonicalUrl}#service`,
-      name: config.serviceType ? `Tutorservices ${config.serviceType}` : 'Tutorservices Tuition and Learning Services',
+      name: config.serviceType ? `TutorServices ${config.serviceType}` : 'TutorServices Tuition and Learning Services',
       description,
       serviceType: serviceTypes,
       provider: { '@id': businessId },
