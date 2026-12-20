@@ -4,9 +4,9 @@ Generated: 2026-12-20
 
 ## Summary
 
-- Public pages audited: 124
-- Internal links audited: 4582
-- Unique canonical URLs: 124
+- Public pages audited: 136
+- Internal links audited: 5173
+- Unique canonical URLs: 136
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -25,10 +25,13 @@ Generated: 2026-12-20
 | `/academic-coaching.html` | `/academic-coaching` | Vercel 308 |
 | `/affordable-home-tuition-parent-guide.html` | `/affordable-home-tuition-parent-guide` | Vercel 308 |
 | `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
+| `/banke-sharma-sir.html` | `/banke-sharma-sir` | Vercel 308 |
 | `/benefits-of-home-tuition.html` | `/benefits-of-home-tuition` | Vercel 308 |
 | `/best-home-tuition-services-india.html` | `/best-home-tuition-services-india` | Vercel 308 |
 | `/biology-diagram-practice-class-10-12.html` | `/biology-diagram-practice-class-10-12` | Vercel 308 |
 | `/blog.html` | `/blog` | Vercel 308 |
+| `/board-exam-day-checklist-cbse-icse.html` | `/board-exam-day-checklist-cbse-icse` | Vercel 308 |
+| `/board-exam-stress-parents-guide.html` | `/board-exam-stress-parents-guide` | Vercel 308 |
 | `/boards.html` | `/boards` | Vercel 308 |
 | `/boards/cbse-tuition.html` | `/boards/cbse-tuition` | Vercel 308 |
 | `/boards/class-10-board-tuition.html` | `/boards/class-10-board-tuition` | Vercel 308 |
@@ -36,6 +39,9 @@ Generated: 2026-12-20
 | `/boards/icse-tuition.html` | `/boards/icse-tuition` | Vercel 308 |
 | `/boards/state-board-tuition.html` | `/boards/state-board-tuition` | Vercel 308 |
 | `/cbse-board-exam-home-tuition-guide.html` | `/cbse-board-exam-home-tuition-guide` | Vercel 308 |
+| `/cbse-class-10-two-board-exams-2027.html` | `/cbse-class-10-two-board-exams-2027` | Vercel 308 |
+| `/cbse-practical-exam-viva-preparation.html` | `/cbse-practical-exam-viva-preparation` | Vercel 308 |
+| `/cbse-sample-papers-previous-year-papers-guide.html` | `/cbse-sample-papers-previous-year-papers-guide` | Vercel 308 |
 | `/cbse-vs-icse-tuition.html` | `/cbse-vs-icse-tuition` | Vercel 308 |
 | `/chemistry-formula-revision-board-students.html` | `/chemistry-formula-revision-board-students` | Vercel 308 |
 | `/choose-tuition-mode-home-online-group.html` | `/choose-tuition-mode-home-online-group` | Vercel 308 |
@@ -44,14 +50,20 @@ Generated: 2026-12-20
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
 | `/cities/delhi/dwarka-home-tuition.html` | `/cities/delhi/dwarka-home-tuition` | Vercel 308 |
 | `/cities/delhi/janakpuri-home-tuition.html` | `/cities/delhi/janakpuri-home-tuition` | Vercel 308 |
+| `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition.html` | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/malviya-nagar-saket-home-tuition.html` | `/cities/delhi/malviya-nagar-saket-home-tuition` | Vercel 308 |
+| `/cities/delhi/paschim-vihar-home-tuition.html` | `/cities/delhi/paschim-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/pitampura-home-tuition.html` | `/cities/delhi/pitampura-home-tuition` | Vercel 308 |
+| `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition.html` | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition` | Vercel 308 |
 | `/cities/delhi/rohini-home-tuition.html` | `/cities/delhi/rohini-home-tuition` | Vercel 308 |
 | `/cities/delhi/south-delhi-home-tuition.html` | `/cities/delhi/south-delhi-home-tuition` | Vercel 308 |
 | `/cities/faridabad.html` | `/cities/faridabad` | Vercel 308 |
+| `/cities/faridabad/greater-faridabad-home-tuition.html` | `/cities/faridabad/greater-faridabad-home-tuition` | Vercel 308 |
 | `/cities/ghaziabad.html` | `/cities/ghaziabad` | Vercel 308 |
 | `/cities/ghaziabad/indirapuram-home-tuition.html` | `/cities/ghaziabad/indirapuram-home-tuition` | Vercel 308 |
+| `/cities/ghaziabad/raj-nagar-extension-home-tuition.html` | `/cities/ghaziabad/raj-nagar-extension-home-tuition` | Vercel 308 |
 | `/cities/gurugram.html` | `/cities/gurugram` | Vercel 308 |
+| `/cities/gurugram/dwarka-expressway-home-tuition.html` | `/cities/gurugram/dwarka-expressway-home-tuition` | Vercel 308 |
 | `/cities/gurugram/golf-course-road-home-tuition.html` | `/cities/gurugram/golf-course-road-home-tuition` | Vercel 308 |
 | `/cities/noida.html` | `/cities/noida` | Vercel 308 |
 | `/cities/noida/noida-extension-home-tuition.html` | `/cities/noida/noida-extension-home-tuition` | Vercel 308 |
