@@ -48,175 +48,237 @@
   <link rel="apple-touch-icon" sizes="128x128" href="/assets/tutor-services-logo.png">
   <link rel="manifest" href="/site.webmanifest">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://www.tutorservices.in/#business",
-        "sameAs": ["https://www.facebook.com/1162005127003670", "https://www.instagram.com/tutorservices.in/", "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"],
-        "name": "TutorServices",
-        "url": "https://www.tutorservices.in/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.tutorservices.in/assets/tutor-services-logo.png"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.tutorservices.in/#logo",
+        "url": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+        "caption": "TutorServices logo"
+      },
+      "image": {
+        "@id": "https://www.tutorservices.in/#logo"
+      },
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
         },
+        {
+          "@type": "City",
+          "name": "New Delhi"
+        },
+        {
+          "@type": "City",
+          "name": "Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Greater Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Gurugram"
+        },
+        {
+          "@type": "City",
+          "name": "Ghaziabad"
+        },
+        {
+          "@type": "City",
+          "name": "Faridabad"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-7011090796",
         "email": "tutorservices.in@gmail.com",
-        "telephone": "+91-7011090796"
+        "areaServed": "IN"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.tutorservices.in/#website",
-        "url": "https://www.tutorservices.in/",
-        "name": "TutorServices",
-        "inLanguage": "en-IN",
-        "publisher": {
-          "@id": "https://www.tutorservices.in/#business"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#webpage",
-        "url": "https://www.tutorservices.in/icse-english-preparation-school-students",
-        "name": "How to Prepare for ICSE English: Language and Literature, Step by Step",
-        "description": "A calm plan for ICSE English: preparing for the Language and Literature papers, composition, comprehension, grammar, set texts and revision.",
-        "inLanguage": "en-IN",
-        "isPartOf": {
-          "@id": "https://www.tutorservices.in/#website"
-        },
-        "breadcrumb": {
-          "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#breadcrumb"
-        },
-        "mainEntity": {
-          "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#article"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.tutorservices.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://www.tutorservices.in/blog"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "How to Prepare for ICSE English: Language and Literature, Step by Step",
-            "item": "https://www.tutorservices.in/icse-english-preparation-school-students"
-          }
-        ]
-      },
-      {
-        "@type": "Article",
-        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#article",
-        "headline": "How to Prepare for ICSE English: Language and Literature, Step by Step",
-        "description": "A calm plan for ICSE English: preparing for the Language and Literature papers, composition, comprehension, grammar, set texts and revision.",
-        "datePublished": "2026-10-05",
-        "dateModified": "2026-12-20",
-        "inLanguage": "en-IN",
-        "mainEntityOfPage": {
-          "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#webpage"
-        },
-        "image": "https://www.tutorservices.in/assets/images/icse-english-preparation-school-students-study-guide.jpg",
-        "author": {
-          "@type": "Organization",
-          "name": "TutorServices Editorial Team",
-          "url": "https://www.tutorservices.in/editorial-policy"
-        },
-        "publisher": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "articleSection": "ICSE Tuition",
-        "keywords": [
-          "icse english preparation",
-          "how to prepare for icse english language and literature",
-          "icse english composition and comprehension practice",
-          "icse literature revision plan",
-          "icse english study plan class 9 and 10"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How many English papers are there in ICSE Class 10?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ICSE English is examined as two papers: English Language and Literature in English. Check the current CISCE syllabus and specimen papers each year for the exact pattern, timing and question choices."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "When should my child start preparing for ICSE English?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ideally from Class 9. The prescribed texts and writing skills are usually built over both years, so steady work in Class 9 makes Class 10 much less stressful."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is it enough to read guidebooks for ICSE Literature?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Usually not. Guidebooks can help with revision, but students who read the actual texts tend to understand characters and context better and write more detailed answers."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can my child improve ICSE compositions?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Plan each composition before writing, practise two or three types of topic well, get every piece marked with specific comments and rewrite the weakest paragraph. Avoid memorised essays that may not fit the topic."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much grammar practice is needed?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Short daily sets, around ten to fifteen questions checked the same day, usually work better than long occasional sessions. Keeping a list of repeated errors helps focus the practice."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a tutor help if my child is already in Class 10?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. A tutor can prioritise the weakest texts and sections, keep weekly writing practice going and plan revision around the school's pre-board schedule. Progress depends on regular effort."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is one-to-one or group tuition better for ICSE English?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Both can work. One-to-one lessons allow detailed marking and discussion at the student's pace, while small groups can suit students who enjoy discussing texts with others. A demo class helps you judge the fit."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can TutorServices guarantee ICSE English marks?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. TutorServices does not guarantee marks. Results depend on regular reading, writing practice and revision. We can help you request a tutor familiar with ICSE English for your child's class and preferred mode."
-            }
-          }
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tutorservices.in/#website",
+      "url": "https://www.tutorservices.in/",
+      "name": "TutorServices",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.tutorservices.in/#business"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#webpage",
+      "url": "https://www.tutorservices.in/icse-english-preparation-school-students",
+      "name": "How to Prepare for ICSE English: Language and Literature, Step by Step",
+      "description": "A calm plan for ICSE English: preparing for the Language and Literature papers, composition, comprehension, grammar, set texts and revision.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#article"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tutorservices.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ICSE Tuition",
+          "item": "https://www.tutorservices.in/icse-english-preparation-school-students"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#article",
+      "headline": "How to Prepare for ICSE English: Language and Literature, Step by Step",
+      "description": "A calm plan for ICSE English: preparing for the Language and Literature papers, composition, comprehension, grammar, set texts and revision.",
+      "datePublished": "2026-10-05",
+      "dateModified": "2026-12-20",
+      "inLanguage": "en-IN",
+      "mainEntityOfPage": {
+        "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#webpage"
+      },
+      "image": "https://www.tutorservices.in/assets/images/icse-english-preparation-school-students-study-guide.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "TutorServices Editorial Team",
+        "url": "https://www.tutorservices.in/editorial-policy"
+      },
+      "publisher": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "articleSection": "ICSE Tuition",
+      "keywords": [
+        "icse english preparation",
+        "how to prepare for icse english language and literature",
+        "icse english composition and comprehension practice",
+        "icse literature revision plan",
+        "icse english study plan class 9 and 10"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/icse-english-preparation-school-students#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many English papers are there in ICSE Class 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ICSE English is examined as two papers: English Language and Literature in English. Check the current CISCE syllabus and specimen papers each year for the exact pattern, timing and question choices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should my child start preparing for ICSE English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ideally from Class 9. The prescribed texts and writing skills are usually built over both years, so steady work in Class 9 makes Class 10 much less stressful."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it enough to read guidebooks for ICSE Literature?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. Guidebooks can help with revision, but students who read the actual texts tend to understand characters and context better and write more detailed answers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can my child improve ICSE compositions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plan each composition before writing, practise two or three types of topic well, get every piece marked with specific comments and rewrite the weakest paragraph. Avoid memorised essays that may not fit the topic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much grammar practice is needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Short daily sets, around ten to fifteen questions checked the same day, usually work better than long occasional sessions. Keeping a list of repeated errors helps focus the practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tutor help if my child is already in Class 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A tutor can prioritise the weakest texts and sections, keep weekly writing practice going and plan revision around the school's pre-board schedule. Progress depends on regular effort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is one-to-one or group tuition better for ICSE English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both can work. One-to-one lessons allow detailed marking and discussion at the student's pace, while small groups can suit students who enjoy discussing texts with others. A demo class helps you judge the fit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can TutorServices guarantee ICSE English marks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. TutorServices does not guarantee marks. Results depend on regular reading, writing practice and revision. We can help you request a tutor familiar with ICSE English for your child's class and preferred mode."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">
 <script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){d.classList.add("lx-js");setTimeout(function(){if(!window.__lx)d.classList.remove("lx-js")},3000)}})(document.documentElement)</script>
