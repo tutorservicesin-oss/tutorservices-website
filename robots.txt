@@ -3,9 +3,9 @@
 
 User-agent: *
 Allow: /
-Disallow: /admin
-Disallow: /private
-Disallow: /draft
+Disallow: /admin/
+Disallow: /private/
+Disallow: /draft/
 
 # AI search and answer crawlers (named so the welcome is explicit)
 User-agent: GPTBot
@@ -25,8 +25,8 @@ User-agent: Amazonbot
 User-agent: meta-externalagent
 User-agent: CCBot
 Allow: /
-Disallow: /admin
-Disallow: /private
-Disallow: /draft
+Disallow: /admin/
+Disallow: /private/
+Disallow: /draft/
 
 Sitemap: https://www.tutorservices.in/sitemap.xml
