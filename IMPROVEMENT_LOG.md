@@ -147,3 +147,13 @@ Work from the 13 Dec 2026 SEO health check, done in a manual session (not the da
 - vercel.json: basic security headers. .vercelignore: internal reports, logs, scripts and tools no longer deployed.
 - FAQ schema: removed questions not shown on the page (7 pages).
 - Checks: audit-urls and audit-seo-site pass (127 pages, 4,673 links); topic clusters valid; validate-ai-content 51 fewer lines; trust-signals unchanged.
+
+## 2026-12-20 (manual session, round 3, branch `seo/r3-combined`, not yet live)
+Four parallel workstreams, merged and checked together:
+- **Internal links:** 82 links added inside existing related-link lists on 56 pages; every indexable page now has 4+ inbound links and sits within 2 clicks of the homepage (crawl depth was 3 for /banke-sharma-sir).
+- **Content:** online-tuition, exam-preparation, home-tuition-fees, locations and tutors-near-me roughly doubled with specific, useful sections (still no fee figures); locations is now the directory of all city and neighbourhood pages, tutors-near-me the how-to; Faridabad and Ghaziabad rewritten to be city-specific (shared text ~50% -> ~33%).
+- **Speed:** Google Fonts non-blocking and script.min.js deferred on the remaining 124 pages; Font Awesome fonts subset (~300 KB -> 27 KB); webp covers/logo with srcset and lazy loading; luxe.js layout and canvas work reduced (theme ?v=5). Lab page weight down 41-62%, Lighthouse mobile 95-99.
+- **Structured data and snippets:** new `validate-structured-data.js`; FAQ markup rebuilt from visible FAQs on 53 pages; one consistent Organization/EducationalOrganization entity (no LocalBusiness, since no address is published); breadcrumbs match the visible trail; Offer/price and duplicate Course markup removed; Banke Sharma page now a Person + Service from on-page facts; 78 titles and 20 descriptions improved, social tags synced.
+- **Theme:** body-text links on dark sections are now gold and underlined (they were invisible).
+- **Docs:** `marketing/off-site-seo-plan.md` (owner's free off-site steps); AGENTS.md speed rules and new checker.
+- Checks: audit-urls and audit-seo-site pass (140 pages, 5,368 links); topic clusters valid (depth 2, no orphans); validate-structured-data passes; trust-signals failures 183 -> 132 lines; ai-content and theme-colors unchanged.

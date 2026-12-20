@@ -4,14 +4,14 @@ Generated: 2026-12-20
 
 ## Coverage
 
-- HTML pages: 136
-- Internal links checked: 5173
-- Canonical URLs: 136
-- JSON-LD blocks parsed: 136
+- HTML pages: 140
+- Internal links checked: 5368
+- Canonical URLs: 140
+- JSON-LD blocks parsed: 140
 - Orphan pages: 0
-- Maximum crawl depth: 3
+- Maximum crawl depth: 2
 - Errors: 0
-- Warnings: 1
+- Warnings: 0
 
 ## Errors
 
@@ -19,7 +19,7 @@ Generated: 2026-12-20
 
 ## Warnings
 
-- maximum crawl depth is 3: /banke-sharma-sir
+- None
 
 ## Safety checks
 

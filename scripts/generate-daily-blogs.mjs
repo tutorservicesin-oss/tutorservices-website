@@ -1235,7 +1235,7 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
   ${JSON.stringify(graph, null, 2)}
   </script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="/luxe.css?v=3">
+  <link rel="stylesheet" href="/luxe.css?v=5">
   <script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){d.classList.add("lx-js");setTimeout(function(){if(!window.__lx)d.classList.remove("lx-js")},3000)}})(document.documentElement)</script>
 </head>
 <body>
@@ -1293,8 +1293,8 @@ function renderArticleHtml(topicInfo, article, imageUrl) {
     <section class="business-trust" aria-labelledby="business-trust-title"><div class="container"><h2 id="business-trust-title" class="visually-hidden">TutorServices business information</h2><div class="business-trust-grid"><div><i class="fa-solid fa-user-shield" aria-hidden="true"></i><span><strong>Founder-led service</strong>Meenakshi Sharma</span></div><a href="tel:+917011090796"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>Call for enquiries</strong>+91 7011090796</span></a><a href="mailto:tutorservices.in@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><strong>Email support</strong>tutorservices.in@gmail.com</span></a><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><strong>Service area</strong>Delhi NCR and ALL across India</span></div></div></div></section>
   </main>
   <footer class="site-footer"><div class="container"><div class="footer-bottom">&copy; 2026 TutorServices. Learn Smarter, Achieve Faster. Contact: tutorservices.in@gmail.com</div></div></footer>
-  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="script.min.js"></script>
-  <script src="/luxe.js?v=3" defer></script>
+  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="script.min.js" defer></script>
+  <script src="/luxe.js?v=5" defer></script>
 </body>
 </html>
 `;

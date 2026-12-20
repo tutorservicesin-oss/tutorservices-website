@@ -765,3 +765,10 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 .about-facts-table th { width: 32%; color: var(--lx-gold); font-weight: 600; }
 .article-content > .ai-summary-box:first-child, .article-body > .ai-summary-box:first-child, .article-content > .ai-answer-section:first-child, .article-body > .ai-answer-section:first-child { margin: 0 0 2.2rem; }
 .quick-answer-section .ai-summary-box h2 { margin-top: 0 !important; }
+
+/* Inline links in body text on dark sections were the same colour as the text (Dec 2026). */
+.section-padding:not(.bg-cream) :is(p, li, td) > a:not(.btn),
+.article-body :is(p, li, td) > a:not(.btn) { color: var(--lx-gold) !important; text-decoration: underline; text-underline-offset: 3px; }
+.section-padding:not(.bg-cream) :is(p, li, td) > a:not(.btn):hover,
+.article-body :is(p, li, td) > a:not(.btn):hover { text-decoration-thickness: 2px; }
+.bg-cream :is(p, li, td) > a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }

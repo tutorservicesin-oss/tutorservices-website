@@ -18,7 +18,7 @@ Read this before changing anything in this folder.
 
 ## Current design (live since 5 Dec 2026)
 
-- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=4`). Change the look there, not page by page.
+- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=5`). Change the look there, not page by page.
 - The homepage has a promise section and a bottom "Book free demo" dock.
 - **The original blue website is saved** as the git tag **`og-blue-website`**. If the owner ever asks for the old or blue site back, restore from that tag, confirm with them, then push.
 
@@ -101,6 +101,14 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 - `scripts/social/`: generators for social media posts and Reels.
 - `IMPROVEMENT_LOG.md`: log of the daily automated improvements.
 - `validate-*.js` and `audit-*.js`: site checks. Run them with Node.
+- `validate-structured-data.js` (Dec 2026): checks every page's JSON-LD against Google's rules, including FAQ markup matching the visible FAQs, breadcrumbs matching the visible trail, Article headline = H1, one consistent TutorServices entity, no Review/AggregateRating/Course/Offer/price data, plus title, description and social-tag lengths. Run it after any page change; `--verbose` shows warnings. When you add or edit visible FAQs, update the FAQPage JSON-LD to the same text.
+- `marketing/off-site-seo-plan.md`: free off-site steps for the owner (Search Console, Bing, Google Business Profile, directories, reviews).
+
+## Speed rules for new pages (Dec 2026)
+
+- Load Google Fonts non-blocking: `media="print" onload="this.media='all'"` plus a `<noscript>` copy. Load `/script.min.js` with `defer`.
+- Use the `.webp` twin of a photo in `<img>` (with `srcset` if an `-800.webp` exists); keep `.jpg` for og:image and JSON-LD. Add `loading="lazy" decoding="async"` below the fold, and width/height on every image.
+- Font Awesome is subset to the icons defined in `vendor/fontawesome/css/all.min.css` (font files `fa-*-s1.woff2`). An icon not defined there shows blank: add its CSS rule and rebuild the subset fonts with `pyftsubset` under a new file name.
 
 ## Still open (as of 19 Dec 2026)
 

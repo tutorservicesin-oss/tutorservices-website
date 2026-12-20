@@ -28,15 +28,7 @@ const ignoredDirectories = new Set(['.git', 'vendor', 'scripts', 'node_modules',
 
 // The visible body of these pages is being rewritten on another branch. Their FAQPage blocks
 // are re-synced with the new visible FAQs after that merge, so FAQ matching is skipped here.
-const faqSyncPending = new Set([
-  'online-tuition.html',
-  'exam-preparation.html',
-  'home-tuition-fees.html',
-  'locations.html',
-  'tutors-near-me.html',
-  'cities/faridabad.html',
-  'cities/ghaziabad.html',
-]);
+const faqSyncPending = new Set([]); // emptied after the Dec 2026 round-3 merge: all FAQ markup is synced
 
 const BUSINESS = {
   id: `${origin}/#business`,
