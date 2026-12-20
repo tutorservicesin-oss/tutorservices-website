@@ -128,3 +128,10 @@ Work from the 13 Dec 2026 SEO health check, done in a manual session (not the da
 - **Structured data and meta:** removed self-serving Review/AggregateRating markup from the homepage (visible testimonials kept); brand spelled TutorServices everywhere; removed 91 meta keywords tags; shortened 6 long descriptions; fixed `/subjects#...` links to real subject pages; removed the embedded article from the homepage; rebuilt the blog's `blogPost` list and guide directory (grouped by topic with local pages).
 - **Sitemap:** 109 URLs; `generate-sitemap.js` now skips noindexed/redirected pages and uses each page's `dateModified` instead of file times.
 - Result: URL audit, SEO audit and topic clusters pass (109 pages, 3,742 links, 0 errors). Trust-signal and AI-content validators have fewer failures than before.
+
+## 2026-12-20
+- Rewrote the noindexed templated guide `home-tuition-for-weak-students.html` into a specific parent guide ("Home Tuition for Weak Students: Rebuilding Foundations"): weak vs behind, what a good tutor does in the first four weeks, signs it is working, a 6-step setup routine, a "what you notice / why it helps" table, mistakes to avoid, links to existing related pages, and 10 new FAQs (HTML + FAQPage schema). No prices, results, counts or guaranteed marks; angle differs from `/how-to-know-child-needs-extra-academic-support` (signs) by focusing on rebuilding gaps.
+- Set robots to `index, follow`, updated `dateModified`, added the page to the "Choosing and working with a tutor" group in `generate-blog-resource-index.js`, regenerated the blog directory and sitemap (110 URLs).
+- Result: SEO audit 0 errors/0 warnings (110 pages, 3,772 links); topic clusters and URL audit pass; trust-signals failure count unchanged (197, pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), like other recent rewrites.
+- Files: `home-tuition-for-weak-students.html`, `generate-blog-resource-index.js`, `blog.html`, `sitemap.xml`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- 11 noindexed templated guides remain.

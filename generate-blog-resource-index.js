@@ -14,7 +14,7 @@ const groups = [
       'questions-parents-should-ask-before-hiring-tutor', 'tips-before-hiring-home-tutor', 'tutor-matching-checklist-for-parents',
       'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor', 'tutor-verification-process-parent-confidence-guide',
       'verified-tutors-build-parent-confidence', 'tuition-fees-discussion-parent-guide', 'affordable-home-tuition-parent-guide',
-      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'best-home-tuition-services-india'
+      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'best-home-tuition-services-india'
     ]
   },
   {

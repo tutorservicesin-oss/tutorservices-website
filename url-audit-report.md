@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 
 ## Summary
 
-- Public pages audited: 109
-- Internal links audited: 3742
-- Unique canonical URLs: 109
+- Public pages audited: 110
+- Internal links audited: 3772
+- Unique canonical URLs: 110
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -75,6 +75,7 @@ Generated: 2026-12-19
 | `/group-tuition.html` | `/group-tuition` | Vercel 308 |
 | `/hobby-classes.html` | `/hobby-classes` | Vercel 308 |
 | `/home-tuition-fees.html` | `/home-tuition-fees` | Vercel 308 |
+| `/home-tuition-for-weak-students.html` | `/home-tuition-for-weak-students` | Vercel 308 |
 | `/home-tuition-in-greater-noida-guide.html` | `/home-tuition-in-greater-noida-guide` | Vercel 308 |
 | `/home-tuition-vs-offline-coaching-parent-guide.html` | `/home-tuition-vs-offline-coaching-parent-guide` | Vercel 308 |
 | `/home-tuition.html` | `/home-tuition` | Vercel 308 |
