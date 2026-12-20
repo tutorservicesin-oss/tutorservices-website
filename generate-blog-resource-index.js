@@ -11,8 +11,8 @@ const groups = [
     title: 'Choosing and working with a tutor',
     description: 'How to compare tutors, what to ask, fees, demo classes and reviewing progress.',
     routes: [
-      'questions-parents-should-ask-before-hiring-tutor', 'tips-before-hiring-home-tutor', 'tutor-matching-checklist-for-parents',
-      'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor', 'tutor-verification-process-parent-confidence-guide',
+      'questions-parents-should-ask-before-hiring-tutor', 'tutor-matching-checklist-for-parents',
+      'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor',
       'verified-tutors-build-parent-confidence', 'tuition-fees-discussion-parent-guide', 'affordable-home-tuition-parent-guide',
       'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'best-home-tuition-services-india'
     ]
@@ -31,7 +31,7 @@ const groups = [
     description: 'Timetables, revision, NCERT study and board exam preparation.',
     routes: [
       'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
-      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-home-tuition-class-1-to-12', 'cbse-vs-icse-tuition'
+      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-vs-icse-tuition'
     ]
   },
   {

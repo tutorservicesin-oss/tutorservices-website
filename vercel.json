@@ -4,6 +4,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "tutorservices.in"
+        }
+      ],
+      "destination": "https://www.tutorservices.in/:path*",
+      "permanent": true
+    },
+    {
       "source": "/index",
       "destination": "/",
       "permanent": true
@@ -371,6 +382,21 @@
     {
       "source": "/academic-coaching-better-study-planning",
       "destination": "/academic-coaching",
+      "permanent": true
+    },
+    {
+      "source": "/tutor-verification-process-parent-confidence-guide",
+      "destination": "/how-we-verify-tutors",
+      "permanent": true
+    },
+    {
+      "source": "/tips-before-hiring-home-tutor",
+      "destination": "/questions-parents-should-ask-before-hiring-tutor",
+      "permanent": true
+    },
+    {
+      "source": "/cbse-home-tuition-class-1-to-12",
+      "destination": "/boards/cbse-tuition",
       "permanent": true
     }
   ],
