@@ -84,6 +84,13 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 - **No meta keywords tags** (removed sitewide). Keep meta descriptions around 120 to 155 characters.
 - `scripts/generate-location-blogs.mjs` is retired (it produced the duplicate location guides).
 
+## Answer engines and IndexNow (since 20 Dec 2026)
+
+- Every main page opens with a short "Quick answer" box (40 to 60 words) right under the hero or at the top of the article. Keep it there and keep it factual when editing a page.
+- `llms.txt` describes the business, key facts and main pages for AI tools; update it when pages are added or removed.
+- `robots.txt` names the main AI crawlers as allowed. Disallow rules end with a slash (`/private/`) so pages such as `/private-tutor-for-better-study-habits` are not blocked.
+- **IndexNow:** the key file `bde30ba66e38e026d6da6f6b13bd6798.txt` must stay at the site root. After a change is live, run `node scripts/indexnow-submit.js` (all sitemap URLs), or start the manual GitHub Action "IndexNow submit", or `node scripts/indexnow-submit.js /page-path` to tell Bing and other IndexNow engines. Google does not use IndexNow; use Search Console for Google.
+
 ## Old reports
 
 `crawlability-audit-report.md`, `url-audit-report.md`, `seo-discoverability-report.md`, `phase-2-*`, `seo-page-inventory.csv` and similar reports are old snapshots with outdated page counts and URLs. For current numbers, run `node audit-urls.js` and `node audit-seo-site.js`: on 19 Dec 2026 they reported 109 indexable pages, 3,742 internal links and 0 problems.

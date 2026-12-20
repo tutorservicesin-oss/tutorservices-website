@@ -42,7 +42,7 @@
     .legal-grid{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:2rem;align-items:start;margin-top:2rem}
     .legal-toc{position:sticky;top:104px;border:1px solid rgba(255,255,255,.12);border-radius:1.25rem;background:rgba(255,255,255,.045);padding:1.1rem;box-shadow:0 16px 38px rgba(0,0,0,.18)}
     .legal-toc h2{font-size:1rem;color:#fff;margin:0 0 .85rem}
-    .legal-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+    .legal-toc ul{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
     .legal-toc a{display:block;padding:.55rem .65rem;border-radius:.7rem;color:rgba(255,255,255,.76);font-size:.92rem;line-height:1.35;text-decoration:none}
     .legal-toc a:hover,.legal-toc a:focus{background:rgba(0,229,255,.11);color:#fff;outline:2px solid transparent}
     .legal-document{display:grid;gap:1rem}
@@ -71,12 +71,12 @@
       .legal-header{padding:3rem 0 1.5rem}
       .legal-grid{grid-template-columns:1fr}
       .legal-toc{position:static}
-      .legal-toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .legal-toc ul{grid-template-columns:repeat(2,minmax(0,1fr))}
       .legal-contact-list{grid-template-columns:1fr}
     }
     @media (max-width: 575.98px){
       .legal-shell{padding-inline:1rem}
-      .legal-toc ol{grid-template-columns:1fr}
+      .legal-toc ul{grid-template-columns:1fr}
       .legal-card{border-radius:1rem}
     }
   </style>
@@ -168,7 +168,7 @@
       <div class="legal-grid">
         <aside class="legal-toc" aria-labelledby="terms-contents">
           <h2 id="terms-contents">Contents</h2>
-          <ol>
+          <ul>
             <li><a href="#terms-summary">Summary</a></li>
             <li><a href="#acceptance">1. Acceptance of Terms</a></li>
             <li><a href="#services-role">2. Nature of Services</a></li>
@@ -184,7 +184,7 @@
             <li><a href="#service-refusal">12. Suspension or Refusal of Service</a></li>
             <li><a href="#changes">13. Changes to These Terms</a></li>
             <li><a href="#terms-contact">14. Contact</a></li>
-          </ol>
+          </ul>
         </aside>
 
         <div class="legal-document">

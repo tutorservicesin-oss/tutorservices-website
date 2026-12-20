@@ -1,0 +1,27 @@
+name: IndexNow submit
+
+# Manual only: tells Bing and other IndexNow search engines about the site's pages.
+# Run it from the Actions tab (or the GitHub API) after a change is live.
+on:
+  workflow_dispatch:
+    inputs:
+      paths:
+        description: "Optional space-separated paths (e.g. /about /contact). Leave empty to submit every sitemap URL."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Submit to IndexNow
+        env:
+          PATHS: ${{ github.event.inputs.paths }}
+        run: node scripts/indexnow-submit.js $PATHS
