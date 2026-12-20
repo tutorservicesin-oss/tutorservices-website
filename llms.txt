@@ -1,39 +1,134 @@
 # TutorServices
 
-> TutorServices (https://www.tutorservices.in) is a home tuition and online tutoring bureau in India, founded by Meenakshi Sharma. It connects families with verified home and online tutors for Class 1 to 12 school subjects, major boards, competitive exams, spoken English and computer courses, and helps tutors connect with relevant teaching enquiries.
+> TutorServices (https://www.tutorservices.in) is a home tuition and online tutoring service based in New Delhi, India, founded by Meenakshi Sharma. It matches students and parents with home and online tutors for Class 1 to 12 school subjects, CBSE, ICSE and State Board syllabi, competitive-exam foundations, spoken English and computer courses, and helps tutors connect with relevant teaching enquiries.
+
+TutorServices is a matching service: the selected tutor teaches the classes, in the mode and schedule the family and tutor agree. Home tuition is arranged in Delhi NCR where a suitable local tutor is available; online tuition is open to learners across India.
+
+## Key facts
+- Name: TutorServices (website tutorservices.in). Always written as one word, TutorServices.
+- Founder: Meenakshi Sharma
+- Based in: New Delhi, India
+- Home tuition areas: Delhi NCR, including Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, subject to tutor availability
+- Online tuition: learners across India
+- Classes: Class 1 to 12
+- Boards: CBSE, ICSE and State Boards; IGCSE, IB and NIOS subject to tutor availability
+- Also offered: JEE, NEET and CUET foundations, Olympiad preparation, spoken English, English grammar, computer courses, coding for kids and selected hobby classes
+- Learning modes: home, online, one-to-one and small-group tuition
+- Enquiries: no payment is needed to submit an enquiry or request a demo class; teaching fees depend on class, subject, mode, location and schedule, and are discussed before regular classes begin. TutorServices does not publish a fixed fee list.
+- Phone and WhatsApp: +91 7011090796
+- Email: tutorservices.in@gmail.com
+- Official profiles: Facebook (https://www.facebook.com/1162005127003670), Instagram (https://www.instagram.com/tutorservices.in/), YouTube (https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ)
 
 ## How it works
-- A family submits a learning requirement (class, board, subject, location, mode).
-- TutorServices reviews the subject and location details.
-- A suitable tutor is identified for discussion or a demo class.
-- Family and tutor agree on goals, schedule and classes.
+1. A family submits a learning requirement: class, board, subjects, locality, mode and timing.
+2. TutorServices reviews the subject and location details.
+3. A suitable tutor is identified for discussion or a demo class.
+4. The family and tutor agree goals, schedule and classes.
 
-## Contact
-- Phone: +91-7011090796
-- Email: tutorservices.in@gmail.com
-- Contact page: https://www.tutorservices.in/contact
 
-## Key pages
+## Main pages
 - [Home](https://www.tutorservices.in/): overview of home tutors, private tutors and online tuition
-- [About TutorServices](https://www.tutorservices.in/about): founder and mission
-- [Services](https://www.tutorservices.in/services): tuition and skill-learning services
-- [Classes (Class 1 to 12)](https://www.tutorservices.in/classes)
-- [Subjects](https://www.tutorservices.in/subjects)
-- [Boards: CBSE, ICSE, IGCSE, IB, NIOS, State Boards](https://www.tutorservices.in/boards)
-- [Competitive exams: JEE, NEET, CUET, Olympiads](https://www.tutorservices.in/competitive-exams)
-- [Exam preparation](https://www.tutorservices.in/exam-preparation)
-- [Courses](https://www.tutorservices.in/courses)
+- [About TutorServices](https://www.tutorservices.in/about): founder, mission and a fact sheet
+- [Services](https://www.tutorservices.in/services): all tuition and skill-learning services
+- [Home tuition](https://www.tutorservices.in/home-tuition): how home tutor matching works
+- [Online tuition](https://www.tutorservices.in/online-tuition): live online classes across India
+- [One-to-one tuition](https://www.tutorservices.in/one-to-one-tuition)
+- [Group tuition](https://www.tutorservices.in/group-tuition)
+- [Home tuition fees](https://www.tutorservices.in/home-tuition-fees): what tuition fees depend on
+- [How we verify tutors](https://www.tutorservices.in/how-we-verify-tutors)
+- [Frequently asked questions](https://www.tutorservices.in/frequently-asked-questions): answers for parents, students and tutors
+- [Contact](https://www.tutorservices.in/contact)
+- [Guides for parents and students](https://www.tutorservices.in/blog)
+
+## Home tuition areas
+- [All locations](https://www.tutorservices.in/cities)
+- [Home tuition in Delhi](https://www.tutorservices.in/cities/delhi)
+- [Home tuition in South Delhi](https://www.tutorservices.in/cities/delhi/south-delhi-home-tuition)
+- [Home tuition in Malviya Nagar and Saket](https://www.tutorservices.in/cities/delhi/malviya-nagar-saket-home-tuition)
+- [Home tuition in Connaught Place](https://www.tutorservices.in/cities/delhi/connaught-place-home-tuition)
+- [Home tuition in Dwarka](https://www.tutorservices.in/cities/delhi/dwarka-home-tuition)
+- [Home tuition in Janakpuri and Vikaspuri](https://www.tutorservices.in/cities/delhi/janakpuri-home-tuition)
+- [Home tuition in Laxmi Nagar and Preet Vihar](https://www.tutorservices.in/cities/delhi/laxmi-nagar-preet-vihar-home-tuition)
+- [Home tuition in Paschim Vihar](https://www.tutorservices.in/cities/delhi/paschim-vihar-home-tuition)
+- [Home tuition in Pitampura and Shalimar Bagh](https://www.tutorservices.in/cities/delhi/pitampura-home-tuition)
+- [Home tuition in Rajouri Garden and Punjabi Bagh](https://www.tutorservices.in/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition)
+- [Home tuition in Rohini](https://www.tutorservices.in/cities/delhi/rohini-home-tuition)
+- [Home tuition in Noida](https://www.tutorservices.in/cities/noida)
+- [Home tuition in Noida Extension (Greater Noida West) and Gaur City](https://www.tutorservices.in/cities/noida/noida-extension-home-tuition)
+- [Home tuition in Greater Noida](https://www.tutorservices.in/home-tuition-in-greater-noida-guide)
+- [Home tuition in Gurugram](https://www.tutorservices.in/cities/gurugram)
+- [Home tuition in Golf Course Road and Sohna Road, Gurugram](https://www.tutorservices.in/cities/gurugram/golf-course-road-home-tuition)
+- [Home tuition in Dwarka Expressway, Gurugram](https://www.tutorservices.in/cities/gurugram/dwarka-expressway-home-tuition)
+- [Home tuition in Ghaziabad](https://www.tutorservices.in/cities/ghaziabad)
+- [Home tuition in Indirapuram, Vaishali and Vasundhara](https://www.tutorservices.in/cities/ghaziabad/indirapuram-home-tuition)
+- [Home tuition in Raj Nagar Extension](https://www.tutorservices.in/cities/ghaziabad/raj-nagar-extension-home-tuition)
+- [Home tuition in Faridabad](https://www.tutorservices.in/cities/faridabad)
+- [Home tuition in Greater Faridabad (Neharpar)](https://www.tutorservices.in/cities/faridabad/greater-faridabad-home-tuition)
+
+## Tuition by class
+- [All classes](https://www.tutorservices.in/classes)
+- [Class 1 to 5](https://www.tutorservices.in/classes/class-1-to-5-tuition)
+- [Class 6 to 8](https://www.tutorservices.in/classes/class-6-to-8-tuition)
+- [Class 9](https://www.tutorservices.in/classes/class-9-tuition)
+- [Class 10](https://www.tutorservices.in/classes/class-10-tuition)
+- [Class 11](https://www.tutorservices.in/classes/class-11-tuition)
+- [Class 12](https://www.tutorservices.in/classes/class-12-tuition)
+
+## Tuition by board
+- [All boards](https://www.tutorservices.in/boards)
+- [CBSE tuition](https://www.tutorservices.in/boards/cbse-tuition)
+- [ICSE tuition](https://www.tutorservices.in/boards/icse-tuition)
+- [State Board tuition](https://www.tutorservices.in/boards/state-board-tuition)
+- [Class 10 board exam tuition](https://www.tutorservices.in/boards/class-10-board-tuition)
+- [Class 12 board exam tuition](https://www.tutorservices.in/boards/class-12-board-tuition)
+
+## Tuition by subject
+- [All subjects](https://www.tutorservices.in/subjects)
+- [Mathematics](https://www.tutorservices.in/subjects/mathematics-tuition)
+- [Science](https://www.tutorservices.in/subjects/science-tuition)
+- [Physics](https://www.tutorservices.in/subjects/physics-tuition)
+- [Chemistry](https://www.tutorservices.in/subjects/chemistry-tuition)
+- [Biology](https://www.tutorservices.in/subjects/biology-tuition)
+- [English](https://www.tutorservices.in/subjects/english-tuition)
+- [Hindi](https://www.tutorservices.in/subjects/hindi-tuition)
+- [Social Science](https://www.tutorservices.in/subjects/social-science-tuition)
+- [Accountancy](https://www.tutorservices.in/subjects/accountancy-tuition)
+- [Economics](https://www.tutorservices.in/subjects/economics-tuition)
+- [Business Studies](https://www.tutorservices.in/subjects/business-studies-tuition)
+- [Computer Science](https://www.tutorservices.in/subjects/computer-science-tuition)
+- [Coding for kids](https://www.tutorservices.in/subjects/coding-for-kids)
+
+## Competitive exams, languages and courses
+- [Competitive exams overview](https://www.tutorservices.in/competitive-exams)
+- [JEE foundation](https://www.tutorservices.in/competitive-exams/jee-foundation)
+- [NEET foundation](https://www.tutorservices.in/competitive-exams/neet-foundation)
+- [CUET preparation](https://www.tutorservices.in/competitive-exams/cuet-preparation)
+- [Olympiad preparation](https://www.tutorservices.in/competitive-exams/olympiad-preparation)
+- [Spoken English classes](https://www.tutorservices.in/languages/spoken-english-classes)
+- [English grammar classes](https://www.tutorservices.in/languages/english-grammar-classes)
 - [Computer courses](https://www.tutorservices.in/computer-courses)
-- [Academic coaching](https://www.tutorservices.in/academic-coaching)
-- [Locations](https://www.tutorservices.in/cities)
-- [Frequently asked questions](https://www.tutorservices.in/frequently-asked-questions)
-- [Blog: parent and student guides](https://www.tutorservices.in/blog)
+- [Hobby classes](https://www.tutorservices.in/hobby-classes)
+
+## Popular guides
+- [Online tuition vs home tuition](https://www.tutorservices.in/online-tuition-vs-home-tuition)
+- [One-to-one vs group tuition](https://www.tutorservices.in/one-to-one-vs-group-tuition)
+- [Home tuition vs coaching centre](https://www.tutorservices.in/home-tuition-vs-offline-coaching-parent-guide)
+- [CBSE vs ICSE tuition](https://www.tutorservices.in/cbse-vs-icse-tuition)
+- [Questions to ask before hiring a tutor](https://www.tutorservices.in/questions-parents-should-ask-before-hiring-tutor)
+- [How to know if a child needs a tutor](https://www.tutorservices.in/how-to-know-child-needs-extra-academic-support)
+- [How to discuss tuition fees with a tutor](https://www.tutorservices.in/tuition-fees-discussion-parent-guide)
+- [What to look for in a demo class](https://www.tutorservices.in/demo-class-for-tuition-tutor-fit-guide)
+- [Study timetable for school students](https://www.tutorservices.in/study-timetable-for-school-students)
+- [Revision planning before exams](https://www.tutorservices.in/revision-planning-for-students-before-exams)
+- [CBSE Class 10 two board exams (2027)](https://www.tutorservices.in/cbse-class-10-two-board-exams-2027)
+- [Board exam stress: a parent guide](https://www.tutorservices.in/board-exam-stress-parents-guide)
 
 ## For families and tutors
-- [Student registration](https://www.tutorservices.in/student-registration)
-- [Tutor registration](https://www.tutorservices.in/tutor-registration)
+- [Student registration](https://www.tutorservices.in/student-registration): request a tutor
+- [Tutor registration](https://www.tutorservices.in/tutor-registration): apply to teach
 
 ## Policies
 - [Editorial policy](https://www.tutorservices.in/editorial-policy)
+- [Tutor code of conduct](https://www.tutorservices.in/tutor-code-of-conduct)
 - [Privacy policy](https://www.tutorservices.in/privacy-policy)
 - [Terms and conditions](https://www.tutorservices.in/terms-and-conditions)

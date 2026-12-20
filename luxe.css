@@ -759,3 +759,6 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 .quick-answer-box h2, .quick-answer .ai-summary-box h2 { margin-top: 0 !important; font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
 .article-content .quick-answer-box h2::after { display: none; }
 .quick-answer-box p:last-child, .quick-answer .ai-summary-box p:last-child { margin-bottom: 0; }
+.about-facts-table { width: 100%; border-collapse: collapse; }
+.about-facts-table th, .about-facts-table td { padding: .85rem 1rem; border-bottom: 1px solid var(--lx-line); vertical-align: top; text-align: left; }
+.about-facts-table th { width: 32%; color: var(--lx-gold); font-weight: 600; }
