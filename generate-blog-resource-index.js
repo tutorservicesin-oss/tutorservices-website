@@ -14,7 +14,8 @@ const groups = [
       'questions-parents-should-ask-before-hiring-tutor', 'tips-before-hiring-home-tutor', 'tutor-matching-checklist-for-parents',
       'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor', 'tutor-verification-process-parent-confidence-guide',
       'verified-tutors-build-parent-confidence', 'tuition-fees-discussion-parent-guide', 'affordable-home-tuition-parent-guide',
-      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'best-home-tuition-services-india'
+      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'best-home-tuition-services-india',
+      'maths-tutor-class-6-to-8-parent-guide', 'private-tutor-for-better-study-habits', 'regular-tuition-assessments-improve-learning'
     ]
   },
   {
@@ -23,7 +24,8 @@ const groups = [
     routes: [
       'choose-tuition-mode-home-online-group', 'online-tuition-vs-home-tuition', 'home-tuition-vs-offline-coaching-parent-guide',
       'one-to-one-vs-group-tuition', 'academic-coaching-vs-tuition-parent-guide', 'benefits-of-home-tuition',
-      'online-tuition-setup-checklist', 'online-learning-tips', 'home-tutor-near-me-cbse-students'
+      'online-tuition-setup-checklist', 'online-learning-tips', 'home-tutor-near-me-cbse-students',
+      'flexible-tuition-timings-for-students', 'after-school-home-tuition-support-students', 'homework-support-tuition-study-discipline', 'online-tuition-for-shy-students'
     ]
   },
   {
@@ -31,7 +33,8 @@ const groups = [
     description: 'Timetables, revision, NCERT study and board exam preparation.',
     routes: [
       'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
-      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-home-tuition-class-1-to-12', 'cbse-vs-icse-tuition'
+      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-home-tuition-class-1-to-12', 'cbse-vs-icse-tuition',
+      'class-10-science-revision-private-tutor-plan', 'icse-english-preparation-school-students'
     ]
   },
   {
@@ -40,7 +43,8 @@ const groups = [
     routes: [
       'maths-tuition-for-students-who-fear-numbers', 'how-to-choose-class-10-maths-tutor', 'physics-numericals-practice-class-11-students',
       'chemistry-formula-revision-board-students', 'biology-diagram-practice-class-10-12', 'english-grammar-mistakes-students-fix-early',
-      'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'math-olympiad-preparation-school-students'
+      'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'math-olympiad-preparation-school-students',
+      'english-tuition-writing-skills-students', 'class-12-commerce-tuition-accounts-economics'
     ]
   },
   {
@@ -48,8 +52,9 @@ const groups = [
     description: 'Local pages for Delhi NCR areas, with practical notes on travel and tutor availability.',
     routes: [
       'cities/delhi', 'cities/delhi/south-delhi-home-tuition', 'cities/delhi/dwarka-home-tuition', 'cities/delhi/rohini-home-tuition',
-      'cities/delhi/connaught-place-home-tuition', 'cities/noida', 'home-tuition-in-greater-noida-guide', 'cities/gurugram',
-      'cities/faridabad', 'cities/ghaziabad'
+      'cities/delhi/connaught-place-home-tuition', 'cities/delhi/malviya-nagar-saket-home-tuition', 'cities/delhi/pitampura-home-tuition',
+      'cities/delhi/janakpuri-home-tuition', 'cities/noida', 'cities/noida/noida-extension-home-tuition', 'home-tuition-in-greater-noida-guide', 'cities/gurugram', 'cities/gurugram/golf-course-road-home-tuition',
+      'cities/faridabad', 'cities/ghaziabad', 'cities/ghaziabad/indirapuram-home-tuition'
     ]
   }
 ];

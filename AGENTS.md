@@ -14,11 +14,11 @@ Read this before changing anything in this folder.
 
 - A plain static website (HTML, CSS and JS, no build step) hosted on **Vercel**. Every push to `main` on GitHub deploys live.
 - `vercel.json` sets clean URLs (`/about` serves `about.html`), no trailing slash, redirects and cache headers. CSS and JS are cached for 1 hour, so returning visitors may see changes up to an hour late.
-- About 121 page files (109 indexable after the Dec 2026 SEO consolidation): main pages, plus guides at the top level, plus the folders `boards/`, `cities/`, `classes/`, `subjects/`, `languages/` and `competitive-exams/`.
+- About 133 page files (127 indexable as of 20 Dec 2026): main pages, plus guides at the top level, plus the folders `boards/`, `cities/`, `classes/`, `subjects/`, `languages/` and `competitive-exams/`.
 
 ## Current design (live since 5 Dec 2026)
 
-- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=3`). Change the look there, not page by page.
+- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=4`). Change the look there, not page by page.
 - The homepage has a promise section and a bottom "Book free demo" dock.
 - **The original blue website is saved** as the git tag **`og-blue-website`**. If the owner ever asks for the old or blue site back, restore from that tag, confirm with them, then push.
 
@@ -77,7 +77,7 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 
 - **`seo-redirect-map.json`** lists 73 retired guide URLs and the main page each one now 301-redirects to (the redirects live in `vercel.json`). These are the one exception to "keep the page URLs": **never recreate any URL in that file**, and never add a new guide that targets the same search as an existing main page. Improve the main page instead.
 - **One main page per topic:** the `/cities/`, `/classes/`, `/boards/`, `/subjects/`, `/languages/` and `/competitive-exams/` pages are the main pages. Guides should answer a different, specific question (a how-to, a comparison, a checklist) and link to their main page.
-- **Templated guides still waiting for a rewrite are `noindex, follow`** (12 pages, e.g. `flexible-tuition-timings-for-students`). To bring one back: rewrite it with real, specific content (no repeated paragraphs, no swapped-in topic phrase), set robots to `index, follow`, update `dateModified`, add it to a group in `generate-blog-resource-index.js`, then run `node generate-blog-resource-index.js` and `node generate-sitemap.js`. If it cannot be made specific, add it to the redirect map instead.
+- **Templated guides used to be `noindex, follow`** (all 12 were rewritten by 20 Dec 2026; the steps stay for any future case, e.g. `flexible-tuition-timings-for-students`). To bring one back: rewrite it with real, specific content (no repeated paragraphs, no swapped-in topic phrase), set robots to `index, follow`, update `dateModified`, add it to a group in `generate-blog-resource-index.js`, then run `node generate-blog-resource-index.js` and `node generate-sitemap.js`. If it cannot be made specific, add it to the redirect map instead.
 - **Sitemap:** `generate-sitemap.js` skips noindexed and redirected pages and takes `lastmod` from each page's own `dateModified`. Change `dateModified` only when the content really changes.
 - **Structured data:** do not add Review or AggregateRating markup about TutorServices itself (Google treats it as self-serving; `validate-trust-signals.js` now fails if it appears). Visible testimonials are fine.
 - **Brand spelling:** always **TutorServices**.
@@ -99,7 +99,7 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 
 - SEO: a real author for guides. Articles are credited to the TutorServices Editorial Team; switching to a named person needs the owner's confirmed bio and qualifications.
 - SEO: real local details for the city pages (areas where tutors are currently active, typical fee ranges by class). Do not invent these.
-- SEO: rewrite the 12 noindexed templated guides one at a time (see "SEO structure").
+- SEO (done 20 Dec 2026): all 12 templated guides rewritten and back in the index. Six neighbourhood pages added: Noida Extension, Malviya Nagar and Saket, Pitampura, Janakpuri, Golf Course Road, Indirapuram. Fee ranges, real reviews and tutor counts for them still need the owner.
 - SEO: after the merge goes live, check Google Search Console (Pages report) and resubmit the sitemap.
 
 - AI photos for the main pages, waiting on image credits.

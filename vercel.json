@@ -105,12 +105,12 @@
     },
     {
       "source": "/home-tuition-on-golf-course-road-gurugram",
-      "destination": "/cities/gurugram",
+      "destination": "/cities/gurugram/golf-course-road-home-tuition",
       "permanent": true
     },
     {
       "source": "/home-tutor-in-greater-noida-west",
-      "destination": "/home-tuition-in-greater-noida-guide",
+      "destination": "/cities/noida/noida-extension-home-tuition",
       "permanent": true
     },
     {
@@ -375,6 +375,27 @@
     }
   ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        }
+      ]
+    },
     {
       "source": "/vendor/fontawesome/webfonts/(.*)",
       "headers": [

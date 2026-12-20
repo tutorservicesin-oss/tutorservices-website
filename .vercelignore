@@ -1,2 +1,32 @@
-AGENTS.md
-CLAUDE.md
+# Files that are not part of the public website and must not be deployed.
+# Keep: every .html page, assets/, vendor/, CSS, luxe.js, script*.js, fee-structure.js,
+# api/ (Vercel cron), robots.txt, sitemap.xml, llms.txt, site.webmanifest,
+# BingSiteAuth.xml and google*.html (search console verification).
+
+# Notes, reports, data and logs
+*.md
+*.csv
+*.log
+*.db
+/seo-redirect-map.json
+
+# Internal tooling and automation (run locally or on GitHub, never served).
+# A leading / means root folder only, so api/trigger-daily-blogs.js stays deployed.
+/scripts/
+/marketing/
+/v11/
+/.github/
+/.claude/
+*.py
+*.mjs
+/daily-blogs.yml
+/trigger-daily-blogs.js
+/audit-*.js
+/build-*.js
+/generate-*.js
+/normalize-*.js
+/optimize-*.js
+/refresh-*.js
+/restore-*.js
+/validate-*.js
+/topic-cluster-data.js

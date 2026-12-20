@@ -4,9 +4,9 @@ Generated: 2026-12-20
 
 ## Summary
 
-- Public pages audited: 110
-- Internal links audited: 3772
-- Unique canonical URLs: 110
+- Public pages audited: 127
+- Internal links audited: 4673
+- Unique canonical URLs: 127
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -24,6 +24,7 @@ Generated: 2026-12-20
 | `/academic-coaching-vs-tuition-parent-guide.html` | `/academic-coaching-vs-tuition-parent-guide` | Vercel 308 |
 | `/academic-coaching.html` | `/academic-coaching` | Vercel 308 |
 | `/affordable-home-tuition-parent-guide.html` | `/affordable-home-tuition-parent-guide` | Vercel 308 |
+| `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
 | `/benefits-of-home-tuition.html` | `/benefits-of-home-tuition` | Vercel 308 |
 | `/best-home-tuition-services-india.html` | `/best-home-tuition-services-india` | Vercel 308 |
 | `/biology-diagram-practice-class-10-12.html` | `/biology-diagram-practice-class-10-12` | Vercel 308 |
@@ -43,13 +44,21 @@ Generated: 2026-12-20
 | `/cities/delhi.html` | `/cities/delhi` | Vercel 308 |
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
 | `/cities/delhi/dwarka-home-tuition.html` | `/cities/delhi/dwarka-home-tuition` | Vercel 308 |
+| `/cities/delhi/janakpuri-home-tuition.html` | `/cities/delhi/janakpuri-home-tuition` | Vercel 308 |
+| `/cities/delhi/malviya-nagar-saket-home-tuition.html` | `/cities/delhi/malviya-nagar-saket-home-tuition` | Vercel 308 |
+| `/cities/delhi/pitampura-home-tuition.html` | `/cities/delhi/pitampura-home-tuition` | Vercel 308 |
 | `/cities/delhi/rohini-home-tuition.html` | `/cities/delhi/rohini-home-tuition` | Vercel 308 |
 | `/cities/delhi/south-delhi-home-tuition.html` | `/cities/delhi/south-delhi-home-tuition` | Vercel 308 |
 | `/cities/faridabad.html` | `/cities/faridabad` | Vercel 308 |
 | `/cities/ghaziabad.html` | `/cities/ghaziabad` | Vercel 308 |
+| `/cities/ghaziabad/indirapuram-home-tuition.html` | `/cities/ghaziabad/indirapuram-home-tuition` | Vercel 308 |
 | `/cities/gurugram.html` | `/cities/gurugram` | Vercel 308 |
+| `/cities/gurugram/golf-course-road-home-tuition.html` | `/cities/gurugram/golf-course-road-home-tuition` | Vercel 308 |
 | `/cities/noida.html` | `/cities/noida` | Vercel 308 |
+| `/cities/noida/noida-extension-home-tuition.html` | `/cities/noida/noida-extension-home-tuition` | Vercel 308 |
 | `/class-10-board-exam-preparation.html` | `/class-10-board-exam-preparation` | Vercel 308 |
+| `/class-10-science-revision-private-tutor-plan.html` | `/class-10-science-revision-private-tutor-plan` | Vercel 308 |
+| `/class-12-commerce-tuition-accounts-economics.html` | `/class-12-commerce-tuition-accounts-economics` | Vercel 308 |
 | `/classes.html` | `/classes` | Vercel 308 |
 | `/classes/class-1-to-5-tuition.html` | `/classes/class-1-to-5-tuition` | Vercel 308 |
 | `/classes/class-10-tuition.html` | `/classes/class-10-tuition` | Vercel 308 |
@@ -70,7 +79,9 @@ Generated: 2026-12-20
 | `/demo-class-preparation-new-tutor.html` | `/demo-class-preparation-new-tutor` | Vercel 308 |
 | `/editorial-policy.html` | `/editorial-policy` | Vercel 308 |
 | `/english-grammar-mistakes-students-fix-early.html` | `/english-grammar-mistakes-students-fix-early` | Vercel 308 |
+| `/english-tuition-writing-skills-students.html` | `/english-tuition-writing-skills-students` | Vercel 308 |
 | `/exam-preparation.html` | `/exam-preparation` | Vercel 308 |
+| `/flexible-tuition-timings-for-students.html` | `/flexible-tuition-timings-for-students` | Vercel 308 |
 | `/frequently-asked-questions.html` | `/frequently-asked-questions` | Vercel 308 |
 | `/group-tuition.html` | `/group-tuition` | Vercel 308 |
 | `/hobby-classes.html` | `/hobby-classes` | Vercel 308 |
@@ -80,10 +91,12 @@ Generated: 2026-12-20
 | `/home-tuition-vs-offline-coaching-parent-guide.html` | `/home-tuition-vs-offline-coaching-parent-guide` | Vercel 308 |
 | `/home-tuition.html` | `/home-tuition` | Vercel 308 |
 | `/home-tutor-near-me-cbse-students.html` | `/home-tutor-near-me-cbse-students` | Vercel 308 |
+| `/homework-support-tuition-study-discipline.html` | `/homework-support-tuition-study-discipline` | Vercel 308 |
 | `/how-parents-track-tuition-progress.html` | `/how-parents-track-tuition-progress` | Vercel 308 |
 | `/how-to-choose-class-10-maths-tutor.html` | `/how-to-choose-class-10-maths-tutor` | Vercel 308 |
 | `/how-to-know-child-needs-extra-academic-support.html` | `/how-to-know-child-needs-extra-academic-support` | Vercel 308 |
 | `/how-we-verify-tutors.html` | `/how-we-verify-tutors` | Vercel 308 |
+| `/icse-english-preparation-school-students.html` | `/icse-english-preparation-school-students` | Vercel 308 |
 | `/index.html` | `/` | Vercel 308 |
 | `/languages.html` | `/languages` | Vercel 308 |
 | `/languages/english-grammar-classes.html` | `/languages/english-grammar-classes` | Vercel 308 |
@@ -91,17 +104,21 @@ Generated: 2026-12-20
 | `/locations.html` | `/locations` | Vercel 308 |
 | `/math-olympiad-preparation-school-students.html` | `/math-olympiad-preparation-school-students` | Vercel 308 |
 | `/maths-tuition-for-students-who-fear-numbers.html` | `/maths-tuition-for-students-who-fear-numbers` | Vercel 308 |
+| `/maths-tutor-class-6-to-8-parent-guide.html` | `/maths-tutor-class-6-to-8-parent-guide` | Vercel 308 |
 | `/ncert-study-plan-for-cbse-students.html` | `/ncert-study-plan-for-cbse-students` | Vercel 308 |
 | `/offline-tuition.html` | `/offline-tuition` | Vercel 308 |
 | `/one-to-one-tuition.html` | `/one-to-one-tuition` | Vercel 308 |
 | `/one-to-one-vs-group-tuition.html` | `/one-to-one-vs-group-tuition` | Vercel 308 |
 | `/online-learning-tips.html` | `/online-learning-tips` | Vercel 308 |
+| `/online-tuition-for-shy-students.html` | `/online-tuition-for-shy-students` | Vercel 308 |
 | `/online-tuition-setup-checklist.html` | `/online-tuition-setup-checklist` | Vercel 308 |
 | `/online-tuition-vs-home-tuition.html` | `/online-tuition-vs-home-tuition` | Vercel 308 |
 | `/online-tuition.html` | `/online-tuition` | Vercel 308 |
 | `/physics-numericals-practice-class-11-students.html` | `/physics-numericals-practice-class-11-students` | Vercel 308 |
 | `/privacy-policy.html` | `/privacy-policy` | Vercel 308 |
+| `/private-tutor-for-better-study-habits.html` | `/private-tutor-for-better-study-habits` | Vercel 308 |
 | `/questions-parents-should-ask-before-hiring-tutor.html` | `/questions-parents-should-ask-before-hiring-tutor` | Vercel 308 |
+| `/regular-tuition-assessments-improve-learning.html` | `/regular-tuition-assessments-improve-learning` | Vercel 308 |
 | `/revision-planning-for-students-before-exams.html` | `/revision-planning-for-students-before-exams` | Vercel 308 |
 | `/services.html` | `/services` | Vercel 308 |
 | `/spoken-english-practice-routine-beginners.html` | `/spoken-english-practice-routine-beginners` | Vercel 308 |

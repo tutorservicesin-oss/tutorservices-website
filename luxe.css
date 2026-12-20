@@ -264,7 +264,7 @@ a { transition: color .3s var(--lx-ease); }
 /* stats */
 .stats-band { position: relative; padding: 0 0 2rem; background: transparent !important; }
 .stat-card { padding: 2rem 1rem !important; }
-.stat-card .counter, .counter {
+.stat-card .counter, .counter, .stat-card .stat-value {
   font-family: var(--lx-serif) !important; font-size: clamp(2.6rem, 4vw, 3.6rem) !important; font-weight: 600 !important;
   background: var(--lx-gold-grad); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent !important;
 }
@@ -656,3 +656,98 @@ p, li { line-height: 1.75; }
 .exit-card h2 { color: var(--lx-ink) !important; font-size: 2.2rem !important; margin-bottom: .8rem; }
 .exit-card p { color: var(--lx-ink-2) !important; }
 .exit-close { color: var(--lx-ink) !important; position: absolute; top: .9rem; right: 1.1rem; z-index: 1; background: none; border: 0; font-size: 1.6rem; }
+
+/* =====================================================================
+   usability pass (Dec 2026): mobile fit, tap targets, focus, contrast,
+   readable tables and error states. Targeted overrides only.
+   ===================================================================== */
+/* no sideways scrolling on phones (decorative numerals/wordmark can poke out) */
+html, body { overflow-x: clip; }
+body { overflow-wrap: break-word; }
+a[href^="mailto:"], a[href^="tel:"] { overflow-wrap: anywhere; }
+[id] { scroll-margin-top: 6rem; }
+html:not(.lx-js) .lx-word > span { transform: none; }
+
+/* skip link (inserted by luxe.js) */
+.lx-skip, .skip-link {
+  position: fixed; top: .75rem; left: .75rem; z-index: 3000; transform: translateY(-250%);
+  padding: .85rem 1.2rem; background: var(--lx-gold-1); color: var(--lx-onyx) !important;
+  font: 700 .85rem/1.2 var(--lx-sans); letter-spacing: .06em; text-decoration: none; border-radius: 2px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .5); transition: transform .2s var(--lx-ease-out);
+}
+.lx-skip:focus, .skip-link:focus { transform: none; }
+main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !important; }
+
+/* focus rings: champagne on dark, ink on ivory surfaces */
+.bg-cream :focus-visible, .exit-card :focus-visible, .lx-skip:focus-visible { outline-color: var(--lx-ink) !important; }
+.accordion-button:focus-visible { outline-offset: -4px; }
+.form-control:focus-visible, .form-select:focus-visible { outline-offset: 2px; }
+
+/* placeholders: readable, still lighter than typed text */
+.form-control::placeholder { color: rgba(217, 207, 184, .72) !important; }
+.bg-cream .form-control::placeholder { color: rgba(58, 53, 80, .72) !important; }
+
+/* form errors stay visible over the theme's field borders */
+.was-validated .form-control:invalid, .was-validated .form-select:invalid,
+.form-control[aria-invalid="true"], .form-select[aria-invalid="true"] { border-color: #FF7B7B !important; }
+.bg-cream .was-validated .form-control:invalid, .bg-cream .was-validated .form-select:invalid,
+.bg-cream .form-control[aria-invalid="true"], .bg-cream .form-select[aria-invalid="true"],
+.exit-card .form-control[aria-invalid="true"] { border-color: #B42318 !important; }
+.bg-cream .ts-field-error, .exit-card .ts-field-error { color: #B42318; }
+
+/* cards that had dark backgrounds with ink text on ivory sections (e.g. city locality cards) */
+.bg-cream .location-card, .bg-cream .contact-card, .bg-cream .topic-cluster-link, .bg-cream .stat-card {
+  background: linear-gradient(170deg, #FFFDF8, #F8F1E2) !important; color: var(--lx-ink) !important;
+  border: 1px solid rgba(138, 100, 32, .32) !important;
+  box-shadow: 0 1px 0 #fff inset, 0 24px 50px -20px rgba(60, 40, 10, .28) !important;
+}
+.bg-cream .location-card:hover, .bg-cream .contact-card:hover, .bg-cream .topic-cluster-link:hover { border-color: var(--lx-bronze) !important; }
+.bg-cream .location-card i { color: var(--lx-bronze) !important; }
+.bg-cream .contact-card i { background: radial-gradient(circle at 30% 25%, #2A2860, var(--lx-ink) 70%) !important; color: var(--lx-gold-1) !important; border-color: var(--lx-gold) !important; }
+
+/* tables: padded cells, scroll sideways inside their wrapper instead of squashing */
+.table-responsive, .ai-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+.table-responsive > table, .ai-table-wrap > table { width: 100%; border-collapse: collapse; margin: 0; }
+.table-responsive th, .table-responsive td, .ai-table-wrap th, .ai-table-wrap td { padding: .8rem .9rem; text-align: left; vertical-align: top; line-height: 1.6; border-bottom: 1px solid var(--lx-line); }
+.table-responsive caption, .ai-table-wrap caption { caption-side: top; text-align: left; padding: 0 0 .7rem; color: var(--lx-ivory-2); font-size: .9rem; }
+.bg-cream caption { color: var(--lx-ink-2) !important; }
+.bg-cream .table-responsive th, .bg-cream .table-responsive td, .bg-cream .ai-table-wrap th, .bg-cream .ai-table-wrap td { border-bottom-color: rgba(138, 100, 32, .3); }
+
+/* calls to action: clear, never cramped */
+.lx-dock .btn-brand { min-height: 44px; }
+.exit-close { min-width: 44px; min-height: 44px; display: grid; place-items: center; top: .4rem !important; right: .5rem !important; }
+
+/* touch screens: 44px targets */
+@media (pointer: coarse) {
+  .btn-sm.btn-brand, .btn-sm { padding-top: .85rem; padding-bottom: .85rem; }
+  .theme-toggle, .social-links a { width: 44px !important; height: 44px !important; }
+  .navbar-toggler { min-width: 44px; min-height: 44px; }
+  .site-footer a:not(.footer-brand) { padding: .5rem 0; margin-bottom: 0; }
+  .site-footer .social-links a { padding: 0; }
+  .newsletter-form input, .newsletter-form button { min-height: 44px; }
+}
+@media (max-width: 991.98px) {
+  .navbar-collapse .nav-link { padding-top: .75rem !important; padding-bottom: .75rem !important; }
+  body { background-attachment: scroll; } /* fixed backgrounds repaint on every scroll on phones */
+}
+
+/* phones */
+@media (max-width: 767.98px) {
+  /* the booking dock never covers the last lines of a page */
+  html.lx-has-dock body { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
+  /* lighter reveal: no blur filters to paint while scrolling */
+  .lx-js .lx-reveal { filter: none; transform: translate3d(0, 24px, 0); }
+  .lx-js .hero-v2 .eyebrow, .lx-js .hero-v2 .lead, .lx-js .hero-v2 .hero-promises li, .lx-js .hero-v2 .audience-card, .lx-js .hero-request-card { filter: none; }
+  .table-responsive th, .table-responsive td, .ai-table-wrap th, .ai-table-wrap td { min-width: 8.5rem; font-size: .92rem; }
+}
+@media (max-width: 575.98px) {
+  h1 { font-size: clamp(2.35rem, 10.5vw, 3rem) !important; line-height: 1.04 !important; }
+  .page-hero h1, .article-hero h1 { font-size: clamp(1.95rem, 8.6vw, 2.4rem) !important; line-height: 1.1 !important; }
+  h2 { font-size: clamp(1.9rem, 8.2vw, 2.3rem); }
+  .page-hero { padding: 7.5rem 0 3.5rem !important; }
+  .section-title[data-lx-num]::before { font-size: 5.5rem; }
+  .btn-brand, .btn-primary, button[type="submit"].btn, .btn-outline-brand, .btn-outline-primary, .btn-light, .btn-dark { letter-spacing: .12em; }
+  .btn-lg { width: 100%; }
+  .exit-card { padding: 2.6rem 1.4rem 1.8rem !important; }
+  .exit-card h2 { font-size: 1.8rem !important; }
+}

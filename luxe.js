@@ -10,15 +10,30 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const raf = requestAnimationFrame;
 
+  /* ---------- skip link: keyboard users can jump past the menu ---------- */
+  const main = document.querySelector("main");
+  if (main && !document.querySelector(".skip-link, .lx-skip, a[href^='#main']")) {
+    if (!main.id) main.id = "main";
+    if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+    const skip = document.createElement("a");
+    skip.className = "lx-skip"; skip.href = "#" + main.id; skip.textContent = "Skip to main content";
+    document.body.insertBefore(skip, document.body.firstChild);
+  }
+
   /* ---------- scroll state: progress bar + header ---------- */
   const bar = document.createElement("div");
   bar.className = "lx-progress"; bar.setAttribute("aria-hidden", "true");
   document.body.appendChild(bar);
-  let ticking = false;
+  let ticking = false, max = 0;
+  // page height is measured only when it can change, never inside the scroll frame
+  const measure = () => { max = doc.scrollHeight - innerHeight; };
+  measure();
+  addEventListener("resize", measure, { passive: true });
+  addEventListener("load", measure);
+  if ("ResizeObserver" in window) new ResizeObserver(measure).observe(document.body);
   const onScroll = () => {
     if (ticking) return; ticking = true;
     raf(() => {
-      const max = doc.scrollHeight - innerHeight;
       bar.style.setProperty("--p", max > 0 ? (scrollY / max).toFixed(4) : 0);
       doc.classList.toggle("lx-scrolled", scrollY > 40);
       if (!reduce) parallax();
@@ -62,17 +77,18 @@
       '<a class="btn btn-brand" href="' + target + '">Book free demo</a>' +
       '<a class="lx-dock-wa" href="https://wa.me/917011090796" rel="noopener" aria-label="Ask on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>';
     document.body.appendChild(d);
+    doc.classList.add("lx-has-dock");
     const blockers = new Set();
     const watch = forms.concat($$(".site-footer, .contact-section"));
-    const vio = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? blockers.add(e.target) : blockers.delete(e.target)), { threshold: 0.05 });
-    watch.forEach(el => vio.observe(el));
     let on = false;
     const update = () => {
       const want = scrollY > innerHeight * 0.85 && blockers.size === 0;
       if (want !== on) { on = want; d.classList.toggle("is-on", on); doc.classList.toggle("lx-dock-on", on); }
     };
+    const vio = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? blockers.add(e.target) : blockers.delete(e.target)); update(); }, { threshold: 0.05 });
+    watch.forEach(el => vio.observe(el));
     addEventListener("scroll", update, { passive: true });
-    setInterval(update, 600);
+    addEventListener("resize", update, { passive: true });
     d.querySelector(".btn").addEventListener("click", e => {
       const href = e.currentTarget.getAttribute("href");
       if (href.charAt(0) !== "#") return;
@@ -85,6 +101,15 @@
   })();
 
   if (reduce) { doc.classList.remove("lx-js"); onScroll(); return; }
+
+  /* ---------- parallax ---------- */
+  const heroImgs = $$(".hero-bg img");
+  function parallax() {
+    const y = scrollY;
+    if (y < innerHeight * 1.2) heroImgs.forEach(img => { img.style.transform = `translate3d(0, ${y * 0.28}px, 0) scale(${1.08 + y * 0.00012})`; });
+  }
+
+  try {
 
   /* ---------- split section headings into rising words ---------- */
   const split = (el) => {
@@ -110,22 +135,23 @@
   };
 
   /* ---------- reveal on scroll ---------- */
+  // All position reads happen first, in one pass; DOM writes follow, so the
+  // browser lays the page out once instead of once per element.
   const fold = innerHeight * .92;
   const targets = [];
-  const add = (el, cls = "lx-reveal") => {
-    if (!el || el.closest(".hero-section, .page-hero, .article-hero, .navbar, .modal")) return;
-    if (el.getBoundingClientRect().top < fold) return; // already on screen at load: keep it instantly visible
-    el.classList.add(cls); targets.push(el);
-  };
-  $$(".section-title h2, .cta-panel h2, .ai-summary-box h2").forEach(h => {
-    if (h.closest(".hero-section, .page-hero, .article-hero")) return;
-    if (h.getBoundingClientRect().top < fold) return;
-    split(h); targets.push(h);
-  });
+  const SKIP = ".hero-section, .page-hero, .article-hero, .navbar, .modal";
+  const below = el => el.getBoundingClientRect().top >= fold; // on screen at load: keep it instantly visible
+  const heads = $$(".section-title h2, .cta-panel h2, .ai-summary-box h2").filter(h => !h.closest(SKIP) && below(h));
+  const plan = [];
+  const add = (el, cls = "lx-reveal") => { if (el && !el.closest(SKIP) && below(el)) plan.push([el, cls]); };
   $$(".section-kicker, .section-title > p, .section-title .btn, .lx-ornament").forEach(el => add(el));
   $$(".rounded-media").forEach(el => add(el, "lx-reveal-img"));
   const groups = ".row, .steps-grid, .business-trust-grid, .mission-grid, .cluster-overview-grid, .ai-guide-grid, .accordion, .topic-cluster-links";
   $$(".feature-card, .service-card, .course-card, .step-card, .stat-card, .audience-panel, .blog-card, .cluster-card, .cta-panel, .accordion-item, .business-trust-grid > *, .mission-grid > *, .testimonial, .contact-section .lead-form, .ai-summary-box, .ai-guide-grid > section, .ai-comparison, .topic-cluster-link, .article-content > h2, .article-content > ul, .article-content > ol, .article-content > figure, .article-content > img").forEach(el => add(el));
+  const wmBelow = wm ? below(wm) : false;
+  // writes
+  heads.forEach(h => { split(h); targets.push(h); });
+  plan.forEach(([el, cls]) => { el.classList.add(cls); targets.push(el); });
   // stagger siblings inside the same grid
   const seen = new Map();
   targets.forEach(el => {
@@ -136,22 +162,18 @@
   const io = new IntersectionObserver((ents) => ents.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
   }), { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-  if (wm) { if (wm.getBoundingClientRect().top < fold) wm.classList.add("is-in"); else targets.push(wm); }
+  if (wm) { if (wmBelow) targets.push(wm); else wm.classList.add("is-in"); }
   targets.forEach(t => io.observe(t));
-  // never leave anything hidden: reveal all after a generous delay if IO misbehaves
-  setTimeout(() => targets.forEach(t => { if (t.getBoundingClientRect().top < innerHeight) t.classList.add("is-in"); }), 4000);
+  // never leave anything hidden: reveal what has been scrolled to if IO misbehaves
+  setTimeout(() => {
+    const due = targets.filter(t => !t.classList.contains("is-in") && t.getBoundingClientRect().top < innerHeight);
+    due.forEach(t => t.classList.add("is-in"));
+  }, 4000);
 
   /* ---------- hero entrance stagger ---------- */
   let h = 0.15;
   $$(".hero-v2 .eyebrow, .hero-v2 .lead, .hero-v2 .hero-promises li, .hero-v2 .audience-card").forEach(el => { el.style.setProperty("--lx-h", h.toFixed(2) + "s"); h += 0.09; });
   $$(".hero-request-card").forEach(el => el.style.setProperty("--lx-h", "0.35s"));
-
-  /* ---------- parallax ---------- */
-  const heroImgs = $$(".hero-bg img");
-  function parallax() {
-    const y = scrollY;
-    if (y < innerHeight * 1.2) heroImgs.forEach(img => { img.style.transform = `translate3d(0, ${y * 0.28}px, 0) scale(${1.08 + y * 0.00012})`; });
-  }
 
   /* ---------- gold dust canvas in hero ---------- */
   const GLOW = document.createElement("canvas"); GLOW.width = GLOW.height = 64;
@@ -171,9 +193,14 @@
         vx: (Math.random() - .5) * .05, vy: -(Math.random() * .08 + .02), tw: Math.random() * 6.28, s: Math.random()
       }));
     };
-    size(); addEventListener("resize", size);
-    host.addEventListener("pointermove", e => { const r = host.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
-    host.addEventListener("pointerleave", () => { mx = my = -1e4; });
+    size();
+    // mobile browsers fire resize as the address bar slides; only rebuild when the width really changes
+    let lastW = innerWidth, rz = 0;
+    addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (innerWidth !== lastW) { lastW = innerWidth; size(); } }, 200); }, { passive: true });
+    if (fine) {
+      host.addEventListener("pointermove", e => { const r = host.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; }, { passive: true });
+      host.addEventListener("pointerleave", () => { mx = my = -1e4; }, { passive: true });
+    }
     new IntersectionObserver(([e]) => { on = e.isIntersecting; if (on) raf(tick); }).observe(host);
     document.addEventListener("visibilitychange", () => { if (!document.hidden && on) raf(tick); });
     let last = performance.now();
@@ -213,6 +240,11 @@
         card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
       }, { passive: true });
     });
+  }
+
+  } catch (err) {
+    // if any effect fails, show every element plainly rather than leave content hidden
+    doc.classList.remove("lx-js");
   }
 
   onScroll();

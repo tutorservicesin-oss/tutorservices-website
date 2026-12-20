@@ -135,3 +135,15 @@ Work from the 13 Dec 2026 SEO health check, done in a manual session (not the da
 - Result: SEO audit 0 errors/0 warnings (110 pages, 3,772 links); topic clusters and URL audit pass; trust-signals failure count unchanged (197, pre-existing marker issue); validate-ai-content flags this page for 2 items (answer guide, concise definition), like other recent rewrites.
 - Files: `home-tuition-for-weak-students.html`, `generate-blog-resource-index.js`, `blog.html`, `sitemap.xml`, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - 11 noindexed templated guides remain.
+
+## 2026-12-20 (manual session, branch seo/dec20-parallel-push)
+- Rewrote the remaining 11 noindexed templated guides into specific parent guides and set them back to index, follow; added them to blog.html groups.
+- Added 6 neighbourhood pages (Noida Extension, Malviya Nagar and Saket, Pitampura, Janakpuri, Golf Course Road, Indirapuram) with checked local facts only, no fees, counts or reviews; linked from city pages. Two retired redirects now point to the matching new pages.
+- About 300 new internal links between class, subject, board, exam and city hub pages; 30 placeholder links fixed.
+- Homepage stats band: replaced unconfirmed counters (5000+ students etc., showing 0 without JS) with plain facts: Classes 1-12, 13 subjects, 3 boards, free demo.
+- Speed: Google Fonts no longer block rendering on main pages; script.min.js deferred; header logo uses the webp.
+- Usability (luxe.css/luxe.js, now ?v=4): readable ivory cards, phone overflow, table scrolling, 44px tap targets, focus outlines, skip link, dock padding.
+- Forms (script.js/.min.js): success popup no longer always shows the failure text; FormSubmit "success:false" counted as failure; 20 s timeouts; more phone formats accepted.
+- vercel.json: basic security headers. .vercelignore: internal reports, logs, scripts and tools no longer deployed.
+- FAQ schema: removed questions not shown on the page (7 pages).
+- Checks: audit-urls and audit-seo-site pass (127 pages, 4,673 links); topic clusters valid; validate-ai-content 51 fewer lines; trust-signals unchanged.

@@ -32,30 +32,178 @@
   <link rel="stylesheet" href="/layout.min.css"><link rel="stylesheet" href="/style.min.css?v=20260721-neon3"><link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon.png"><link rel="apple-touch-icon" sizes="128x128" href="/assets/tutor-services-logo.png"><link rel="manifest" href="/site.webmanifest">
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@graph":[
-    {"@type":["Organization","EducationalOrganization"],"@id":"https://www.tutorservices.in/#business","name":"TutorServices","url":"https://www.tutorservices.in/","logo":{"@type":"ImageObject","url":"https://www.tutorservices.in/assets/tutor-services-logo.png"},"founder":{"@type":"Person","name":"Meenakshi Sharma"},"email":"tutorservices.in@gmail.com","telephone":"+91-7011090796","address":{"@type":"PostalAddress","addressLocality":"New Delhi","addressRegion":"Delhi","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Rohini, Delhi"}},
-      {"@type":"WebPage","@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#webpage","url":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition","name":"Home Tuition in Rohini","description":"Personalised home and online tutor matching for students in supported Rohini sectors.","inLanguage":"en-IN","about":{"@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#service"},"breadcrumb":{"@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#breadcrumb"},"hasPart":{"@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#faq"},"dateModified":"2026-12-19"},
-      {"@type":"BreadcrumbList","@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.tutorservices.in/"},{"@type":"ListItem","position":2,"name":"Cities","item":"https://www.tutorservices.in/cities"},{"@type":"ListItem","position":3,"name":"Delhi","item":"https://www.tutorservices.in/cities/delhi"},{"@type":"ListItem","position":4,"name":"Rohini Home Tuition","item":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition"}]},
-      {"@type":"Service","@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#service","name":"Home Tuition in Rohini","serviceType":"Home and online tutor matching in Rohini","description":"Tutor matching by Rohini sector, class, board, subject, schedule, learning goal and preferred mode.","provider":{"@id":"https://www.tutorservices.in/#business"},"areaServed":[{"@type":"Place","name":"Rohini Sector 3"},{"@type":"Place","name":"Rohini Sector 7"},{"@type":"Place","name":"Rohini Sector 9"},{"@type":"Place","name":"Rohini Sector 11"},{"@type":"Place","name":"Rohini Sector 13"},{"@type":"Place","name":"Rohini Sector 15"},{"@type":"Place","name":"Rohini Sector 17"},{"@type":"Place","name":"Rohini Sector 24"}],"availableChannel":[{"@type":"ServiceChannel","serviceLocation":{"@type":"Place","name":"Student home in a supported Rohini sector, subject to availability"}},{"@type":"ServiceChannel","serviceUrl":"https://www.tutorservices.in/online-tuition"}]},
-      {"@type":"FAQPage","@id":"https://www.tutorservices.in/cities/delhi/rohini-home-tuition#faq","mainEntity":[
-        {"@type":"Question","name":"Which Rohini sectors can request home tuition?","acceptedAnswer":{"@type":"Answer","text":"Enquiries may be submitted from Sectors 3, 7, 9, 11, 13, 15, 17, 24 and nearby supported areas. Tutor availability is checked for the exact requirement."}},
-        {"@type":"Question","name":"Does TutorServices have an office in Rohini?","acceptedAnswer":{"@type":"Answer","text":"TutorServices does not claim a physical office in Rohini. It provides tutor matching and enquiry support for students in supported sectors."}},
-        {"@type":"Question","name":"Which classes can request tuition in Rohini?","acceptedAnswer":{"@type":"Answer","text":"Families can request tutors for Classes 1 to 12, depending on the subjects, board, sector, schedule and suitable tutor availability."}},
-        {"@type":"Question","name":"Are CBSE, ICSE and State Board tutors available?","acceptedAnswer":{"@type":"Answer","text":"Requirements are accepted for CBSE, ICSE and State Boards. Matching depends on the exact class, curriculum, subjects and tutor experience."}},
-        {"@type":"Question","name":"Can Rohini students choose online tuition?","acceptedAnswer":{"@type":"Answer","text":"Yes. Online tuition can help when a specialist cannot travel to the sector or when the learner needs a more flexible schedule."}},
-        {"@type":"Question","name":"Is one-to-one tuition available in Rohini?","acceptedAnswer":{"@type":"Answer","text":"One-to-one home and online tuition can be requested. Availability depends on the full learning requirement, timing and preferred budget."}},
-        {"@type":"Question","name":"Can a tutor support board or competitive-exam preparation?","acceptedAnswer":{"@type":"Answer","text":"Students may request board support and JEE, NEET, CUET or Olympiad preparation. Marks, ranks, selection and admission are not guaranteed."}},
-        {"@type":"Question","name":"What should parents check during a demo class?","acceptedAnswer":{"@type":"Answer","text":"Where a demo is offered, review explanation quality, question handling, preparation, student participation and whether the teaching level is appropriate."}},
-        {"@type":"Question","name":"How much does home tuition in Rohini cost?","acceptedAnswer":{"@type":"Answer","text":"Fees vary by class, subject, tutor experience, sector, frequency and duration. Families can provide their preferred fee per hour in Rupees."}},
-        {"@type":"Question","name":"How do I request a Rohini home tutor?","acceptedAnswer":{"@type":"Answer","text":"Submit the sector, class, board, subjects, current learning needs, timings, mode and fee preference through student registration or contact TutorServices."}}
-      ]}
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "url": "https://www.tutorservices.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.tutorservices.in/assets/tutor-services-logo.png"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Meenakshi Sharma"
+      },
+      "email": "tutorservices.in@gmail.com",
+      "telephone": "+91-7011090796",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Rohini, Delhi"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#webpage",
+      "url": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition",
+      "name": "Home Tuition in Rohini",
+      "description": "Personalised home and online tutor matching for students in supported Rohini sectors.",
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#faq"
+      },
+      "dateModified": "2026-12-19"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cities",
+          "item": "https://www.tutorservices.in/cities"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Delhi",
+          "item": "https://www.tutorservices.in/cities/delhi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Rohini Home Tuition",
+          "item": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#service",
+      "name": "Home Tuition in Rohini",
+      "serviceType": "Home and online tutor matching in Rohini",
+      "description": "Tutor matching by Rohini sector, class, board, subject, schedule, learning goal and preferred mode.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 3"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 7"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 9"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 11"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 13"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 15"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 17"
+        },
+        {
+          "@type": "Place",
+          "name": "Rohini Sector 24"
+        }
+      ],
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "Student home in a supported Rohini sector, subject to availability"
+          }
+        },
+        {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/cities/delhi/rohini-home-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Rohini sectors can request home tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enquiries may be submitted from Sectors 3, 7, 9, 11, 13, 15, 17, 24 and nearby supported areas. Tutor availability is checked for the exact requirement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices have an office in Rohini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices does not claim a physical office in Rohini. It provides tutor matching and enquiry support for students in supported sectors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Rohini students choose online tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online tuition can help when a specialist cannot travel to the sector or when the learner needs a more flexible schedule."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/luxe.css?v=3">
+<link rel="stylesheet" href="/luxe.css?v=4">
 <script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){d.classList.add("lx-js");setTimeout(function(){if(!window.__lx)d.classList.remove("lx-js")},3000)}})(document.documentElement)</script>
 </head>
 <body>
@@ -84,12 +232,12 @@
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/mathematics-tuition">Mathematics</a></h3><p>Build calculation accuracy, algebraic thinking, geometry, data skills and senior-level problem solving.</p></article></div>
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/science-tuition">Science</a></h3><p>Understand school Physics, Chemistry and Biology through observation, explanation and application.</p></article></div>
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/english-tuition">English</a></h3><p>Develop grammar, comprehension, literature knowledge, vocabulary and effective written responses.</p></article></div>
-      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/hindi-tuition" data-future-href="/subjects/hindi-tuition">Hindi</a></h3><p>Request support for reading, grammar, literature, expression and school answer writing.</p></article></div>
+      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/hindi-tuition">Hindi</a></h3><p>Request support for reading, grammar, literature, expression and school answer writing.</p></article></div>
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/physics-tuition">Physics</a></h3><p>Connect principles, diagrams, formulae and numerical reasoning for Classes 9–12.</p></article></div>
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/chemistry-tuition">Chemistry</a></h3><p>Study reactions, bonding, calculations and Physical, Organic and Inorganic Chemistry.</p></article></div>
       <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/biology-tuition">Biology</a></h3><p>Learn processes, scientific terms, diagrams and application through structured revision.</p></article></div>
-      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/accountancy-tuition" data-future-href="/subjects">Commerce</a></h3><p>Request Accounts, Economics and Business Studies support for senior classes.</p></article></div>
-      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/computer-science-tuition" data-future-href="/subjects/computer-science-tuition">Computer Science</a></h3><p>Explore curriculum support, logical thinking and practical computing according to level.</p></article></div>
+      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/accountancy-tuition">Commerce</a></h3><p>Request Accounts, Economics and Business Studies support for senior classes.</p></article></div>
+      <div class="col-md-6 col-lg-4"><article class="course-card h-100"><h3><a href="/subjects/computer-science-tuition">Computer Science</a></h3><p>Explore curriculum support, logical thinking and practical computing according to level.</p></article></div>
     </div></div></section>
 
     <section class="section-padding bg-cream" aria-labelledby="rohini-academic-paths"><div class="container"><div class="section-title"><span class="section-kicker">Classes and Boards</span><h2 id="rohini-academic-paths">Teaching planned for the student’s actual curriculum stage</h2><p>The same subject requires different depth, language and practice across classes and boards.</p></div><div class="row g-4">
@@ -150,10 +298,13 @@
       <a class="topic-cluster-link" href="/boards"><span>Choose tuition by board</span><small>Review CBSE, ICSE and State Boards.</small></a>
       <a class="topic-cluster-link" href="/competitive-exams"><span>Explore exam preparation</span><small>Compare JEE, NEET, CUET and Olympiads.</small></a>
       <a class="topic-cluster-link" href="/contact"><span>Ask about Rohini availability</span><small>Contact TutorServices for guidance.</small></a>
+      <a class="topic-cluster-link" href="/classes/class-9-tuition"><span>Class 9 tuition</span><small>Secondary-level foundations before the board year.</small></a>
+      <a class="topic-cluster-link" href="/classes/class-10-tuition"><span>Class 10 tuition</span><small>Year-long subject support through the board year.</small></a>
+      <a class="topic-cluster-link" href="/classes/class-12-tuition"><span>Class 12 tuition</span><small>Senior-secondary subjects alongside board and entrance goals.</small></a>
     </div></div></section>
   </main>
   <footer class="site-footer"><div class="container"><div class="footer-bottom">&copy; 2026 TutorServices. Home tuition in supported Rohini sectors and online tuition across India.</div></div></footer>
   <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="/script.min.js"></script>
-<script src="/luxe.js?v=3" defer></script>
+<script src="/luxe.js?v=4" defer></script>
 </body>
 </html>

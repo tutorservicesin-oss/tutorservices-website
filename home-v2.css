@@ -14,7 +14,7 @@
 .audience-card.is-tutor i{color:var(--cta)}
 .audience-card strong{display:block;font-size:.98rem;color:var(--text-primary)}
 .audience-card small{display:block;color:var(--text-muted);font-size:.82rem}
-.hero-request-card{position:relative;padding:1.8rem;border-radius:16px;background:rgba(11,18,40,.9);border:1px solid rgba(0,229,255,.28);box-shadow:0 24px 70px rgba(0,0,0,.45),0 0 0 1px rgba(0,229,255,.06);backdrop-filter:blur(8px);scroll-margin-top:6rem}
+.hero-request-card{position:relative;padding:1.8rem;border-radius:16px;background:rgba(11,18,40,.9);border:1px solid var(--border);box-shadow:0 24px 70px rgba(0,0,0,.45);backdrop-filter:blur(8px);scroll-margin-top:6rem}
 .hero-request-card h2{margin:0 0 .35rem;color:var(--text-primary)}
 .hero-request-card>p{color:var(--text-secondary);font-size:.92rem;margin-bottom:1.1rem}
 .hero-request-card .lead-form{display:grid;gap:.75rem;padding:0;background:none;border:0;box-shadow:none}
@@ -34,8 +34,8 @@
 .audience-panel ul{padding-left:1.1rem;margin:0 0 1.5rem;color:var(--text-secondary);display:grid;gap:.5rem;flex:1}
 .audience-panel ul a{color:var(--link);text-decoration:underline}
 .audience-panel .btn{align-self:flex-start}
-.parent-panel{border-color:rgba(0,229,255,.3)}
-.tutor-panel{border-color:rgba(255,107,0,.3)}
+.parent-panel{border-color:var(--border)}
+.tutor-panel{border-color:var(--border)}
 @media (max-width:991.98px){
   .hero-v2{padding:7rem 0 3rem}
   .hero-v2 .hero-v2-row{min-height:0}

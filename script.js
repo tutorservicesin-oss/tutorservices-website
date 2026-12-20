@@ -181,7 +181,7 @@
           form.dataset.submissionState = "idle";
           showInquiryResultPanel(inquiryPackage, false);
           maybeOpenSmsComposer(inquiryPackage);
-          showToast("Automatic sending failed. Please use Gmail or SMS backup.");
+          showToast("Automatic sending failed. Please tap the green WhatsApp button to send it.");
         } finally {
           if (submitButton) {
             const wasSent = form.dataset.submissionState === "sent";
@@ -192,30 +192,6 @@
       }
     });
   });
-
-  const counters = document.querySelectorAll(".counter");
-  if (counters.length) {
-    const runCounter = (counter) => {
-      const target = Number(counter.dataset.target || 0);
-      let current = 0;
-      const step = Math.max(1, Math.ceil(target / 80));
-      const tick = () => {
-        current = Math.min(target, current + step);
-        counter.textContent = current.toLocaleString("en-IN");
-        if (current < target) requestAnimationFrame(tick);
-      };
-      tick();
-    };
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          runCounter(entry.target);
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.35 });
-    counters.forEach((counter) => observer.observe(counter));
-  }
 
   const courseSearch = document.getElementById("courseSearch");
   const filterButtons = document.querySelectorAll(".filter-btn");
@@ -369,7 +345,7 @@ async function sendInquiryAutomatically(inquiryPackage) {
     payload[toSafeFieldName(field.label)] = field.value;
   });
 
-  const response = await fetch(endpoint, {
+  const response = await tsFetchWithTimeout(endpoint, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -382,7 +358,20 @@ async function sendInquiryAutomatically(inquiryPackage) {
     throw new Error("Automatic enquiry email failed.");
   }
 
-  return response.json().catch(() => ({}));
+  const result = await response.json().catch(() => ({}));
+  // FormSubmit answers 200 with success "false" when the inbox is not activated or the send was refused
+  if (result && String(result.success) === "false") {
+    throw new Error(result.message || "Automatic enquiry email failed.");
+  }
+  return result;
+}
+
+/* fetch that gives up after 20 seconds, so a slow form service never leaves the button stuck on "Sending..." */
+function tsFetchWithTimeout(url, options, ms) {
+  if (typeof AbortController !== "function") return fetch(url, options);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), ms || 20000);
+  return fetch(url, Object.assign({}, options, { signal: controller.signal })).finally(() => clearTimeout(timer));
 }
 
 function showInquiryResultPanel(inquiryPackage, wasSent) {
@@ -395,6 +384,7 @@ function showInquiryResultPanel(inquiryPackage, wasSent) {
 
   const popup = document.createElement("div");
   popup.className = "inquiry-draft-popup show";
+  popup.dataset.sent = wasSent ? "true" : "false";
   popup.innerHTML = `
     <div class="inquiry-draft-card" role="dialog" aria-modal="true" aria-labelledby="inquiryDraftTitle">
       <button class="inquiry-draft-close" type="button" aria-label="Close inquiry draft popup">&times;</button>
@@ -511,8 +501,9 @@ function formatInquiryMessage(details) {
   if (window.__tsForms) return; window.__tsForms = true;
   function cleanPhone(v) {
     var d = String(v || "").replace(/\D/g, "");
-    if (d.length === 12 && d.indexOf("91") === 0) d = d.slice(2);
-    else if (d.length === 11 && d.charAt(0) === "0") d = d.slice(1);
+    // +91 / 91 / 091 / 0091 country prefix, then an optional leading 0
+    if (d.length > 10) d = d.replace(/^0{0,2}91(?=\d{10,11}$)/, "");
+    if (d.length === 11 && d.charAt(0) === "0") d = d.slice(1);
     return d;
   }
   function isPhone(el) { return /^(phone|mobile)$/.test(el.name) || el.type === "tel" || el.getAttribute("pattern") === "[0-9]{10}"; }
@@ -570,11 +561,11 @@ function formatInquiryMessage(details) {
     if (!input || !input.value || !input.checkValidity()) { if (input) { note(input, "Enter a valid email address"); input.focus(); } return; }
     note(input, null);
     if (btn) btn.disabled = true;
-    window.tsSendWeb3({ subject: "Newsletter signup - " + input.value, email: input.value, page_url: location.href }).catch(function () { return fetch("https://formsubmit.co/ajax/tutorservices.in@gmail.com", {
+    window.tsSendWeb3({ subject: "Newsletter signup - " + input.value, email: input.value, page_url: location.href }).catch(function () { return tsFetchWithTimeout("https://formsubmit.co/ajax/tutorservices.in@gmail.com", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({ _subject: "Newsletter signup - " + input.value, _template: "table", _captcha: "false", email: input.value, page_url: location.href })
-    }).then(function (r) { if (!r.ok) throw new Error("failed"); return r.json(); }); }).then(function () {
+    }).then(function (r) { if (!r.ok) throw new Error("failed"); return r.json(); }).then(function (j) { if (j && String(j.success) === "false") throw new Error("failed"); return j; }); }).then(function () {
       form.innerHTML = '<p class="ts-news-ok" role="status" style="margin:0;font-weight:600">Thank you! You are subscribed.</p>';
     }).catch(function () {
       if (btn) btn.disabled = false;
@@ -589,7 +580,8 @@ function formatInquiryMessage(details) {
     if (!popup || popup.querySelector(".ts-wa-send")) return;
     var gmail = popup.querySelector('a[href*="mail.google.com"]');
     if (!gmail) return;
-    var failed = /could not|backup/i.test(popup.textContent);
+    // the success panel also contains an "Open Gmail Backup" button, so read the flag, not the text
+    var failed = popup.dataset.sent ? popup.dataset.sent !== "true" : /could not/i.test(popup.textContent);
     var body = "";
     try { body = new URL(gmail.href).searchParams.get("body") || ""; } catch (e) {}
     var a = document.createElement("a");
@@ -622,7 +614,7 @@ function formatInquiryMessage(details) {
   window.tsSendWeb3 = function (data) {
     var payload = { access_key: KEY, from_name: "TutorServices Website" };
     for (var k in data) if (Object.prototype.hasOwnProperty.call(data, k)) payload[k] = data[k];
-    return fetch("https://api.web3forms.com/submit", {
+    return tsFetchWithTimeout("https://api.web3forms.com/submit", {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify(payload)
@@ -641,7 +633,12 @@ function formatInquiryMessage(details) {
       page: pkg.details.page,
       page_url: pkg.details.url
     };
-    (pkg.details.fields || []).forEach(function (f) { data[f.label] = f.value; });
+    (pkg.details.fields || []).forEach(function (f) {
+      var key = f.label, n = 2;
+      while (Object.prototype.hasOwnProperty.call(data, key)) key = f.label + " (" + n++ + ")";
+      data[key] = f.value;
+      if (!data.replyto && /e-?mail/i.test(f.label) && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value)) data.replyto = f.value;
+    });
     data.full_message = pkg.body;
     return window.tsSendWeb3(data).catch(function () { return original(pkg); });
   };
