@@ -46,7 +46,8 @@ const groups = [
       'maths-tuition-for-students-who-fear-numbers', 'how-to-choose-class-10-maths-tutor', 'physics-numericals-practice-class-11-students',
       'chemistry-formula-revision-board-students', 'biology-diagram-practice-class-10-12', 'english-grammar-mistakes-students-fix-early',
       'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'math-olympiad-preparation-school-students',
-      'english-tuition-writing-skills-students', 'class-12-commerce-tuition-accounts-economics'
+      'english-tuition-writing-skills-students', 'class-12-commerce-tuition-accounts-economics',
+      'profit-and-loss-appropriation-account-class-12', 'cash-flow-statement-classification-class-12', 'economics-diagrams-labelling-class-11-12', 'class-12-accountancy-economics-revision-plan'
     ]
   },
   {
