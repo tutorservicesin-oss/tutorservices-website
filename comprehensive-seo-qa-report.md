@@ -4,10 +4,10 @@ Generated: 2026-12-20
 
 ## Coverage
 
-- HTML pages: 124
-- Internal links checked: 4582
-- Canonical URLs: 124
-- JSON-LD blocks parsed: 124
+- HTML pages: 136
+- Internal links checked: 5198
+- Canonical URLs: 136
+- JSON-LD blocks parsed: 136
 - Orphan pages: 0
 - Maximum crawl depth: 2
 - Errors: 0
