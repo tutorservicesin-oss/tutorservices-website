@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#webpage",
-        "url": "https://www.tutorservices.in/classes/class-1-to-5-tuition",
-        "name": "Tuition for Class 1 to 5",
-        "description": "Child-friendly home and online tuition for primary students focusing on reading, writing, numeracy, EVS, homework and learning habits.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Classes", "item": "https://www.tutorservices.in/classes"},
-          {"@type": "ListItem", "position": 3, "name": "Class 1 to 5 Tuition", "item": "https://www.tutorservices.in/classes/class-1-to-5-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#service",
-        "name": "Tuition for Class 1 to 5",
-        "serviceType": "Primary school home and online tuition",
-        "description": "Tutor matching for primary students seeking age-appropriate Mathematics, English, EVS, Hindi, computer basics, homework and foundational learning support.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on class, board, subjects, tutor experience, learning mode, location, lesson duration and frequency. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#webpage",
+      "url": "https://www.tutorservices.in/classes/class-1-to-5-tuition",
+      "name": "Tuition for Class 1 to 5",
+      "description": "Child-friendly home and online tuition for primary students focusing on reading, writing, numeracy, EVS, homework and learning habits.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Classes",
+          "item": "https://www.tutorservices.in/classes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Class 1 to 5 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-1-to-5-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#service",
+      "name": "Tuition for Class 1 to 5",
+      "serviceType": "Primary school home and online tuition",
+      "description": "Tutor matching for primary students seeking age-appropriate Mathematics, English, EVS, Hindi, computer basics, homework and foundational learning support.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which primary classes can request tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts enquiries for students from Class 1 to Class 5, subject to suitable tutor availability for the board, subjects, location, learning mode and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available for Class 1 to 5?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can enquire about primary Mathematics, English, EVS, Hindi, General Knowledge, Computer Basics and homework support according to the student's curriculum and tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is home tuition suitable for primary students?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Home tuition can suit children who benefit from face-to-face guidance, familiar surroundings, direct notebook review and a consistent after-school routine."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can primary students learn effectively online?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Online tuition can work when sessions are short, interactive and supported by appropriate supervision, stable technology, visual materials and active participation."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can a primary tutor help with reading and writing?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable tutor can support phonics or sound awareness where appropriate, reading fluency, vocabulary, sentence formation, handwriting, spelling, grammar and comprehension according to the child's level."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can tuition help a child who is weak in basic Maths?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A primary Maths tutor can identify specific gaps in number sense, place value, operations, tables, fractions or word-problem understanding and rebuild them through guided practice."}
-          },
-          {
-            "@type": "Question",
-            "name": "Will the tutor complete the child's homework?",
-            "acceptedAnswer": {"@type": "Answer", "text": "The tutor should explain instructions, guide the child and check understanding rather than complete work on the student's behalf. The goal is increasing independence."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does Class 1 to 5 tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, subjects, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can parents request a demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request a demo lesson to observe the tutor's patience, communication, age-appropriate explanation and rapport with the child, subject to availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a primary tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the child's class, board, subjects, current needs, learning mode, location, schedule and preferred fees."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on class, board, subjects, tutor experience, learning mode, location, lesson duration and frequency. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/classes/class-1-to-5-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which primary classes can request tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for students from Class 1 to Class 5, subject to suitable tutor availability for the board, subjects, location, learning mode and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available for Class 1 to 5?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can enquire about primary Mathematics, English, EVS, Hindi, General Knowledge, Computer Basics and homework support according to the student's curriculum and tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home tuition suitable for primary students?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Home tuition can suit children who benefit from face-to-face guidance, familiar surroundings, direct notebook review and a consistent after-school routine."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can primary students learn effectively online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online tuition can work when sessions are short, interactive and supported by appropriate supervision, stable technology, visual materials and active participation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a primary tutor help with reading and writing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can support phonics or sound awareness where appropriate, reading fluency, vocabulary, sentence formation, handwriting, spelling, grammar and comprehension according to the child's level."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can tuition help a child who is weak in basic Maths?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A primary Maths tutor can identify specific gaps in number sense, place value, operations, tables, fractions or word-problem understanding and rebuild them through guided practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the tutor complete the child's homework?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The tutor should explain instructions, guide the child and check understanding rather than complete work on the student's behalf. The goal is increasing independence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Class 1 to 5 tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, subjects, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can parents request a demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request a demo lesson to observe the tutor's patience, communication, age-appropriate explanation and rapport with the child, subject to availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a primary tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the child's class, board, subjects, current needs, learning mode, location, schedule and preferred fees."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

@@ -54,112 +54,220 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": "https://www.tutorservices.in/competitive-exams#webpage",
-        "url": "https://www.tutorservices.in/competitive-exams",
-        "name": "Competitive Exam Coaching in India",
-        "description": "A central directory for JEE Foundation, NEET Foundation, CUET preparation and Olympiad preparation through home or online coaching.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/competitive-exams#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/competitive-exams#breadcrumb"},
-        "mainEntity": {"@id": "https://www.tutorservices.in/competitive-exams#exam-list"},
-        "hasPart": {"@id": "https://www.tutorservices.in/competitive-exams#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/competitive-exams#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Competitive Exams", "item": "https://www.tutorservices.in/competitive-exams"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/competitive-exams#service",
-        "name": "Competitive Exam Coaching",
-        "serviceType": "Competitive and entrance examination coaching",
-        "description": "Personalised preparation support for JEE Foundation, NEET Foundation, CUET and Olympiad learners through subject teaching, practice tests, strategy and progress reviews.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"}
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.tutorservices.in/competitive-exams#webpage",
+      "url": "https://www.tutorservices.in/competitive-exams",
+      "name": "Competitive Exam Coaching in India",
+      "description": "A central directory for JEE Foundation, NEET Foundation, CUET preparation and Olympiad preparation through home or online coaching.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "ItemList",
-        "@id": "https://www.tutorservices.in/competitive-exams#exam-list",
-        "name": "Competitive exam coaching categories",
-        "numberOfItems": 4,
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "JEE Foundation", "url": "https://www.tutorservices.in/competitive-exams/jee-foundation"},
-          {"@type": "ListItem", "position": 2, "name": "NEET Foundation", "url": "https://www.tutorservices.in/competitive-exams/neet-foundation"},
-          {"@type": "ListItem", "position": 3, "name": "CUET Preparation", "url": "https://www.tutorservices.in/competitive-exams/cuet-preparation"},
-          {"@type": "ListItem", "position": 4, "name": "Olympiad Preparation", "url": "https://www.tutorservices.in/competitive-exams/olympiad-preparation"}
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/competitive-exams#service"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/competitive-exams#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which competitive exams does TutorServices support?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts enquiries for JEE Foundation, NEET Foundation, CUET preparation and school Olympiads. Tutor availability depends on the examination, subjects, learner level, mode, location and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "When should a student begin competitive exam preparation?",
-            "acceptedAnswer": {"@type": "Answer", "text": "The right starting point depends on the examination and the student's current foundations. Early preparation should strengthen concepts and problem-solving habits rather than create excessive pressure or replace school learning."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is foundation coaching different from full entrance coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Foundation coaching usually builds concepts, quantitative thinking and disciplined practice before intensive entrance preparation. Full coaching follows the current examination syllabus, question pattern, test schedule and score goals more directly."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take competitive exam coaching at home?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families may request home coaching by sharing the examination, subjects, class, locality and preferred timings. A home option depends on a suitable local tutor match."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is online competitive exam coaching effective?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Online coaching can be effective when lessons are live, students solve questions actively, assignments are reviewed and testing is regular. It also gives learners access to tutors beyond their locality."}
-          },
-          {
-            "@type": "Question",
-            "name": "What information is needed to match an exam tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Share the target examination, current class, board, subjects, recent scores, difficult topics, target year, preferred mode, schedule, location and preferred fee per hour in Rupees."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does competitive exam coaching cost?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary according to the examination, subject depth, tutor experience, class frequency, learning mode, city and preparation stage. Families can state their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does exam coaching include mock tests?",
-            "acceptedAnswer": {"@type": "Answer", "text": "The study plan may include topic tests, mixed tests, timed papers and error analysis according to the examination and tutor arrangement. Families should confirm the testing schedule before regular classes begin."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can a tutor support only one competitive exam subject?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Students can request subject-specific support such as Mathematics, Physics, Chemistry, Biology or English when they do not need complete multi-subject coaching."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request competitive exam coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the examination, preparation stage, subjects, target year, preferred learning mode, location, schedule and fee preference, or contact TutorServices for guidance."}
-          }
-        ]
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/competitive-exams#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/competitive-exams#exam-list"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/competitive-exams#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/competitive-exams#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Competitive Exams",
+          "item": "https://www.tutorservices.in/competitive-exams"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/competitive-exams#service",
+      "name": "Competitive Exam Coaching",
+      "serviceType": "Competitive and entrance examination coaching",
+      "description": "Personalised preparation support for JEE Foundation, NEET Foundation, CUET and Olympiad learners through subject teaching, practice tests, strategy and progress reviews.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.tutorservices.in/competitive-exams#exam-list",
+      "name": "Competitive exam coaching categories",
+      "numberOfItems": 4,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "JEE Foundation",
+          "url": "https://www.tutorservices.in/competitive-exams/jee-foundation"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "NEET Foundation",
+          "url": "https://www.tutorservices.in/competitive-exams/neet-foundation"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CUET Preparation",
+          "url": "https://www.tutorservices.in/competitive-exams/cuet-preparation"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Olympiad Preparation",
+          "url": "https://www.tutorservices.in/competitive-exams/olympiad-preparation"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/competitive-exams#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which competitive exams does TutorServices support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for JEE Foundation, NEET Foundation, CUET preparation and school Olympiads. Tutor availability depends on the examination, subjects, learner level, mode, location and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a student begin competitive exam preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The right starting point depends on the examination and the student's current foundations. Early preparation should strengthen concepts and problem-solving habits rather than create excessive pressure or replace school learning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is foundation coaching different from full entrance coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Foundation coaching usually builds concepts, quantitative thinking and disciplined practice before intensive entrance preparation. Full coaching follows the current examination syllabus, question pattern, test schedule and score goals more directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take competitive exam coaching at home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families may request home coaching by sharing the examination, subjects, class, locality and preferred timings. A home option depends on a suitable local tutor match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is online competitive exam coaching effective?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online coaching can be effective when lessons are live, students solve questions actively, assignments are reviewed and testing is regular. It also gives learners access to tutors beyond their locality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What information is needed to match an exam tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share the target examination, current class, board, subjects, recent scores, difficult topics, target year, preferred mode, schedule, location and preferred fee per hour in Rupees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does competitive exam coaching cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary according to the examination, subject depth, tutor experience, class frequency, learning mode, city and preparation stage. Families can state their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does exam coaching include mock tests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The study plan may include topic tests, mixed tests, timed papers and error analysis according to the examination and tutor arrangement. Families should confirm the testing schedule before regular classes begin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tutor support only one competitive exam subject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Students can request subject-specific support such as Mathematics, Physics, Chemistry, Biology or English when they do not need complete multi-subject coaching."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request competitive exam coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the examination, preparation stage, subjects, target year, preferred learning mode, location, schedule and fee preference, or contact TutorServices for guidance."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

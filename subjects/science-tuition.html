@@ -54,171 +54,201 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/subjects/science-tuition#webpage",
-        "url": "https://www.tutorservices.in/subjects/science-tuition",
-        "name": "Science Tuition in India",
-        "description": "Personalised home and online science tuition for Class 1 to 10 students following CBSE, ICSE and State Board syllabuses.",
-        "inLanguage": "en-IN",
-        "isPartOf": {
-          "@id": "https://www.tutorservices.in/#website"
-        },
-        "about": {
-          "@id": "https://www.tutorservices.in/subjects/science-tuition#service"
-        },
-        "breadcrumb": {
-          "@id": "https://www.tutorservices.in/subjects/science-tuition#breadcrumb"
-        },
-        "hasPart": {
-          "@id": "https://www.tutorservices.in/subjects/science-tuition#faq"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/subjects/science-tuition#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.tutorservices.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Subjects",
-            "item": "https://www.tutorservices.in/subjects"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Science Tuition",
-            "item": "https://www.tutorservices.in/subjects/science-tuition"
-          }
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/subjects/science-tuition#service",
-        "name": "Science Tuition in India",
-        "serviceType": "Home and online science tuition",
-        "description": "Tutor matching for personalised school science tuition covering Physics, Chemistry and Biology foundations for Class 1 to 10.",
-        "provider": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "audience": {
-          "@type": "EducationalAudience",
-          "educationalRole": "student"
-        },
-        "availableChannel": [
-          {
-            "@type": "ServiceChannel",
-            "name": "Home science tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/home-tuition"
-          },
-          {
-            "@type": "ServiceChannel",
-            "name": "Online science tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/online-tuition"
-          }
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/subjects/science-tuition#webpage",
+      "url": "https://www.tutorservices.in/subjects/science-tuition",
+      "name": "Science Tuition in India",
+      "description": "Personalised home and online science tuition for Class 1 to 10 students following CBSE, ICSE and State Board syllabuses.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/subjects/science-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request science tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices accepts science tuition enquiries for primary learners and Class 6 to 10 students. The tutor requirement should include the student's class, board, current chapters and learning goals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What topics are included in school science tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "School science tuition can cover age-appropriate Physics, Chemistry and Biology concepts, including matter, force, energy, reactions, living systems, diagrams, experiments and scientific reasoning."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is home science tuition available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can request home science tuition by sharing their locality, class, board, preferred schedule and learning requirements. Availability depends on finding a suitable tutor in the area."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take online science tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Online science tuition can use live explanations, diagrams, animations, screen sharing, virtual demonstrations and guided question practice. Students need a stable connection and a suitable device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does TutorServices support CBSE and ICSE science tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Science tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbook and syllabus position when submitting the requirement."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a science tutor help with diagrams and numericals?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. A suitable tutor can teach diagram construction and labelling, explain formula selection, guide numerical steps and help students connect calculations with scientific meaning."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How often should a student attend science tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The right frequency depends on the student's current level, syllabus load and examination timeline. Regular sessions with independent revision are generally more effective than irregular last-minute classes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students request Class 10 science board-exam preparation?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Class 10 support can combine concept revision, diagrams, equations, numericals, competency-based questions, sample papers, timed practice and error review."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How is a science tutor matched with a student?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Matching considers the student's class, board, topics, goals, learning mode, location, timing and the tutor's relevant science teaching experience."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a science tutor?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can complete the student registration form with the class, board, science topics, city, preferred mode, timing and learning concerns, or contact TutorServices directly."
-            }
-          }
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/subjects/science-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/subjects/science-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/subjects/science-tuition#faq"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/subjects/science-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Subjects",
+          "item": "https://www.tutorservices.in/subjects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Science Tuition",
+          "item": "https://www.tutorservices.in/subjects/science-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/subjects/science-tuition#service",
+      "name": "Science Tuition in India",
+      "serviceType": "Home and online science tuition",
+      "description": "Tutor matching for personalised school science tuition covering Physics, Chemistry and Biology foundations for Class 1 to 10.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "name": "Home science tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/home-tuition"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online science tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/subjects/science-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request science tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts science tuition enquiries for primary learners and Class 6 to 10 students. The tutor requirement should include the student's class, board, current chapters and learning goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What topics are included in school science tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "School science tuition can cover age-appropriate Physics, Chemistry and Biology concepts, including matter, force, energy, reactions, living systems, diagrams, experiments and scientific reasoning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home science tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request home science tuition by sharing their locality, class, board, preferred schedule and learning requirements. Availability depends on finding a suitable tutor in the area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take online science tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online science tuition can use live explanations, diagrams, animations, screen sharing, virtual demonstrations and guided question practice. Students need a stable connection and a suitable device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices support CBSE and ICSE science tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Science tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbook and syllabus position when submitting the requirement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a science tutor help with diagrams and numericals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A suitable tutor can teach diagram construction and labelling, explain formula selection, guide numerical steps and help students connect calculations with scientific meaning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should a student attend science tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The right frequency depends on the student's current level, syllabus load and examination timeline. Regular sessions with independent revision are generally more effective than irregular last-minute classes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students request Class 10 science board-exam preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Class 10 support can combine concept revision, diagrams, equations, numericals, competency-based questions, sample papers, timed practice and error review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a science tutor matched with a student?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Matching considers the student's class, board, topics, goals, learning mode, location, timing and the tutor's relevant science teaching experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a science tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can complete the student registration form with the class, board, science topics, city, preferred mode, timing and learning concerns, or contact TutorServices directly."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

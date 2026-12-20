@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/boards/cbse-tuition#webpage",
-        "url": "https://www.tutorservices.in/boards/cbse-tuition",
-        "name": "CBSE Tuition in India",
-        "description": "Personalised CBSE home and online tuition for Classes 1 to 12, NCERT learning, subject improvement and board preparation.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/boards/cbse-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/boards/cbse-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/boards/cbse-tuition#faq"},
-        "dateModified": "2026-07-24"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/boards/cbse-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Boards", "item": "https://www.tutorservices.in/boards"},
-          {"@type": "ListItem", "position": 3, "name": "CBSE Tuition", "item": "https://www.tutorservices.in/boards/cbse-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/boards/cbse-tuition#service",
-        "name": "CBSE Tuition in India",
-        "serviceType": "CBSE home and online tuition",
-        "description": "Tutor matching for CBSE students who need NCERT-aligned subject learning, regular academic support and board examination preparation.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on class, subject, tutor experience, mode, location and lesson frequency. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/boards/cbse-tuition#webpage",
+      "url": "https://www.tutorservices.in/boards/cbse-tuition",
+      "name": "CBSE Tuition in India",
+      "description": "Personalised CBSE home and online tuition for Classes 1 to 12, NCERT learning, subject improvement and board preparation.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/boards/cbse-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/boards/cbse-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/boards/cbse-tuition#faq"
+      },
+      "dateModified": "2026-07-24"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/boards/cbse-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Boards",
+          "item": "https://www.tutorservices.in/boards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CBSE Tuition",
+          "item": "https://www.tutorservices.in/boards/cbse-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/boards/cbse-tuition#service",
+      "name": "CBSE Tuition in India",
+      "serviceType": "CBSE home and online tuition",
+      "description": "Tutor matching for CBSE students who need NCERT-aligned subject learning, regular academic support and board examination preparation.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/boards/cbse-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request CBSE tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts CBSE tuition enquiries for Classes 1 to 12, subject to suitable tutor availability for the required subjects, mode, location and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does CBSE tuition follow NCERT books?",
-            "acceptedAnswer": {"@type": "Answer", "text": "CBSE tuition should be aligned with the current CBSE syllabus and prescribed NCERT material. School notes, assignments, exemplar questions and sample papers may also be used according to the student's needs."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is CBSE home tuition available?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request a CBSE home tutor by sharing the student's class, subjects, locality, timings and academic requirements. Availability depends on a suitable local match."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take CBSE online tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Online CBSE tuition can include live teaching, shared notes, digital writing, question practice and regular assessments without requiring travel."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available for CBSE tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students can enquire about Mathematics, Science, Physics, Chemistry, Biology, English, Hindi, Social Science, Computer Science and other CBSE subjects according to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can a tutor help with Class 10 CBSE board preparation?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable tutor can support Class 10 syllabus completion, NCERT revision, subject-wise written practice, sample papers, error analysis and time management."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is CBSE tuition available for Class 11 and Class 12?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enquiries can be submitted for Class 11 and Class 12 CBSE subjects. Matching considers the student's stream, individual subjects, learning goals and board preparation needs."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does CBSE tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, subject, tutor experience, city, mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees when submitting an enquiry."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can families request a CBSE demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families can request a demo class to review teaching clarity, communication and student-tutor fit, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents find a CBSE tutor through TutorServices?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the class, subjects, learning mode, location, schedule, academic concerns and preferred fees so TutorServices can review suitable options."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on class, subject, tutor experience, mode, location and lesson frequency. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/boards/cbse-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request CBSE tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts CBSE tuition enquiries for Classes 1 to 12, subject to suitable tutor availability for the required subjects, mode, location and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CBSE tuition follow NCERT books?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CBSE tuition should be aligned with the current CBSE syllabus and prescribed NCERT material. School notes, assignments, exemplar questions and sample papers may also be used according to the student's needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is CBSE home tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request a CBSE home tutor by sharing the student's class, subjects, locality, timings and academic requirements. Availability depends on a suitable local match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take CBSE online tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online CBSE tuition can include live teaching, shared notes, digital writing, question practice and regular assessments without requiring travel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available for CBSE tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students can enquire about Mathematics, Science, Physics, Chemistry, Biology, English, Hindi, Social Science, Computer Science and other CBSE subjects according to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tutor help with Class 10 CBSE board preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can support Class 10 syllabus completion, NCERT revision, subject-wise written practice, sample papers, error analysis and time management."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is CBSE tuition available for Class 11 and Class 12?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Enquiries can be submitted for Class 11 and Class 12 CBSE subjects. Matching considers the student's stream, individual subjects, learning goals and board preparation needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does CBSE tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, subject, tutor experience, city, mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees when submitting an enquiry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can families request a CBSE demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families can request a demo class to review teaching clarity, communication and student-tutor fit, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents find a CBSE tutor through TutorServices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the class, subjects, learning mode, location, schedule, academic concerns and preferred fees so TutorServices can review suitable options."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

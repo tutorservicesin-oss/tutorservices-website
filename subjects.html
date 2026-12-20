@@ -54,160 +54,250 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": "https://www.tutorservices.in/subjects#webpage",
-        "url": "https://www.tutorservices.in/subjects",
-        "name": "Subject Tuition in India",
-        "description": "A central directory of subject-based home and online tuition services offered by TutorServices across India.",
-        "inLanguage": "en-IN",
-        "isPartOf": {
-          "@id": "https://www.tutorservices.in/#website"
-        },
-        "about": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "breadcrumb": {
-          "@id": "https://www.tutorservices.in/subjects#breadcrumb"
-        },
-        "mainEntity": {
-          "@id": "https://www.tutorservices.in/subjects#subjects"
-        },
-        "hasPart": {
-          "@id": "https://www.tutorservices.in/subjects#faq"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/subjects#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.tutorservices.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Subjects",
-            "item": "https://www.tutorservices.in/subjects"
-          }
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/subjects#service",
-        "name": "Subject Tuition in India",
-        "serviceType": "Home and online subject tuition matching",
-        "description": "Tutor matching for academic subjects, languages, commerce, computer science and coding across Class 1 to 12 in India.",
-        "provider": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "audience": {
-          "@type": "EducationalAudience",
-          "educationalRole": "student"
-        }
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.tutorservices.in/subjects#webpage",
+      "url": "https://www.tutorservices.in/subjects",
+      "name": "Subject Tuition in India",
+      "description": "A central directory of subject-based home and online tuition services offered by TutorServices across India.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "ItemList",
-        "@id": "https://www.tutorservices.in/subjects#subjects",
-        "name": "Subject tuition categories",
-        "numberOfItems": 12,
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Mathematics Tuition", "item": "https://www.tutorservices.in/subjects/mathematics-tuition"},
-          {"@type": "ListItem", "position": 2, "name": "Science Tuition", "item": "https://www.tutorservices.in/subjects/science-tuition"},
-          {"@type": "ListItem", "position": 3, "name": "English Tuition", "item": "https://www.tutorservices.in/subjects/english-tuition"},
-          {"@type": "ListItem", "position": 4, "name": "Physics Tuition", "item": "https://www.tutorservices.in/subjects/physics-tuition"},
-          {"@type": "ListItem", "position": 5, "name": "Chemistry Tuition", "item": "https://www.tutorservices.in/subjects/chemistry-tuition"},
-          {"@type": "ListItem", "position": 6, "name": "Biology Tuition", "item": "https://www.tutorservices.in/subjects/biology-tuition"},
-          {"@type": "ListItem", "position": 7, "name": "Hindi Tuition", "item": "https://www.tutorservices.in/subjects/hindi-tuition"},
-          {"@type": "ListItem", "position": 8, "name": "Accountancy Tuition", "item": "https://www.tutorservices.in/subjects/accountancy-tuition"},
-          {"@type": "ListItem", "position": 9, "name": "Economics Tuition", "item": "https://www.tutorservices.in/subjects/economics-tuition"},
-          {"@type": "ListItem", "position": 10, "name": "Business Studies Tuition", "item": "https://www.tutorservices.in/subjects/business-studies-tuition"},
-          {"@type": "ListItem", "position": 11, "name": "Computer Science Tuition", "item": "https://www.tutorservices.in/subjects/computer-science-tuition"},
-          {"@type": "ListItem", "position": 12, "name": "Coding for Kids", "item": "https://www.tutorservices.in/subjects/coding-for-kids"}
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/subjects#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which subjects are available through TutorServices?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices accepts enquiries for mathematics, science, physics, chemistry, biology, English, Hindi, accountancy, economics, business studies, computer science and coding for kids."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I request tuition for only one subject?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Parents and students can request support for one subject, several subjects or a specific topic that requires focused attention."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is subject tuition available at home and online?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Subject tuition can be requested as home tuition or live online tuition, depending on the learner's location, schedule and tutor availability."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which classes and school boards are supported?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices accepts subject tuition enquiries for Class 1 to 12 students following CBSE, ICSE and State Board syllabuses."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How is a suitable subject tutor selected?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Matching considers the subject, class, board, learning goals, preferred mode, location, schedule and relevant tutor experience."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students receive help with board examinations?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Students can request subject-specific support for concept revision, written practice, sample papers and board-exam preparation."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Are one-to-one and group subject classes available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "One-to-one and group options may be available depending on the subject, city, learning mode, timetable and current tutor availability."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can I request a subject tutor?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the student registration form to share the class, board, subject, city, preferred mode and timing. The TutorServices team will review the requirement."
-            }
-          }
-        ]
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/subjects#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/subjects#subjects"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/subjects#faq"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/subjects#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Subjects",
+          "item": "https://www.tutorservices.in/subjects"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/subjects#service",
+      "name": "Subject Tuition in India",
+      "serviceType": "Home and online subject tuition matching",
+      "description": "Tutor matching for academic subjects, languages, commerce, computer science and coding across Class 1 to 12 in India.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.tutorservices.in/subjects#subjects",
+      "name": "Subject tuition categories",
+      "numberOfItems": 12,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Mathematics Tuition",
+          "item": "https://www.tutorservices.in/subjects/mathematics-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Science Tuition",
+          "item": "https://www.tutorservices.in/subjects/science-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "English Tuition",
+          "item": "https://www.tutorservices.in/subjects/english-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Physics Tuition",
+          "item": "https://www.tutorservices.in/subjects/physics-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Chemistry Tuition",
+          "item": "https://www.tutorservices.in/subjects/chemistry-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Biology Tuition",
+          "item": "https://www.tutorservices.in/subjects/biology-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Hindi Tuition",
+          "item": "https://www.tutorservices.in/subjects/hindi-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Accountancy Tuition",
+          "item": "https://www.tutorservices.in/subjects/accountancy-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Economics Tuition",
+          "item": "https://www.tutorservices.in/subjects/economics-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Business Studies Tuition",
+          "item": "https://www.tutorservices.in/subjects/business-studies-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Computer Science Tuition",
+          "item": "https://www.tutorservices.in/subjects/computer-science-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Coding for Kids",
+          "item": "https://www.tutorservices.in/subjects/coding-for-kids"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/subjects#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which subjects are available through TutorServices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for mathematics, science, physics, chemistry, biology, English, Hindi, accountancy, economics, business studies, computer science and coding for kids."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I request tuition for only one subject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Parents and students can request support for one subject, several subjects or a specific topic that requires focused attention."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is subject tuition available at home and online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Subject tuition can be requested as home tuition or live online tuition, depending on the learner's location, schedule and tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which classes and school boards are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts subject tuition enquiries for Class 1 to 12 students following CBSE, ICSE and State Board syllabuses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a suitable subject tutor selected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Matching considers the subject, class, board, learning goals, preferred mode, location, schedule and relevant tutor experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students receive help with board examinations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Students can request subject-specific support for concept revision, written practice, sample papers and board-exam preparation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are one-to-one and group subject classes available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One-to-one and group options may be available depending on the subject, city, learning mode, timetable and current tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I request a subject tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the student registration form to share the class, board, subject, city, preferred mode and timing. The TutorServices team will review the requirement."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

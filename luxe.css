@@ -751,3 +751,11 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
   .exit-card { padding: 2.6rem 1.4rem 1.8rem !important; }
   .exit-card h2 { font-size: 1.8rem !important; }
 }
+
+/* ---------- quick answer (answer-first block for search and AI answers) ---------- */
+.quick-answer-section { padding: clamp(1.5rem, 3vw, 2.25rem) 0 0; }
+.quick-answer .section-kicker, .quick-answer-box .section-kicker { display: inline-block; margin-bottom: .5rem; }
+.quick-answer-box { margin: 0 0 2.2rem; padding: clamp(1.2rem, 3vw, 1.75rem) !important; }
+.quick-answer-box h2, .quick-answer .ai-summary-box h2 { margin-top: 0 !important; font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
+.article-content .quick-answer-box h2::after { display: none; }
+.quick-answer-box p:last-child, .quick-answer .ai-summary-box p:last-child { margin-bottom: 0; }

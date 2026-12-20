@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#webpage",
-        "url": "https://www.tutorservices.in/classes/class-6-to-8-tuition",
-        "name": "Tuition for Class 6 to 8",
-        "description": "Home and online middle-school tuition for Classes 6 to 8, including Mathematics, Science, English, Hindi, Social Science and Computer Science.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Classes", "item": "https://www.tutorservices.in/classes"},
-          {"@type": "ListItem", "position": 3, "name": "Class 6 to 8 Tuition", "item": "https://www.tutorservices.in/classes/class-6-to-8-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#service",
-        "name": "Tuition for Class 6 to 8",
-        "serviceType": "Middle school home and online tuition",
-        "description": "Tutor matching for Class 6, Class 7 and Class 8 students seeking concept-focused subject tuition, homework guidance, assessment practice and preparation for secondary school.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on class, board, subjects, tutor experience, learning mode, location, lesson duration and weekly frequency. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#webpage",
+      "url": "https://www.tutorservices.in/classes/class-6-to-8-tuition",
+      "name": "Tuition for Class 6 to 8",
+      "description": "Home and online middle-school tuition for Classes 6 to 8, including Mathematics, Science, English, Hindi, Social Science and Computer Science.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Classes",
+          "item": "https://www.tutorservices.in/classes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Class 6 to 8 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-6-to-8-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#service",
+      "name": "Tuition for Class 6 to 8",
+      "serviceType": "Middle school home and online tuition",
+      "description": "Tutor matching for Class 6, Class 7 and Class 8 students seeking concept-focused subject tuition, homework guidance, assessment practice and preparation for secondary school.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which students can request Class 6 to 8 tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts enquiries for Class 6, Class 7 and Class 8 students, subject to tutor availability for the required board, subjects, location, learning mode and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available for Classes 6 to 8?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can enquire about Mathematics, Science, English, Hindi, Social Science, Computer Science and homework or assessment support according to the student's curriculum."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can one tutor teach every middle-school subject?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Some tutors support several subjects at this level, while others specialise. The right arrangement depends on subject depth, the student's needs and tutor expertise."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is home tuition better for a Class 6, 7 or 8 student?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Home tuition can be beneficial when a student needs direct notebook review, face-to-face explanation, a structured routine or close attention during problem-solving."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does online tuition work for middle-school students?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Online tuition can work well for students who participate actively, manage digital materials responsibly and have suitable devices, connectivity and a quiet learning space."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can tuition improve Maths and Science concepts?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable tutor can identify prerequisite gaps, explain concepts through examples, guide problem-solving and use regular practice to strengthen accuracy and reasoning."}
-          },
-          {
-            "@type": "Question",
-            "name": "How are progress and assessments handled?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Progress can be monitored through lesson observations, homework quality, chapter checks, short tests, error analysis and parent feedback rather than marks alone."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does Class 6 to 8 tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, subjects, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can parents request a demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request a demo lesson to assess subject clarity, communication, pace and student-tutor compatibility, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a middle-school tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the student's class, board, subjects, current difficulties, preferred mode, location, timings and fee preference."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on class, board, subjects, tutor experience, learning mode, location, lesson duration and weekly frequency. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/classes/class-6-to-8-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which students can request Class 6 to 8 tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for Class 6, Class 7 and Class 8 students, subject to tutor availability for the required board, subjects, location, learning mode and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available for Classes 6 to 8?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can enquire about Mathematics, Science, English, Hindi, Social Science, Computer Science and homework or assessment support according to the student's curriculum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one tutor teach every middle-school subject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some tutors support several subjects at this level, while others specialise. The right arrangement depends on subject depth, the student's needs and tutor expertise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home tuition better for a Class 6, 7 or 8 student?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Home tuition can be beneficial when a student needs direct notebook review, face-to-face explanation, a structured routine or close attention during problem-solving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does online tuition work for middle-school students?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online tuition can work well for students who participate actively, manage digital materials responsibly and have suitable devices, connectivity and a quiet learning space."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can tuition improve Maths and Science concepts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can identify prerequisite gaps, explain concepts through examples, guide problem-solving and use regular practice to strengthen accuracy and reasoning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are progress and assessments handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Progress can be monitored through lesson observations, homework quality, chapter checks, short tests, error analysis and parent feedback rather than marks alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Class 6 to 8 tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, subjects, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can parents request a demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request a demo lesson to assess subject clarity, communication, pace and student-tutor compatibility, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a middle-school tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the student's class, board, subjects, current difficulties, preferred mode, location, timings and fee preference."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

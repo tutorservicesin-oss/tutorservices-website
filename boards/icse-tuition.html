@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/boards/icse-tuition#webpage",
-        "url": "https://www.tutorservices.in/boards/icse-tuition",
-        "name": "ICSE Tuition in India",
-        "description": "Personalised ICSE home and online tuition for curriculum depth, language proficiency, analytical learning and board examination preparation.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/boards/icse-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/boards/icse-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/boards/icse-tuition#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/boards/icse-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Boards", "item": "https://www.tutorservices.in/boards"},
-          {"@type": "ListItem", "position": 3, "name": "ICSE Tuition", "item": "https://www.tutorservices.in/boards/icse-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/boards/icse-tuition#service",
-        "name": "ICSE Tuition in India",
-        "serviceType": "ICSE home and online tuition",
-        "description": "Tutor matching for ICSE students who need detailed subject teaching, stronger English language skills, analytical practice and board examination preparation.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on class, subject, tutor experience, learning mode, location and lesson frequency. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/boards/icse-tuition#webpage",
+      "url": "https://www.tutorservices.in/boards/icse-tuition",
+      "name": "ICSE Tuition in India",
+      "description": "Personalised ICSE home and online tuition for curriculum depth, language proficiency, analytical learning and board examination preparation.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/boards/icse-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/boards/icse-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/boards/icse-tuition#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/boards/icse-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Boards",
+          "item": "https://www.tutorservices.in/boards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ICSE Tuition",
+          "item": "https://www.tutorservices.in/boards/icse-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/boards/icse-tuition#service",
+      "name": "ICSE Tuition in India",
+      "serviceType": "ICSE home and online tuition",
+      "description": "Tutor matching for ICSE students who need detailed subject teaching, stronger English language skills, analytical practice and board examination preparation.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/boards/icse-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request ICSE tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts ICSE tuition enquiries for Classes 1 to 12, subject to suitable tutor availability for the required subjects, location, learning mode and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "How is ICSE tuition different from general coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "ICSE tuition can focus on the student's prescribed curriculum, detailed subject requirements, language accuracy, practical work, analytical questions and examination expectations instead of following a generic batch plan."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is ICSE home tuition available?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request an ICSE home tutor by sharing the student's class, subjects, locality, preferred timings and academic needs. Availability depends on a suitable local tutor match."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students attend ICSE online tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Online ICSE tuition can include live explanation, digital annotation, shared texts, written-answer review, problem solving and regular assessments without travel."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available for ICSE tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Enquiries can cover Mathematics, Physics, Chemistry, Biology, Science, English, Hindi, History and Civics, Geography, Computer Applications, Commercial Studies, Economics and other subjects according to availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can an ICSE tutor help improve English language skills?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable English tutor can support grammar, vocabulary, composition, comprehension, literature interpretation and precise written expression according to the student's class and syllabus."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students request Class 10 ICSE board preparation?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Support can include syllabus planning, detailed revision, subject-specific answer formats, diagrams, map work, numericals, specimen papers, time management and error analysis."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does ICSE tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, subject, tutor experience, city, mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees when submitting an enquiry."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can families request an ICSE demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families can request a demo class to assess subject knowledge, explanation quality, language clarity, interaction and student-tutor fit, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request an ICSE tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the class, subjects, books, learning concerns, location, mode, schedule and preferred fees so TutorServices can review suitable options."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on class, subject, tutor experience, learning mode, location and lesson frequency. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/boards/icse-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request ICSE tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts ICSE tuition enquiries for Classes 1 to 12, subject to suitable tutor availability for the required subjects, location, learning mode and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is ICSE tuition different from general coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ICSE tuition can focus on the student's prescribed curriculum, detailed subject requirements, language accuracy, practical work, analytical questions and examination expectations instead of following a generic batch plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ICSE home tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request an ICSE home tutor by sharing the student's class, subjects, locality, preferred timings and academic needs. Availability depends on a suitable local tutor match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students attend ICSE online tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online ICSE tuition can include live explanation, digital annotation, shared texts, written-answer review, problem solving and regular assessments without travel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available for ICSE tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enquiries can cover Mathematics, Physics, Chemistry, Biology, Science, English, Hindi, History and Civics, Geography, Computer Applications, Commercial Studies, Economics and other subjects according to availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an ICSE tutor help improve English language skills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable English tutor can support grammar, vocabulary, composition, comprehension, literature interpretation and precise written expression according to the student's class and syllabus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students request Class 10 ICSE board preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Support can include syllabus planning, detailed revision, subject-specific answer formats, diagrams, map work, numericals, specimen papers, time management and error analysis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does ICSE tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, subject, tutor experience, city, mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees when submitting an enquiry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can families request an ICSE demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families can request a demo class to assess subject knowledge, explanation quality, language clarity, interaction and student-tutor fit, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request an ICSE tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the class, subjects, books, learning concerns, location, mode, schedule and preferred fees so TutorServices can review suitable options."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

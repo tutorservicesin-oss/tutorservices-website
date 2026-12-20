@@ -54,104 +54,206 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#webpage",
-        "url": "https://www.tutorservices.in/competitive-exams/cuet-preparation",
-        "name": "CUET Preparation Classes and Tutors",
-        "description": "Personalised CUET preparation covering subject support, concept revision, practice questions, mock tests, time management and study planning.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#breadcrumb"},
-        "mainEntity": {"@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service"},
-        "hasPart": {"@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Competitive Exams", "item": "https://www.tutorservices.in/competitive-exams"},
-          {"@type": "ListItem", "position": 3, "name": "CUET Preparation", "item": "https://www.tutorservices.in/competitive-exams/cuet-preparation"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service",
-        "name": "CUET Preparation Classes",
-        "serviceType": "CUET undergraduate entrance preparation",
-        "description": "Personalised subject preparation, revision, practice questions, mock tests and performance reviews for students preparing for CUET undergraduate admissions.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "availableChannel": [
-          {"@type": "ServiceChannel", "serviceLocation": {"@type": "Place", "name": "Student home, subject to tutor availability"}},
-          {"@type": "ServiceChannel", "serviceUrl": "https://www.tutorservices.in/online-tuition"}
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#webpage",
+      "url": "https://www.tutorservices.in/competitive-exams/cuet-preparation",
+      "name": "CUET Preparation Classes and Tutors",
+      "description": "Personalised CUET preparation covering subject support, concept revision, practice questions, mock tests, time management and study planning.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is CUET?",
-            "acceptedAnswer": {"@type": "Answer", "text": "CUET UG is the Common University Entrance Test conducted by the National Testing Agency for admission to undergraduate programmes in participating universities. Candidates must verify current programme eligibility and subject requirements with the relevant university."}
-          },
-          {
-            "@type": "Question",
-            "name": "Who can request CUET preparation through TutorServices?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Class 11 students planning ahead, Class 12 students preparing for undergraduate admissions and eligible gap-year students can request CUET subject support according to their target programme and current requirements."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does TutorServices guarantee a CUET score or university admission?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No. TutorServices does not guarantee scores, ranks, counselling outcomes or admission. Tutoring provides academic support, practice and planning, while outcomes depend on the student, current official rules and university decisions."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which CUET subjects can a tutor support?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students can request support for English, General Test preparation, Mathematics, Science, Commerce or Humanities subjects, subject to tutor availability and the subject combination required by their intended programme."}
-          },
-          {
-            "@type": "Question",
-            "name": "How should students choose CUET subjects?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students should check the latest official CUET information and the eligibility requirements of each intended university and programme before choosing test subjects. TutorServices does not decide admission eligibility."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can CUET preparation begin in Class 11?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Class 11 students can strengthen language, domain concepts, reasoning and study habits, but should avoid locking in subject combinations before checking the current rules and future programme requirements."}
-          },
-          {
-            "@type": "Question",
-            "name": "Are online and home CUET tuition available?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families may request online or home CUET tuition. Home availability depends on a suitable local tutor, while online classes can provide wider access to subject specialists."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much do CUET preparation classes cost?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by subjects, tutor experience, preparation stage, mode, city, frequency and session duration. Students can state their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Do CUET classes include mock tests?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A preparation plan may include topic tests, section practice, timed mock tests and error analysis according to the tutor arrangement and the latest applicable exam pattern."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can a student request a CUET tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the target programme, intended universities, required subjects, current class, recent performance, preferred mode, schedule and fee preference, or contact TutorServices."}
+      "about": {
+        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Competitive Exams",
+          "item": "https://www.tutorservices.in/competitive-exams"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CUET Preparation",
+          "item": "https://www.tutorservices.in/competitive-exams/cuet-preparation"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#service",
+      "name": "CUET Preparation Classes",
+      "serviceType": "CUET undergraduate entrance preparation",
+      "description": "Personalised subject preparation, revision, practice questions, mock tests and performance reviews for students preparing for CUET undergraduate admissions.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "Student home, subject to tutor availability"
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/competitive-exams/cuet-preparation#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is CUET?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CUET UG is the Common University Entrance Test conducted by the National Testing Agency for admission to undergraduate programmes in participating universities. Candidates must verify current programme eligibility and subject requirements with the relevant university."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can request CUET preparation through TutorServices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Class 11 students planning ahead, Class 12 students preparing for undergraduate admissions and eligible gap-year students can request CUET subject support according to their target programme and current requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices guarantee a CUET score or university admission?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. TutorServices does not guarantee scores, ranks, counselling outcomes or admission. Tutoring provides academic support, practice and planning, while outcomes depend on the student, current official rules and university decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which CUET subjects can a tutor support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students can request support for English, General Test preparation, Mathematics, Science, Commerce or Humanities subjects, subject to tutor availability and the subject combination required by their intended programme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should students choose CUET subjects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students should check the latest official CUET information and the eligibility requirements of each intended university and programme before choosing test subjects. TutorServices does not decide admission eligibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CUET preparation begin in Class 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Class 11 students can strengthen language, domain concepts, reasoning and study habits, but should avoid locking in subject combinations before checking the current rules and future programme requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are online and home CUET tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families may request online or home CUET tuition. Home availability depends on a suitable local tutor, while online classes can provide wider access to subject specialists."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do CUET preparation classes cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by subjects, tutor experience, preparation stage, mode, city, frequency and session duration. Students can state their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do CUET classes include mock tests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A preparation plan may include topic tests, section practice, timed mock tests and error analysis according to the tutor arrangement and the latest applicable exam pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a student request a CUET tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the target programme, intended universities, required subjects, current class, recent performance, preferred mode, schedule and fee preference, or contact TutorServices."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

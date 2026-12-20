@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/classes/class-11-tuition#webpage",
-        "url": "https://www.tutorservices.in/classes/class-11-tuition",
-        "name": "Class 11 Tuition",
-        "description": "Stream-specific home and online tuition for Class 11 Science, Commerce and Humanities students building senior-secondary foundations.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/classes/class-11-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/classes/class-11-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/classes/class-11-tuition#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/classes/class-11-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Classes", "item": "https://www.tutorservices.in/classes"},
-          {"@type": "ListItem", "position": 3, "name": "Class 11 Tuition", "item": "https://www.tutorservices.in/classes/class-11-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/classes/class-11-tuition#service",
-        "name": "Class 11 Tuition",
-        "serviceType": "Class 11 stream-specific home and online tuition",
-        "description": "Tutor matching for Class 11 students seeking specialised Science, Commerce or Humanities subject support, stronger concepts and preparation for Class 12 or competitive study.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on stream, subjects, tutor experience, learning mode, location, lesson duration and weekly frequency. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/classes/class-11-tuition#webpage",
+      "url": "https://www.tutorservices.in/classes/class-11-tuition",
+      "name": "Class 11 Tuition",
+      "description": "Stream-specific home and online tuition for Class 11 Science, Commerce and Humanities students building senior-secondary foundations.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/classes/class-11-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/classes/class-11-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/classes/class-11-tuition#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/classes/class-11-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Classes",
+          "item": "https://www.tutorservices.in/classes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Class 11 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-11-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/classes/class-11-tuition#service",
+      "name": "Class 11 Tuition",
+      "serviceType": "Class 11 stream-specific home and online tuition",
+      "description": "Tutor matching for Class 11 students seeking specialised Science, Commerce or Humanities subject support, stronger concepts and preparation for Class 12 or competitive study.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/classes/class-11-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Why do many students find Class 11 more difficult than Class 10?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Class 11 introduces specialised subjects, greater conceptual depth, faster teaching and more independent study. Students must adapt their methods instead of relying only on Class 10 routines."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which Class 11 streams can request tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts enquiries for Science, Commerce and Humanities subjects, subject to relevant tutor expertise and availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available for Class 11 tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students can enquire about Mathematics, Physics, Chemistry, Biology, English, Accountancy, Economics, Business Studies, Computer Science and other stream-specific subjects."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does TutorServices support CBSE, ICSE and State Board Class 11 students?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Enquiries can be submitted for CBSE, ISC or ICSE-associated senior-secondary study, and different State Boards. Families should provide the exact board and subjects."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can Class 11 tuition support JEE or NEET foundations?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable subject tutor may strengthen school concepts that also support competitive preparation. Students needing dedicated exam coaching should clearly state the exam, level and goals."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is one tutor suitable for every Class 11 Science subject?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Class 11 subjects are specialised. Some tutors cover related subjects, but separate experts may be more suitable where greater depth is required."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can online Class 11 tuition include numerical and written-work review?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes, when students actively solve questions, share clear written work and discuss steps, assumptions, diagrams and errors with the tutor."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does Class 11 tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by stream, subject, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students request a demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students may request a demo lesson to assess subject depth, explanation, pace and compatibility, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can a family request a Class 11 tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the stream, board, subjects, current difficulties, learning mode, location, timings and preferred fee."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on stream, subjects, tutor experience, learning mode, location, lesson duration and weekly frequency. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/classes/class-11-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do many students find Class 11 more difficult than Class 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Class 11 introduces specialised subjects, greater conceptual depth, faster teaching and more independent study. Students must adapt their methods instead of relying only on Class 10 routines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Class 11 streams can request tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for Science, Commerce and Humanities subjects, subject to relevant tutor expertise and availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available for Class 11 tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students can enquire about Mathematics, Physics, Chemistry, Biology, English, Accountancy, Economics, Business Studies, Computer Science and other stream-specific subjects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices support CBSE, ICSE and State Board Class 11 students?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enquiries can be submitted for CBSE, ISC or ICSE-associated senior-secondary study, and different State Boards. Families should provide the exact board and subjects."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Class 11 tuition support JEE or NEET foundations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable subject tutor may strengthen school concepts that also support competitive preparation. Students needing dedicated exam coaching should clearly state the exam, level and goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is one tutor suitable for every Class 11 Science subject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Class 11 subjects are specialised. Some tutors cover related subjects, but separate experts may be more suitable where greater depth is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can online Class 11 tuition include numerical and written-work review?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when students actively solve questions, share clear written work and discuss steps, assumptions, diagrams and errors with the tutor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Class 11 tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by stream, subject, tutor experience, city, learning mode, lesson duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students request a demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students may request a demo lesson to assess subject depth, explanation, pace and compatibility, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a family request a Class 11 tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the stream, board, subjects, current difficulties, learning mode, location, timings and preferred fee."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

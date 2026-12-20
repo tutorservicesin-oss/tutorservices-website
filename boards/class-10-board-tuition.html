@@ -54,105 +54,196 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#webpage",
-        "url": "https://www.tutorservices.in/boards/class-10-board-tuition",
-        "name": "Class 10 Board Tuition",
-        "description": "Personalised Class 10 home and online tuition for core subjects, regular assessment, revision and board examination preparation.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/boards/class-10-board-tuition#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/boards/class-10-board-tuition#breadcrumb"},
-        "hasPart": {"@id": "https://www.tutorservices.in/boards/class-10-board-tuition#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Boards", "item": "https://www.tutorservices.in/boards"},
-          {"@type": "ListItem", "position": 3, "name": "Class 10 Board Tuition", "item": "https://www.tutorservices.in/boards/class-10-board-tuition"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#service",
-        "name": "Class 10 Board Tuition",
-        "serviceType": "Class 10 home and online board tuition",
-        "description": "Tutor matching for Class 10 students seeking subject improvement, syllabus completion, tests, revision, answer-writing practice and board examination preparation.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "offers": {
-          "@type": "Offer",
-          "availability": "https://schema.org/LimitedAvailability",
-          "priceCurrency": "INR",
-          "description": "Fees depend on board, subjects, tutor experience, learning mode, location, lesson frequency and preparation timeline. Families may state a preferred hourly fee in Rupees."
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#webpage",
+      "url": "https://www.tutorservices.in/boards/class-10-board-tuition",
+      "name": "Class 10 Board Tuition",
+      "description": "Personalised Class 10 home and online tuition for core subjects, regular assessment, revision and board examination preparation.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "about": {
+        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Boards",
+          "item": "https://www.tutorservices.in/boards"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Class 10 Board Tuition",
+          "item": "https://www.tutorservices.in/boards/class-10-board-tuition"
         }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#service",
+      "name": "Class 10 Board Tuition",
+      "serviceType": "Class 10 home and online board tuition",
+      "description": "Tutor matching for Class 10 students seeking subject improvement, syllabus completion, tests, revision, answer-writing practice and board examination preparation.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which boards are supported for Class 10 tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts Class 10 tuition enquiries for CBSE, ICSE and State Board students, subject to suitable tutor availability for the exact subjects, location, mode and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which Class 10 subjects can students request?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Students can enquire about Mathematics, Science, English, Hindi, Social Science, Computer Applications and other board subjects according to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is Class 10 home tuition available?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request a Class 10 home tutor by sharing the board, subjects, locality, preferred timings and learning needs. Availability depends on a suitable local tutor match."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take Class 10 online tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Online Class 10 tuition can include live explanation, digital writing, document review, doubt solving, tests and sample-paper discussion without travel."}
-          },
-          {
-            "@type": "Question",
-            "name": "When should Class 10 board tuition begin?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Tuition can begin whenever a student needs structured support. Starting early provides more time to repair concept gaps, complete the syllabus and revise without excessive last-minute pressure."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can a Class 10 tutor help with weak fundamentals?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable tutor can identify prerequisite gaps from earlier classes and repair the specific skills needed for current Class 10 chapters."}
-          },
-          {
-            "@type": "Question",
-            "name": "How do regular tests help Class 10 students?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Regular tests reveal recall, accuracy, answer quality, speed and recurring errors. Results help the tutor adjust revision and practice priorities."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does Class 10 board tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by board, subject, tutor experience, city, learning mode, duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can families request a demo Class 10 lesson?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families can request a demo class to assess subject knowledge, explanation quality, pace and student-tutor fit, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a Class 10 tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the board, subjects, weak chapters, recent performance, learning mode, location, schedule and preferred fees."}
-          }
-        ]
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/LimitedAvailability",
+        "priceCurrency": "INR",
+        "description": "Fees depend on board, subjects, tutor experience, learning mode, location, lesson frequency and preparation timeline. Families may state a preferred hourly fee in Rupees."
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/boards/class-10-board-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which boards are supported for Class 10 tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts Class 10 tuition enquiries for CBSE, ICSE and State Board students, subject to suitable tutor availability for the exact subjects, location, mode and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Class 10 subjects can students request?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Students can enquire about Mathematics, Science, English, Hindi, Social Science, Computer Applications and other board subjects according to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Class 10 home tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request a Class 10 home tutor by sharing the board, subjects, locality, preferred timings and learning needs. Availability depends on a suitable local tutor match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take Class 10 online tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online Class 10 tuition can include live explanation, digital writing, document review, doubt solving, tests and sample-paper discussion without travel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should Class 10 board tuition begin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tuition can begin whenever a student needs structured support. Starting early provides more time to repair concept gaps, complete the syllabus and revise without excessive last-minute pressure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a Class 10 tutor help with weak fundamentals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can identify prerequisite gaps from earlier classes and repair the specific skills needed for current Class 10 chapters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do regular tests help Class 10 students?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Regular tests reveal recall, accuracy, answer quality, speed and recurring errors. Results help the tutor adjust revision and practice priorities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Class 10 board tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by board, subject, tutor experience, city, learning mode, duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can families request a demo Class 10 lesson?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families can request a demo class to assess subject knowledge, explanation quality, pace and student-tutor fit, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a Class 10 tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the board, subjects, weak chapters, recent performance, learning mode, location, schedule and preferred fees."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

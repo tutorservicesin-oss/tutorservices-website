@@ -54,171 +54,201 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#webpage",
-        "url": "https://www.tutorservices.in/subjects/mathematics-tuition",
-        "name": "Mathematics Tuition in India",
-        "description": "Personalised home and online mathematics tuition for Class 1 to 12 students following CBSE, ICSE and State Board syllabuses.",
-        "inLanguage": "en-IN",
-        "isPartOf": {
-          "@id": "https://www.tutorservices.in/#website"
-        },
-        "about": {
-          "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#service"
-        },
-        "breadcrumb": {
-          "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#breadcrumb"
-        },
-        "hasPart": {
-          "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#faq"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.tutorservices.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Subjects",
-            "item": "https://www.tutorservices.in/subjects"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Mathematics Tuition",
-            "item": "https://www.tutorservices.in/subjects/mathematics-tuition"
-          }
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#service",
-        "name": "Mathematics Tuition in India",
-        "serviceType": "Home and online mathematics tuition",
-        "description": "Tutor matching for personalised mathematics tuition covering Class 1 to 12, school examinations, board preparation and mathematical foundations.",
-        "provider": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "audience": {
-          "@type": "EducationalAudience",
-          "educationalRole": "student"
-        },
-        "availableChannel": [
-          {
-            "@type": "ServiceChannel",
-            "name": "Home tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/home-tuition"
-          },
-          {
-            "@type": "ServiceChannel",
-            "name": "Online tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/online-tuition"
-          }
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#webpage",
+      "url": "https://www.tutorservices.in/subjects/mathematics-tuition",
+      "name": "Mathematics Tuition in India",
+      "description": "Personalised home and online mathematics tuition for Class 1 to 12 students following CBSE, ICSE and State Board syllabuses.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request mathematics tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices accepts mathematics tuition enquiries for Class 1 to 12 students. The teaching plan should reflect the learner's class, board, current understanding and academic goals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is home maths tuition available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Home maths tuition can be requested by sharing the student's locality, class, board, preferred timings and learning requirements. Availability depends on a suitable tutor match in the area."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take online maths tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Online maths tuition can use live explanation, digital writing tools, shared worksheets and screen-based problem solving. It can be useful when local availability or travel is limited."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does TutorServices support CBSE and ICSE maths tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Mathematics tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbook and current chapters when requesting support."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can a maths tutor help with weak fundamentals?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. A suitable tutor can identify missing prerequisite skills and rebuild them before moving to harder work. This may include number sense, fractions, algebraic manipulation or calculation accuracy."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How often should mathematics tuition take place?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The right frequency depends on the student's level, goals and available practice time. Many learners benefit from consistent sessions combined with short independent practice between classes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is a demo maths class available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices offers a demo-class request so families can review communication, subject clarity and learning fit before confirming regular tuition, subject to tutor availability."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students request mathematics board-exam preparation?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Board-exam support can include chapter revision, formula recall, worked examples, timed papers, error analysis and written presentation appropriate to the student's board."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How is a maths tutor matched with a student?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Matching considers the student's class, board, chapters, goals, preferred mode, location, timing and relevant tutor experience. Families should also assess the proposed tutor during the demo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a maths tutor?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can complete the student registration form with the class, board, subject, city, preferred mode, timing and learning concerns, or contact TutorServices directly."
-            }
-          }
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#faq"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Subjects",
+          "item": "https://www.tutorservices.in/subjects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mathematics Tuition",
+          "item": "https://www.tutorservices.in/subjects/mathematics-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#service",
+      "name": "Mathematics Tuition in India",
+      "serviceType": "Home and online mathematics tuition",
+      "description": "Tutor matching for personalised mathematics tuition covering Class 1 to 12, school examinations, board preparation and mathematical foundations.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "name": "Home tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/home-tuition"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/subjects/mathematics-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request mathematics tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts mathematics tuition enquiries for Class 1 to 12 students. The teaching plan should reflect the learner's class, board, current understanding and academic goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home maths tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Home maths tuition can be requested by sharing the student's locality, class, board, preferred timings and learning requirements. Availability depends on a suitable tutor match in the area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take online maths tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online maths tuition can use live explanation, digital writing tools, shared worksheets and screen-based problem solving. It can be useful when local availability or travel is limited."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices support CBSE and ICSE maths tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mathematics tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbook and current chapters when requesting support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a maths tutor help with weak fundamentals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A suitable tutor can identify missing prerequisite skills and rebuild them before moving to harder work. This may include number sense, fractions, algebraic manipulation or calculation accuracy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should mathematics tuition take place?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The right frequency depends on the student's level, goals and available practice time. Many learners benefit from consistent sessions combined with short independent practice between classes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a demo maths class available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices offers a demo-class request so families can review communication, subject clarity and learning fit before confirming regular tuition, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students request mathematics board-exam preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Board-exam support can include chapter revision, formula recall, worked examples, timed papers, error analysis and written presentation appropriate to the student's board."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a maths tutor matched with a student?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Matching considers the student's class, board, chapters, goals, preferred mode, location, timing and relevant tutor experience. Families should also assess the proposed tutor during the demo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a maths tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can complete the student registration form with the class, board, subject, city, preferred mode, timing and learning concerns, or contact TutorServices directly."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

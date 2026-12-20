@@ -54,113 +54,231 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": "https://www.tutorservices.in/classes#webpage",
-        "url": "https://www.tutorservices.in/classes",
-        "name": "Tuition for Class 1 to 12 in India",
-        "description": "A class-wise tuition directory for primary, middle, secondary and senior-secondary students seeking home or online tutors.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/classes#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/classes#breadcrumb"},
-        "mainEntity": {"@id": "https://www.tutorservices.in/classes#class-list"},
-        "hasPart": {"@id": "https://www.tutorservices.in/classes#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/classes#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Classes", "item": "https://www.tutorservices.in/classes"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/classes#service",
-        "name": "Tuition for Class 1 to 12 in India",
-        "serviceType": "Class-wise home and online tuition",
-        "description": "Tutor matching for school students from Class 1 to Class 12 according to class, board, subjects, learning stage and academic goals.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"}
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.tutorservices.in/classes#webpage",
+      "url": "https://www.tutorservices.in/classes",
+      "name": "Tuition for Class 1 to 12 in India",
+      "description": "A class-wise tuition directory for primary, middle, secondary and senior-secondary students seeking home or online tutors.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "ItemList",
-        "@id": "https://www.tutorservices.in/classes#class-list",
-        "name": "Class-wise tuition categories",
-        "numberOfItems": 6,
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Class 1 to 5 Tuition", "item": "https://www.tutorservices.in/classes/class-1-to-5-tuition"},
-          {"@type": "ListItem", "position": 2, "name": "Class 6 to 8 Tuition", "item": "https://www.tutorservices.in/classes/class-6-to-8-tuition"},
-          {"@type": "ListItem", "position": 3, "name": "Class 9 Tuition", "item": "https://www.tutorservices.in/classes/class-9-tuition"},
-          {"@type": "ListItem", "position": 4, "name": "Class 10 Tuition", "item": "https://www.tutorservices.in/classes/class-10-tuition"},
-          {"@type": "ListItem", "position": 5, "name": "Class 11 Tuition", "item": "https://www.tutorservices.in/classes/class-11-tuition"},
-          {"@type": "ListItem", "position": 6, "name": "Class 12 Tuition", "item": "https://www.tutorservices.in/classes/class-12-tuition"}
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/classes#service"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/classes#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request tuition through TutorServices?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts tuition enquiries for students from Class 1 to Class 12, subject to suitable tutor availability for the board, subjects, location, learning mode and schedule."}
-          },
-          {
-            "@type": "Question",
-            "name": "Why should tuition be matched to the student's class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Each school stage has different academic, developmental and examination needs. Class-wise matching helps the tutor use suitable explanations, practice and expectations."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is home tuition available for school students?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Parents can request home tuition by sharing the student's class, board, subjects, locality and preferred timings. Availability depends on a suitable local tutor match."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can school students take online tuition?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Online tuition can provide live explanation, digital writing, shared worksheets, doubt solving and wider tutor access without travel."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are available from Class 1 to 12?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Enquiries can cover Mathematics, Science, English, Physics, Chemistry, Biology, Accountancy, Economics, Business Studies, Computer Science and other school subjects according to class and availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which school boards are supported?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices accepts enquiries for CBSE, ICSE/CISCE, IGCSE, IB, NIOS and State Board requirements, subject to suitable tutor availability. Families should state the exact board, class and prescribed material."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can tuition help with Class 10 and Class 12 board examinations?",
-            "acceptedAnswer": {"@type": "Answer", "text": "A suitable tutor can support syllabus completion, subject revision, written answers, mock papers, time management and analysis of recurring mistakes."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much does class-wise tuition cost per hour?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, board, subject, tutor experience, city, learning mode, duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can families request a demo class?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families can request a demo lesson to assess teaching clarity, pace, interaction and student-tutor fit, subject to tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a class-wise tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the class, board, subjects, current performance, learning mode, location, schedule and preferred fees."}
-          }
-        ]
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/classes#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/classes#class-list"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/classes#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/classes#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Classes",
+          "item": "https://www.tutorservices.in/classes"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/classes#service",
+      "name": "Tuition for Class 1 to 12 in India",
+      "serviceType": "Class-wise home and online tuition",
+      "description": "Tutor matching for school students from Class 1 to Class 12 according to class, board, subjects, learning stage and academic goals.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.tutorservices.in/classes#class-list",
+      "name": "Class-wise tuition categories",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Class 1 to 5 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-1-to-5-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Class 6 to 8 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-6-to-8-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Class 9 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-9-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Class 10 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-10-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Class 11 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-11-tuition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Class 12 Tuition",
+          "item": "https://www.tutorservices.in/classes/class-12-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/classes#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request tuition through TutorServices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts tuition enquiries for students from Class 1 to Class 12, subject to suitable tutor availability for the board, subjects, location, learning mode and schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should tuition be matched to the student's class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each school stage has different academic, developmental and examination needs. Class-wise matching helps the tutor use suitable explanations, practice and expectations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home tuition available for school students?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request home tuition by sharing the student's class, board, subjects, locality and preferred timings. Availability depends on a suitable local tutor match."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can school students take online tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online tuition can provide live explanation, digital writing, shared worksheets, doubt solving and wider tutor access without travel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are available from Class 1 to 12?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enquiries can cover Mathematics, Science, English, Physics, Chemistry, Biology, Accountancy, Economics, Business Studies, Computer Science and other school subjects according to class and availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which school boards are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts enquiries for CBSE, ICSE/CISCE, IGCSE, IB, NIOS and State Board requirements, subject to suitable tutor availability. Families should state the exact board, class and prescribed material."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can tuition help with Class 10 and Class 12 board examinations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can support syllabus completion, subject revision, written answers, mock papers, time management and analysis of recurring mistakes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does class-wise tuition cost per hour?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, board, subject, tutor experience, city, learning mode, duration and frequency. Families can enter their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can families request a demo class?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families can request a demo lesson to assess teaching clarity, pace, interaction and student-tutor fit, subject to tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a class-wise tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the class, board, subjects, current performance, learning mode, location, schedule and preferred fees."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

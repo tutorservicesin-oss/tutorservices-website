@@ -54,104 +54,206 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#webpage",
-        "url": "https://www.tutorservices.in/competitive-exams/neet-foundation",
-        "name": "NEET Foundation Classes for School Students",
-        "description": "Personalised NEET Foundation coaching for Class 8, 9 and 10 students seeking stronger Biology, Physics and Chemistry concepts.",
-        "inLanguage": "en-IN",
-        "isPartOf": {"@id": "https://www.tutorservices.in/#website"},
-        "about": {"@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service"},
-        "breadcrumb": {"@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#breadcrumb"},
-        "mainEntity": {"@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service"},
-        "hasPart": {"@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#faq"},
-        "dateModified": "2026-07-25"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#breadcrumb",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tutorservices.in/"},
-          {"@type": "ListItem", "position": 2, "name": "Competitive Exams", "item": "https://www.tutorservices.in/competitive-exams"},
-          {"@type": "ListItem", "position": 3, "name": "NEET Foundation", "item": "https://www.tutorservices.in/competitive-exams/neet-foundation"}
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service",
-        "name": "NEET Foundation Classes",
-        "serviceType": "NEET Foundation coaching for school students",
-        "description": "Concept-first Biology, Physics and Chemistry coaching for Class 8, 9 and 10 students preparing foundations for future medical entrance study.",
-        "provider": {"@id": "https://www.tutorservices.in/#business"},
-        "areaServed": {"@type": "Country", "name": "India"},
-        "audience": {"@type": "EducationalAudience", "educationalRole": "student"},
-        "availableChannel": [
-          {"@type": "ServiceChannel", "serviceLocation": {"@type": "Place", "name": "Student home, subject to tutor availability"}},
-          {"@type": "ServiceChannel", "serviceUrl": "https://www.tutorservices.in/online-tuition"}
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#webpage",
+      "url": "https://www.tutorservices.in/competitive-exams/neet-foundation",
+      "name": "NEET Foundation Classes for School Students",
+      "description": "Personalised NEET Foundation coaching for Class 8, 9 and 10 students seeking stronger Biology, Physics and Chemistry concepts.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are NEET Foundation classes?",
-            "acceptedAnswer": {"@type": "Answer", "text": "NEET Foundation classes help school students strengthen Biology, Physics and Chemistry concepts, scientific reasoning and study habits that support later medical entrance preparation."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which classes can join NEET Foundation coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "TutorServices primarily accepts NEET Foundation enquiries for Class 8, Class 9 and Class 10 students. The learning level should match the student's school syllabus, current understanding and readiness."}
-          },
-          {
-            "@type": "Question",
-            "name": "Does NEET Foundation coaching guarantee admission or a rank?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No. TutorServices does not guarantee examination selection, scores, ranks or admission. Foundation coaching provides academic guidance, practice and progress support, while outcomes depend on many factors."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is NCERT used in NEET Foundation classes?",
-            "acceptedAnswer": {"@type": "Answer", "text": "NCERT concepts and terminology may be used where they match the student's class and board. Foundation teaching should first secure age-appropriate school concepts and later remain aligned with the current official NEET syllabus."}
-          },
-          {
-            "@type": "Question",
-            "name": "Which subjects are included in NEET Foundation coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "The main subjects are Biology, Physics and Chemistry. Students may request all three subjects or focused support in one area according to their needs and tutor availability."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can NEET Foundation coaching support school performance?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. A balanced foundation plan connects deeper scientific understanding with current school chapters, tests and board requirements instead of replacing regular academic work."}
-          },
-          {
-            "@type": "Question",
-            "name": "Are home and online NEET Foundation classes available?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Families may request home or online coaching. Home availability depends on a suitable local tutor, while online learning can provide wider access to subject specialists."}
-          },
-          {
-            "@type": "Question",
-            "name": "How much do NEET Foundation classes cost?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Fees vary by class, subject combination, tutor experience, learning mode, city, frequency and session duration. Families can state their preferred fee per hour in Rupees during registration."}
-          },
-          {
-            "@type": "Question",
-            "name": "How is progress measured in NEET Foundation coaching?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Progress can be reviewed through concept checks, diagram accuracy, numerical work, homework quality, topic tests, revision evidence and the student's ability to explain scientific processes independently."}
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request a NEET Foundation tutor?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Complete the student registration form with the class, board, required subjects, current performance, preferred mode, location, schedule and fee preference, or contact TutorServices for guidance."}
+      "about": {
+        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#faq"
+      },
+      "dateModified": "2026-07-25"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Competitive Exams",
+          "item": "https://www.tutorservices.in/competitive-exams"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NEET Foundation",
+          "item": "https://www.tutorservices.in/competitive-exams/neet-foundation"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#service",
+      "name": "NEET Foundation Classes",
+      "serviceType": "NEET Foundation coaching for school students",
+      "description": "Concept-first Biology, Physics and Chemistry coaching for Class 8, 9 and 10 students preparing foundations for future medical entrance study.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "serviceLocation": {
+            "@type": "Place",
+            "name": "Student home, subject to tutor availability"
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/competitive-exams/neet-foundation#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are NEET Foundation classes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NEET Foundation classes help school students strengthen Biology, Physics and Chemistry concepts, scientific reasoning and study habits that support later medical entrance preparation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which classes can join NEET Foundation coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices primarily accepts NEET Foundation enquiries for Class 8, Class 9 and Class 10 students. The learning level should match the student's school syllabus, current understanding and readiness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does NEET Foundation coaching guarantee admission or a rank?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. TutorServices does not guarantee examination selection, scores, ranks or admission. Foundation coaching provides academic guidance, practice and progress support, while outcomes depend on many factors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is NCERT used in NEET Foundation classes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NCERT concepts and terminology may be used where they match the student's class and board. Foundation teaching should first secure age-appropriate school concepts and later remain aligned with the current official NEET syllabus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which subjects are included in NEET Foundation coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main subjects are Biology, Physics and Chemistry. Students may request all three subjects or focused support in one area according to their needs and tutor availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can NEET Foundation coaching support school performance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A balanced foundation plan connects deeper scientific understanding with current school chapters, tests and board requirements instead of replacing regular academic work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are home and online NEET Foundation classes available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Families may request home or online coaching. Home availability depends on a suitable local tutor, while online learning can provide wider access to subject specialists."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do NEET Foundation classes cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees vary by class, subject combination, tutor experience, learning mode, city, frequency and session duration. Families can state their preferred fee per hour in Rupees during registration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is progress measured in NEET Foundation coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Progress can be reviewed through concept checks, diagram accuracy, numerical work, homework quality, topic tests, revision evidence and the student's ability to explain scientific processes independently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request a NEET Foundation tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Complete the student registration form with the class, board, required subjects, current performance, preferred mode, location, schedule and fee preference, or contact TutorServices for guidance."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">

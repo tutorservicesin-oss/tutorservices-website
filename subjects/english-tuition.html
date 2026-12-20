@@ -54,171 +54,201 @@
   <link rel="manifest" href="/site.webmanifest">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.tutorservices.in/subjects/english-tuition#webpage",
-        "url": "https://www.tutorservices.in/subjects/english-tuition",
-        "name": "English Tuition in India",
-        "description": "Personalised home and online English tuition for grammar, vocabulary, reading, writing, literature and examination preparation from Class 1 to 12.",
-        "inLanguage": "en-IN",
-        "isPartOf": {
-          "@id": "https://www.tutorservices.in/#website"
-        },
-        "about": {
-          "@id": "https://www.tutorservices.in/subjects/english-tuition#service"
-        },
-        "breadcrumb": {
-          "@id": "https://www.tutorservices.in/subjects/english-tuition#breadcrumb"
-        },
-        "hasPart": {
-          "@id": "https://www.tutorservices.in/subjects/english-tuition#faq"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.tutorservices.in/subjects/english-tuition#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.tutorservices.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Subjects",
-            "item": "https://www.tutorservices.in/subjects"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "English Tuition",
-            "item": "https://www.tutorservices.in/subjects/english-tuition"
-          }
-        ]
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
       },
-      {
-        "@type": "Service",
-        "@id": "https://www.tutorservices.in/subjects/english-tuition#service",
-        "name": "English Tuition in India",
-        "serviceType": "Home and online English tuition",
-        "description": "Tutor matching for personalised English tuition covering grammar, vocabulary, reading, writing, literature and school examination preparation for Class 1 to 12.",
-        "provider": {
-          "@id": "https://www.tutorservices.in/#business"
-        },
-        "areaServed": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "audience": {
-          "@type": "EducationalAudience",
-          "educationalRole": "student"
-        },
-        "availableChannel": [
-          {
-            "@type": "ServiceChannel",
-            "name": "Home English tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/home-tuition"
-          },
-          {
-            "@type": "ServiceChannel",
-            "name": "Online English tuition enquiry",
-            "serviceUrl": "https://www.tutorservices.in/online-tuition"
-          }
-        ]
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/subjects/english-tuition#webpage",
+      "url": "https://www.tutorservices.in/subjects/english-tuition",
+      "name": "English Tuition in India",
+      "description": "Personalised home and online English tuition for grammar, vocabulary, reading, writing, literature and examination preparation from Class 1 to 12.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.tutorservices.in/subjects/english-tuition#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Which classes can request English tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "TutorServices accepts English tuition enquiries for Class 1 to 12 students. The learning plan should reflect the learner's class, board, current skills, prescribed texts and academic goals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What skills can an English tutor support?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "English tuition can support grammar, vocabulary, reading fluency, comprehension, writing, literature, creative writing, answer presentation and speaking confidence according to the student's needs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is home English tuition available?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can request home English tuition by sharing their locality, class, board, learning concerns and preferred timings. Availability depends on a suitable tutor match in the area."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students take online English tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Online English tuition can use live reading, shared texts, screen annotation, writing feedback, vocabulary activities and guided discussion. Students need a stable connection and a suitable device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does TutorServices support CBSE and ICSE English tuition?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "English tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbooks, examination pattern and current syllabus position."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can an English tutor improve grammar and writing?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A suitable tutor can identify recurring grammar errors, teach sentence control, improve paragraph organisation and provide guided feedback that helps the student edit independently."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does English tuition include spoken English support?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Speaking practice can support pronunciation, vocabulary use and confidence, but this page focuses on academic English. Students seeking a dedicated fluency programme can also review TutorServices' spoken English guide."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can students request English board-exam preparation?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Support can include reading strategies, grammar revision, writing formats, literature analysis, timed papers, marking-scheme awareness and systematic error review."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How is an English tutor matched with a student?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Matching considers the student's class, board, textbooks, skill gaps, goals, preferred mode, location, schedule and the tutor's relevant English teaching experience."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How can parents request an English tutor?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Parents can complete the student registration form with the class, board, English learning needs, city, preferred mode and timings, or contact TutorServices directly."
-            }
-          }
-        ]
+      "about": {
+        "@id": "https://www.tutorservices.in/subjects/english-tuition#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/subjects/english-tuition#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.tutorservices.in/subjects/english-tuition#faq"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/subjects/english-tuition#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Subjects",
+          "item": "https://www.tutorservices.in/subjects"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "English Tuition",
+          "item": "https://www.tutorservices.in/subjects/english-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.tutorservices.in/subjects/english-tuition#service",
+      "name": "English Tuition in India",
+      "serviceType": "Home and online English tuition",
+      "description": "Tutor matching for personalised English tuition covering grammar, vocabulary, reading, writing, literature and school examination preparation for Class 1 to 12.",
+      "provider": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student"
+      },
+      "availableChannel": [
+        {
+          "@type": "ServiceChannel",
+          "name": "Home English tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/home-tuition"
+        },
+        {
+          "@type": "ServiceChannel",
+          "name": "Online English tuition enquiry",
+          "serviceUrl": "https://www.tutorservices.in/online-tuition"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/subjects/english-tuition#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which classes can request English tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TutorServices accepts English tuition enquiries for Class 1 to 12 students. The learning plan should reflect the learner's class, board, current skills, prescribed texts and academic goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What skills can an English tutor support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English tuition can support grammar, vocabulary, reading fluency, comprehension, writing, literature, creative writing, answer presentation and speaking confidence according to the student's needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is home English tuition available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can request home English tuition by sharing their locality, class, board, learning concerns and preferred timings. Availability depends on a suitable tutor match in the area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students take online English tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Online English tuition can use live reading, shared texts, screen annotation, writing feedback, vocabulary activities and guided discussion. Students need a stable connection and a suitable device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices support CBSE and ICSE English tuition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English tutor enquiries are accepted for CBSE, ICSE and State Board students. Parents should provide the exact board, class, textbooks, examination pattern and current syllabus position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an English tutor improve grammar and writing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A suitable tutor can identify recurring grammar errors, teach sentence control, improve paragraph organisation and provide guided feedback that helps the student edit independently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does English tuition include spoken English support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Speaking practice can support pronunciation, vocabulary use and confidence, but this page focuses on academic English. Students seeking a dedicated fluency programme can also review TutorServices' spoken English guide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can students request English board-exam preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Support can include reading strategies, grammar revision, writing formats, literature analysis, timed papers, marking-scheme awareness and systematic error review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is an English tutor matched with a student?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Matching considers the student's class, board, textbooks, skill gaps, goals, preferred mode, location, schedule and the tutor's relevant English teaching experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can parents request an English tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parents can complete the student registration form with the class, board, English learning needs, city, preferred mode and timings, or contact TutorServices directly."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">
