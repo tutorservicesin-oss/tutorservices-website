@@ -34,7 +34,9 @@ const groups = [
     routes: [
       'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
       'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-vs-icse-tuition',
-      'class-10-science-revision-private-tutor-plan', 'icse-english-preparation-school-students'
+      'class-10-science-revision-private-tutor-plan', 'icse-english-preparation-school-students',
+      'cbse-practical-exam-viva-preparation', 'cbse-sample-papers-previous-year-papers-guide', 'cbse-class-10-two-board-exams-2027',
+      'board-exam-day-checklist-cbse-icse', 'board-exam-stress-parents-guide'
     ]
   },
   {
@@ -53,8 +55,8 @@ const groups = [
     routes: [
       'cities/delhi', 'cities/delhi/south-delhi-home-tuition', 'cities/delhi/dwarka-home-tuition', 'cities/delhi/rohini-home-tuition',
       'cities/delhi/connaught-place-home-tuition', 'cities/delhi/malviya-nagar-saket-home-tuition', 'cities/delhi/pitampura-home-tuition',
-      'cities/delhi/janakpuri-home-tuition', 'cities/noida', 'cities/noida/noida-extension-home-tuition', 'home-tuition-in-greater-noida-guide', 'cities/gurugram', 'cities/gurugram/golf-course-road-home-tuition',
-      'cities/faridabad', 'cities/ghaziabad', 'cities/ghaziabad/indirapuram-home-tuition'
+      'cities/delhi/janakpuri-home-tuition', 'cities/delhi/laxmi-nagar-preet-vihar-home-tuition', 'cities/delhi/rajouri-garden-punjabi-bagh-home-tuition', 'cities/delhi/paschim-vihar-home-tuition', 'cities/noida', 'cities/noida/noida-extension-home-tuition', 'home-tuition-in-greater-noida-guide', 'cities/gurugram', 'cities/gurugram/golf-course-road-home-tuition', 'cities/gurugram/dwarka-expressway-home-tuition',
+      'cities/faridabad', 'cities/faridabad/greater-faridabad-home-tuition', 'cities/ghaziabad', 'cities/ghaziabad/indirapuram-home-tuition', 'cities/ghaziabad/raj-nagar-extension-home-tuition'
     ]
   }
 ];
