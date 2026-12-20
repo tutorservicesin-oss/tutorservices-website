@@ -48,21 +48,83 @@
   <link rel="apple-touch-icon" sizes="128x128" href="/assets/tutor-services-logo.png">
   <link rel="manifest" href="/site.webmanifest">
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
       "@id": "https://www.tutorservices.in/#business",
-      "sameAs": ["https://www.facebook.com/1162005127003670", "https://www.instagram.com/tutorservices.in/", "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"],
       "name": "TutorServices",
+      "alternateName": "TutorServices.in",
       "url": "https://www.tutorservices.in/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://www.tutorservices.in/assets/tutor-services-logo.png"
+        "@id": "https://www.tutorservices.in/#logo",
+        "url": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+        "caption": "TutorServices logo"
       },
+      "image": {
+        "@id": "https://www.tutorservices.in/#logo"
+      },
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
       "email": "tutorservices.in@gmail.com",
-      "telephone": "+91-7011090796"
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "City",
+          "name": "New Delhi"
+        },
+        {
+          "@type": "City",
+          "name": "Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Greater Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Gurugram"
+        },
+        {
+          "@type": "City",
+          "name": "Ghaziabad"
+        },
+        {
+          "@type": "City",
+          "name": "Faridabad"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-7011090796",
+        "email": "tutorservices.in@gmail.com",
+        "areaServed": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
     },
     {
       "@type": "WebSite",
@@ -110,7 +172,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "CBSE Board Exam Home Tuition: Revision Plan",
+          "name": "CBSE Tuition",
           "item": "https://www.tutorservices.in/cbse-board-exam-home-tuition-guide"
         }
       ]
@@ -148,11 +210,92 @@
     {
       "@type": "FAQPage",
       "@id": "https://www.tutorservices.in/cbse-board-exam-home-tuition-guide#faq",
-      "mainEntity": [{"@type": "Question", "name": "Is home tuition useful for CBSE board exam preparation?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, when it gives the student a regular revision routine, personal attention on weak chapters and timed practice. It works best alongside school study, not instead of it."}}, {"@type": "Question", "name": "When should board exam tuition start?", "acceptedAnswer": {"@type": "Answer", "text": "Earlier is calmer. Starting at the beginning of the academic year lets the tutor revise gradually instead of rushing. If time is short, a tutor can still prioritise weak chapters and past-paper practice."}}, {"@type": "Question", "name": "Which classes have CBSE board exams?", "acceptedAnswer": {"@type": "Answer", "text": "CBSE board exams are held in Class 10 and Class 12. Parents should check the current syllabus and exam schedule on the official CBSE website."}}, {"@type": "Question", "name": "Can a tutor help with sample papers and previous year papers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A good tutor sets timed practice from sample and previous year papers, checks answers with the student and explains how to present them clearly."}}, {"@type": "Question", "name": "How many sessions a week are suitable?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the class, subject and how much support is needed. Many students manage with a few sessions a week, with more frequent revision closer to the exams. Agree this with the tutor."}}, {"@type": "Question", "name": "Should my child have separate tutors for each subject?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Some students need one tutor for a difficult subject, others need help with several. Start with the subject that worries your child most and add more only if needed."}}, {"@type": "Question", "name": "Is online tuition suitable for board exam revision?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the tutor keeps lessons interactive, gives written practice and reviews errors. Home tuition may suit students who focus better with a tutor in the room."}}, {"@type": "Question", "name": "How can I tell if the tutor is helping?", "acceptedAnswer": {"@type": "Answer", "text": "Look for steadier test practice, fewer repeated mistakes, more confidence in asking doubts and regular feedback from the tutor. Progress is not always a sudden jump in marks."}}, {"@type": "Question", "name": "Does TutorServices guarantee marks?", "acceptedAnswer": {"@type": "Answer", "text": "No. TutorServices helps connect students with suitable tutors, but marks depend on regular study, practice, attendance and exam performance."}}, {"@type": "Question", "name": "How do I request a CBSE tutor?", "acceptedAnswer": {"@type": "Answer", "text": "Share the class, subjects, board, preferred mode, timings and expected fee through the Request a Tutor page or the Contact page. You can also ask about a free demo class, subject to availability."}}]
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is home tuition useful for CBSE board exam preparation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be, when it gives the student a regular revision routine, personal attention on weak chapters and timed practice. It works best alongside school study, not instead of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should board exam tuition start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Earlier is calmer. Starting at the beginning of the academic year lets the tutor revise gradually instead of rushing. If time is short, a tutor can still prioritise weak chapters and past-paper practice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which classes have CBSE board exams?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CBSE board exams are held in Class 10 and Class 12. Parents should check the current syllabus and exam schedule on the official CBSE website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tutor help with sample papers and previous year papers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A good tutor sets timed practice from sample and previous year papers, checks answers with the student and explains how to present them clearly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many sessions a week are suitable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the class, subject and how much support is needed. Many students manage with a few sessions a week, with more frequent revision closer to the exams. Agree this with the tutor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should my child have separate tutors for each subject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Some students need one tutor for a difficult subject, others need help with several. Start with the subject that worries your child most and add more only if needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is online tuition suitable for board exam revision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the tutor keeps lessons interactive, gives written practice and reviews errors. Home tuition may suit students who focus better with a tutor in the room."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if the tutor is helping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for steadier test practice, fewer repeated mistakes, more confidence in asking doubts and regular feedback from the tutor. Progress is not always a sudden jump in marks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does TutorServices guarantee marks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. TutorServices helps connect students with suitable tutors, but marks depend on regular study, practice, attendance and exam performance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I request a CBSE tutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share the class, subjects, board, preferred mode, timings and expected fee through the Request a Tutor page or the Contact page. You can also ask about a free demo class, subject to availability."
+          }
+        }
+      ]
     }
   ]
 }
-  </script>
+</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/luxe.css?v=4">
 <script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){d.classList.add("lx-js");setTimeout(function(){if(!window.__lx)d.classList.remove("lx-js")},3000)}})(document.documentElement)</script>
