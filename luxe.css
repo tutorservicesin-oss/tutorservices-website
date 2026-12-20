@@ -186,6 +186,7 @@ a { transition: color .3s var(--lx-ease); }
 }
 .hero-section > .container, .page-hero > .container, .article-hero > .container { position: relative; z-index: 2; }
 .lx-canvas { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; mix-blend-mode: screen; }
+.lx-canvas { opacity: 0; animation: lx-fade 1.4s ease forwards; }
 .hero-v2 h1 { margin: 1rem 0 1.4rem !important; }
 .hero-v2 .lead { font-size: 1.15rem; color: var(--lx-ivory-2) !important; }
 .hero-promises li { color: var(--lx-ivory) !important; font-weight: 600; }
@@ -549,7 +550,7 @@ body::after {
 @keyframes lx-fade { to { opacity: 1; } }
 .lx-scrollcue { position: absolute; left: 50%; bottom: 1.6rem; z-index: 2; transform: translateX(-50%); width: 1px; height: 54px; overflow: hidden; background: rgba(217, 180, 90, .18); }
 .lx-scrollcue::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--lx-gold-1); animation: lx-cue 2.6s var(--lx-ease) infinite; }
-@keyframes lx-cue { to { top: 100%; } }
+@keyframes lx-cue { to { transform: translateY(350%); } }
 @media (max-width: 767.98px) { .lx-scrollcue, .hero-v2::after { display: none; } }
 
 /* ---------- footer wordmark ---------- */

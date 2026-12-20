@@ -25,12 +25,13 @@
   bar.className = "lx-progress"; bar.setAttribute("aria-hidden", "true");
   document.body.appendChild(bar);
   let ticking = false, max = 0;
-  // page height is measured only when it can change, never inside the scroll frame
+  // page height is measured only when it can change, never inside the scroll frame.
+  // ResizeObserver reports after layout (first call right after the first layout),
+  // so reading scrollHeight there never forces an extra synchronous layout.
   const measure = () => { max = doc.scrollHeight - innerHeight; };
-  measure();
   addEventListener("resize", measure, { passive: true });
-  addEventListener("load", measure);
-  if ("ResizeObserver" in window) new ResizeObserver(measure).observe(document.body);
+  if ("ResizeObserver" in window) new ResizeObserver(() => { measure(); onScroll(); }).observe(document.body);
+  else { measure(); addEventListener("load", measure); }
   const onScroll = () => {
     if (ticking) return; ticking = true;
     raf(() => {
@@ -180,12 +181,15 @@
   { const c = GLOW.getContext("2d"), gr = c.createRadialGradient(32, 32, 0, 32, 32, 32);
     gr.addColorStop(0, "rgba(255,240,200,1)"); gr.addColorStop(.3, "rgba(217,180,90,.6)"); gr.addColorStop(1, "rgba(217,180,90,0)");
     c.fillStyle = gr; c.fillRect(0, 0, 64, 64); }
-  $$(".hero-section, .page-hero, .article-hero").forEach(host => {
+  // decorative only: start after the page has loaded and the browser is idle,
+  // so it never competes with the first paint or early taps
+  const startDust = () => { try { $$(".hero-section, .page-hero, .article-hero").forEach(host => {
     const cv = document.createElement("canvas"); cv.className = "lx-canvas"; cv.setAttribute("aria-hidden", "true");
     host.insertBefore(cv, host.firstChild.nextSibling);
     const g = cv.getContext("2d"); let W = 0, H = 0, dpr = 1, parts = [], rays = 0, on = true, mx = -1e4, my = -1e4;
     const size = () => {
-      const r = host.getBoundingClientRect(); dpr = Math.min(devicePixelRatio || 1, 1.5);
+      // soft glow sprites look the same at 1x; touch devices draw a quarter of the pixels
+      const r = host.getBoundingClientRect(); dpr = fine ? Math.min(devicePixelRatio || 1, 1.5) : 1;
       W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
       const n = Math.round(Math.min(55, W * H / 26000));
       parts = Array.from({ length: n }, () => ({
@@ -206,6 +210,8 @@
     let last = performance.now();
     function tick(now) {
       if (!on || document.hidden) return;
+      // touch devices: ~30 fps is plenty for slow drifting dust and halves the work
+      if (!fine && now - last < 30) { raf(tick); return; }
       const dt = Math.min(48, now - last) / 16.7; last = now; rays += 0.0025 * dt;
       g.clearRect(0, 0, W, H);
       // one slow, faint pool of warm light
@@ -229,7 +235,10 @@
       raf(tick);
     }
     raf(tick);
-  });
+  }); } catch (e) { /* decorative: ignore */ } };
+  const idle = window.requestIdleCallback || (f => setTimeout(f, 300));
+  const kick = () => idle(startDust, { timeout: 2500 });
+  if (document.readyState === "complete") kick(); else addEventListener("load", kick, { once: true });
 
   /* ---------- cards: soft light that follows the pointer (no tilt) ---------- */
   if (fine) {
