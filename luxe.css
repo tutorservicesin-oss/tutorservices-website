@@ -762,3 +762,5 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 .about-facts-table { width: 100%; border-collapse: collapse; }
 .about-facts-table th, .about-facts-table td { padding: .85rem 1rem; border-bottom: 1px solid var(--lx-line); vertical-align: top; text-align: left; }
 .about-facts-table th { width: 32%; color: var(--lx-gold); font-weight: 600; }
+.article-content > .ai-summary-box:first-child, .article-body > .ai-summary-box:first-child, .article-content > .ai-answer-section:first-child, .article-body > .ai-answer-section:first-child { margin: 0 0 2.2rem; }
+.quick-answer-section .ai-summary-box h2 { margin-top: 0 !important; }
