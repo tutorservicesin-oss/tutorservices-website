@@ -4,9 +4,9 @@ Generated: 2026-12-20
 
 ## Summary
 
-- Public pages audited: 127
-- Internal links audited: 4673
-- Unique canonical URLs: 127
+- Public pages audited: 124
+- Internal links audited: 4582
+- Unique canonical URLs: 124
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -36,7 +36,6 @@ Generated: 2026-12-20
 | `/boards/icse-tuition.html` | `/boards/icse-tuition` | Vercel 308 |
 | `/boards/state-board-tuition.html` | `/boards/state-board-tuition` | Vercel 308 |
 | `/cbse-board-exam-home-tuition-guide.html` | `/cbse-board-exam-home-tuition-guide` | Vercel 308 |
-| `/cbse-home-tuition-class-1-to-12.html` | `/cbse-home-tuition-class-1-to-12` | Vercel 308 |
 | `/cbse-vs-icse-tuition.html` | `/cbse-vs-icse-tuition` | Vercel 308 |
 | `/chemistry-formula-revision-board-students.html` | `/chemistry-formula-revision-board-students` | Vercel 308 |
 | `/choose-tuition-mode-home-online-group.html` | `/choose-tuition-mode-home-online-group` | Vercel 308 |
@@ -139,12 +138,10 @@ Generated: 2026-12-20
 | `/subjects/science-tuition.html` | `/subjects/science-tuition` | Vercel 308 |
 | `/subjects/social-science-tuition.html` | `/subjects/social-science-tuition` | Vercel 308 |
 | `/terms-and-conditions.html` | `/terms-and-conditions` | Vercel 308 |
-| `/tips-before-hiring-home-tutor.html` | `/tips-before-hiring-home-tutor` | Vercel 308 |
 | `/tuition-fees-discussion-parent-guide.html` | `/tuition-fees-discussion-parent-guide` | Vercel 308 |
 | `/tutor-code-of-conduct.html` | `/tutor-code-of-conduct` | Vercel 308 |
 | `/tutor-matching-checklist-for-parents.html` | `/tutor-matching-checklist-for-parents` | Vercel 308 |
 | `/tutor-registration.html` | `/tutor-registration` | Vercel 308 |
-| `/tutor-verification-process-parent-confidence-guide.html` | `/tutor-verification-process-parent-confidence-guide` | Vercel 308 |
 | `/tutors-near-me.html` | `/tutors-near-me` | Vercel 308 |
 | `/verified-tutors-build-parent-confidence.html` | `/verified-tutors-build-parent-confidence` | Vercel 308 |
 

@@ -115,9 +115,19 @@ function createBusiness(includeReviews = []) {
       addressRegion: 'Delhi',
       addressCountry: 'IN'
     },
+    sameAs: [
+      'https://www.facebook.com/1162005127003670',
+      'https://www.instagram.com/tutorservices.in/',
+      'https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ'
+    ],
     areaServed: [
       { '@type': 'Country', name: 'India' },
-      { '@type': 'City', name: 'New Delhi' }
+      { '@type': 'City', name: 'New Delhi' },
+      { '@type': 'City', name: 'Noida' },
+      { '@type': 'City', name: 'Greater Noida' },
+      { '@type': 'City', name: 'Gurugram' },
+      { '@type': 'City', name: 'Ghaziabad' },
+      { '@type': 'City', name: 'Faridabad' }
     ],
     contactPoint: {
       '@type': 'ContactPoint',
