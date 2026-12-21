@@ -157,3 +157,9 @@ Four parallel workstreams, merged and checked together:
 - **Theme:** body-text links on dark sections are now gold and underlined (they were invisible).
 - **Docs:** `marketing/off-site-seo-plan.md` (owner's free off-site steps); AGENTS.md speed rules and new checker.
 - Checks: audit-urls and audit-seo-site pass (140 pages, 5,368 links); topic clusters valid (depth 2, no orphans); validate-structured-data passes; trust-signals failures 183 -> 132 lines; ai-content and theme-colors unchanged.
+
+## 2026-12-21
+- Added a visible breadcrumb (Home > page name) to the hero of 8 main pages that carried BreadcrumbList schema but showed no trail: about, blog, contact, courses, exam-preparation, locations, student-registration, tutor-registration. Markup matches the existing `.breadcrumb` pattern and the JSON-LD names, so schema and visible trail now agree (Google's rule) and parents get an easy way back to the homepage. No content, URLs or forms changed.
+- Result: validate-structured-data warnings 16 -> 8 (remaining are brand-less titles); SEO audit 0 errors/0 warnings (140 pages, 5,376 links); topic clusters and URL audit pass; trust-signals (132 lines) and validate-ai-content (244 lines) unchanged.
+- Files: the 8 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
