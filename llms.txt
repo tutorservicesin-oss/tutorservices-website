@@ -118,6 +118,9 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Journal, ledger and trial balance (Class 11)](https://www.tutorservices.in/class-11-accountancy-journal-ledger-trial-balance): Debit and credit rules with one fully worked example.
 - [National income numericals (Class 12)](https://www.tutorservices.in/national-income-numericals-class-12): Value added, income and expenditure methods, solved step by step.
 - [Mean, median and mode (Class 11 Economics)](https://www.tutorservices.in/mean-median-mode-class-11-economics): Formulas and a worked continuous-series example.
+- [Goodwill valuation methods (Class 12)](https://www.tutorservices.in/class-12-goodwill-valuation-methods): Average profits, super profits and capitalisation methods with worked examples.
+- [Accounting ratios (Class 12)](https://www.tutorservices.in/accounting-ratios-class-12-formulas): Liquidity, solvency, activity and profitability formulas with a worked example.
+- [Price elasticity of demand numericals](https://www.tutorservices.in/price-elasticity-of-demand-numericals): Percentage and point methods with four solved examples.
 - [Online tuition vs home tuition](https://www.tutorservices.in/online-tuition-vs-home-tuition)
 - [One-to-one vs group tuition](https://www.tutorservices.in/one-to-one-vs-group-tuition)
 - [Home tuition vs coaching centre](https://www.tutorservices.in/home-tuition-vs-offline-coaching-parent-guide)
