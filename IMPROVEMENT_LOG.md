@@ -163,3 +163,9 @@ Four parallel workstreams, merged and checked together:
 - Result: validate-structured-data warnings 16 -> 8 (remaining are brand-less titles); SEO audit 0 errors/0 warnings (140 pages, 5,376 links); topic clusters and URL audit pass; trust-signals (132 lines) and validate-ai-content (244 lines) unchanged.
 - Files: the 8 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-22
+- Added the TutorServices brand to the title (and og/twitter title) of 3 pages that lacked it, keeping each within 65 characters: `cities/noida/noida-extension-home-tuition`, `home-tuition-vs-offline-coaching-parent-guide`, `subjects/social-science-tuition` (now "Social Science Home Tuition | TutorServices"). Helps brand recognition in search results and for AI tools citing the page. No content, URLs or schema changed.
+- Result: validate-structured-data warnings 8 -> 5 (remaining 5 titles are too long to add the brand, or would lose the "Banke Sir" name); SEO audit 0 errors/0 warnings (140 pages); topic clusters and URL audit pass; trust-signals and validate-ai-content line counts unchanged (132 / 244).
+- Files: the 3 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
