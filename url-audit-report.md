@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-22
+Generated: 2026-12-24
 
 ## Summary
 
-- Public pages audited: 140
-- Internal links audited: 5393
-- Unique canonical URLs: 140
+- Public pages audited: 149
+- Internal links audited: 9100
+- Unique canonical URLs: 149
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -23,6 +23,7 @@ Generated: 2026-12-22
 | `/about.html` | `/about` | Vercel 308 |
 | `/academic-coaching-vs-tuition-parent-guide.html` | `/academic-coaching-vs-tuition-parent-guide` | Vercel 308 |
 | `/academic-coaching.html` | `/academic-coaching` | Vercel 308 |
+| `/accounting-ratios-class-12-formulas.html` | `/accounting-ratios-class-12-formulas` | Vercel 308 |
 | `/affordable-home-tuition-parent-guide.html` | `/affordable-home-tuition-parent-guide` | Vercel 308 |
 | `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
 | `/banke-sharma-sir.html` | `/banke-sharma-sir` | Vercel 308 |
@@ -70,8 +71,10 @@ Generated: 2026-12-22
 | `/cities/noida/noida-extension-home-tuition.html` | `/cities/noida/noida-extension-home-tuition` | Vercel 308 |
 | `/class-10-board-exam-preparation.html` | `/class-10-board-exam-preparation` | Vercel 308 |
 | `/class-10-science-revision-private-tutor-plan.html` | `/class-10-science-revision-private-tutor-plan` | Vercel 308 |
+| `/class-11-accountancy-journal-ledger-trial-balance.html` | `/class-11-accountancy-journal-ledger-trial-balance` | Vercel 308 |
 | `/class-12-accountancy-economics-revision-plan.html` | `/class-12-accountancy-economics-revision-plan` | Vercel 308 |
 | `/class-12-commerce-tuition-accounts-economics.html` | `/class-12-commerce-tuition-accounts-economics` | Vercel 308 |
+| `/class-12-goodwill-valuation-methods.html` | `/class-12-goodwill-valuation-methods` | Vercel 308 |
 | `/classes.html` | `/classes` | Vercel 308 |
 | `/classes/class-1-to-5-tuition.html` | `/classes/class-1-to-5-tuition` | Vercel 308 |
 | `/classes/class-10-tuition.html` | `/classes/class-10-tuition` | Vercel 308 |
@@ -96,6 +99,7 @@ Generated: 2026-12-22
 | `/english-tuition-writing-skills-students.html` | `/english-tuition-writing-skills-students` | Vercel 308 |
 | `/exam-preparation.html` | `/exam-preparation` | Vercel 308 |
 | `/flexible-tuition-timings-for-students.html` | `/flexible-tuition-timings-for-students` | Vercel 308 |
+| `/forfeiture-and-reissue-of-shares-class-12.html` | `/forfeiture-and-reissue-of-shares-class-12` | Vercel 308 |
 | `/frequently-asked-questions.html` | `/frequently-asked-questions` | Vercel 308 |
 | `/group-tuition.html` | `/group-tuition` | Vercel 308 |
 | `/hobby-classes.html` | `/hobby-classes` | Vercel 308 |
@@ -119,6 +123,9 @@ Generated: 2026-12-22
 | `/math-olympiad-preparation-school-students.html` | `/math-olympiad-preparation-school-students` | Vercel 308 |
 | `/maths-tuition-for-students-who-fear-numbers.html` | `/maths-tuition-for-students-who-fear-numbers` | Vercel 308 |
 | `/maths-tutor-class-6-to-8-parent-guide.html` | `/maths-tutor-class-6-to-8-parent-guide` | Vercel 308 |
+| `/mean-median-mode-class-11-economics.html` | `/mean-median-mode-class-11-economics` | Vercel 308 |
+| `/money-multiplier-credit-creation-class-12.html` | `/money-multiplier-credit-creation-class-12` | Vercel 308 |
+| `/national-income-numericals-class-12.html` | `/national-income-numericals-class-12` | Vercel 308 |
 | `/ncert-study-plan-for-cbse-students.html` | `/ncert-study-plan-for-cbse-students` | Vercel 308 |
 | `/offline-tuition.html` | `/offline-tuition` | Vercel 308 |
 | `/one-to-one-tuition.html` | `/one-to-one-tuition` | Vercel 308 |
@@ -129,12 +136,14 @@ Generated: 2026-12-22
 | `/online-tuition-vs-home-tuition.html` | `/online-tuition-vs-home-tuition` | Vercel 308 |
 | `/online-tuition.html` | `/online-tuition` | Vercel 308 |
 | `/physics-numericals-practice-class-11-students.html` | `/physics-numericals-practice-class-11-students` | Vercel 308 |
+| `/price-elasticity-of-demand-numericals.html` | `/price-elasticity-of-demand-numericals` | Vercel 308 |
 | `/privacy-policy.html` | `/privacy-policy` | Vercel 308 |
 | `/private-tutor-for-better-study-habits.html` | `/private-tutor-for-better-study-habits` | Vercel 308 |
 | `/profit-and-loss-appropriation-account-class-12.html` | `/profit-and-loss-appropriation-account-class-12` | Vercel 308 |
 | `/questions-parents-should-ask-before-hiring-tutor.html` | `/questions-parents-should-ask-before-hiring-tutor` | Vercel 308 |
 | `/regular-tuition-assessments-improve-learning.html` | `/regular-tuition-assessments-improve-learning` | Vercel 308 |
 | `/revision-planning-for-students-before-exams.html` | `/revision-planning-for-students-before-exams` | Vercel 308 |
+| `/sacrificing-gaining-ratio-class-12.html` | `/sacrificing-gaining-ratio-class-12` | Vercel 308 |
 | `/services.html` | `/services` | Vercel 308 |
 | `/spoken-english-practice-routine-beginners.html` | `/spoken-english-practice-routine-beginners` | Vercel 308 |
 | `/student-registration.html` | `/student-registration` | Vercel 308 |

@@ -18,9 +18,15 @@ Read this before changing anything in this folder.
 
 ## Current design (live since 5 Dec 2026)
 
-- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=5`). Change the look there, not page by page.
-- The homepage has a promise section and a bottom "Book free demo" dock.
+- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=6`). Change the look there, not page by page.
+- The homepage has one "Why choose TutorServices" section (the four promises).
 - **The original blue website is saved** as the git tag **`og-blue-website`**. If the owner ever asks for the old or blue site back, restore from that tag, confirm with them, then push.
+
+## Header, footer and popups (since 23 Dec 2026)
+
+- Every page has the **same header menu** (Home, Locations, Online Classes, About, Blog, Contact, plus a "Book Free Demo" button) and the **same 3-column footer** (Popular Delhi Locations, Classes & Courses, Company & Legal). Both come from `scripts/site-chrome.py`: change them there and run `python scripts/site-chrome.py`. Run it after adding any new page too.
+- Terms & Conditions lives in the footer, not the header.
+- The homepage keeps only two forms (the hero shortlist form and the bottom contact form) plus the floating WhatsApp button. The exit popup, newsletter box, floating enquiry tab, chat bubble, demo modal and the bottom "Book free demo" dock were removed; do not add them back without asking the owner.
 
 ## Photos
 

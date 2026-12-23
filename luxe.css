@@ -772,3 +772,9 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 .section-padding:not(.bg-cream) :is(p, li, td) > a:not(.btn):hover,
 .article-body :is(p, li, td) > a:not(.btn):hover { text-decoration-thickness: 2px; }
 .bg-cream :is(p, li, td) > a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Dec 2026 audit clean-up: screen-reader-only text on every page (was only defined on the homepage) */
+.visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
+/* one shared footer: phone and email under the brand line */
+.site-footer .footer-contact a { display: block; padding: .25rem 0 !important; }
+.site-footer .footer-bottom { margin-top: 2.5rem; }
