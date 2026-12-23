@@ -183,3 +183,12 @@ Four parallel workstreams, merged and checked together:
 - Result: SEO audit 0 errors, topic clusters and URL audit pass; trust-signals (132 lines) unchanged; validate-ai-content (281 lines) unchanged from this run's baseline.
 - Files: `llms.txt`, `IMPROVEMENT_LOG.md`.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-24 (manual session, Gemini audit clean-up, live on owner's yes)
+From a Gemini audit the owner shared, checked against the real pages first:
+- One identical header menu on all 149 pages (Home, Locations, Online Classes, About, Blog, Contact, Book Free Demo); T&C moved to the footer. There were 7 different menus before.
+- One shared 3-column footer on all pages (Popular Delhi Locations, Classes & Courses, Company & Legal), from new `scripts/site-chrome.py`. 125 pages had a bare copyright-only footer before.
+- Homepage: removed exit popup, newsletter box, floating enquiry form, chat bubble, call bubble, unused demo modal; luxe.js booking dock removed sitewide. Merged the promise, "Built for families", "Why choose us" and "Find tutors faster" sections into one "Why choose TutorServices" grid; How it works now comes first. Dropped the "Explore Related" block on the homepage and the two link blocks at the bottom of /locations.
+- Text: label and value in the business-info strip now have a hidden colon and a space (screen readers and text tools read "Founder-led serviceMeenakshi Sharma" before); subject ribbon gets spaces. 4 lowercase "tutorservices" brand spots fixed (homepage, form messages). `.visually-hidden` now defined in luxe.css, so the hidden "business information" heading is hidden on every page, not just the homepage. luxe assets bumped to ?v=6.
+- Skipped on purpose: fee guide (owner: no fee ranges), sample tutor profiles and rewritten testimonials (would be made up), support@tutorservices.in (mailbox does not exist yet).
+- Checks: audit-urls and audit-seo-site pass (149 pages, 9,050 internal links, up from 5,626); topic clusters valid, depth 2; structured data passes (5 warnings, unchanged); trust-signals 132 -> 124 lines.

@@ -305,7 +305,7 @@ function showToast(message) {
 function createInquiryPackage(form) {
   const notificationEmail = "tutorservices.in@gmail.com";
   const notificationPhone = "+917011090796";
-  const inquiryType = form.dataset.inquiryType || "tutorservices Inquiry";
+  const inquiryType = form.dataset.inquiryType || "TutorServices Inquiry";
   const details = collectInquiryDetails(form, inquiryType);
   const subject = `${inquiryType} - ${details.primaryName || "New Lead"}`;
   const body = formatInquiryMessage(details);
@@ -379,7 +379,7 @@ function showInquiryResultPanel(inquiryPackage, wasSent) {
 
   const title = wasSent ? "Enquiry sent" : "Use Gmail backup";
   const description = wasSent
-    ? `Your enquiry has been emailed to tutorservices. On mobile, an SMS draft to ${inquiryPackage.notificationPhone} will also open with the same details. Tap Send in your SMS app.`
+    ? `Your enquiry has been emailed to TutorServices. On mobile, an SMS draft to ${inquiryPackage.notificationPhone} will also open with the same details. Tap Send in your SMS app.`
     : `Automatic email could not complete. Open Gmail or SMS below; the message is already written with all form details for ${inquiryPackage.notificationPhone}.`;
 
   const popup = document.createElement("div");
@@ -478,7 +478,7 @@ function getControlLabel(control) {
 
 function formatInquiryMessage(details) {
   const lines = [
-    "New tutorservices Inquiry",
+    "New TutorServices Inquiry",
     "",
     `Inquiry Type: ${details.inquiryType}`,
     `Submitted At: ${details.submittedAt}`,
