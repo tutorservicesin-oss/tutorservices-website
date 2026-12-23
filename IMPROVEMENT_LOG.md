@@ -169,3 +169,10 @@ Four parallel workstreams, merged and checked together:
 - Result: validate-structured-data warnings 8 -> 5 (remaining 5 titles are too long to add the brand, or would lose the "Banke Sir" name); SEO audit 0 errors/0 warnings (140 pages); topic clusters and URL audit pass; trust-signals and validate-ai-content line counts unchanged (132 / 244).
 - Files: the 3 pages above, regenerated audit reports, `IMPROVEMENT_LOG.md`.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-23
+- Updated `llms.txt` (answer-engine/GEO summary for AI tools): added 7 main pages that were in the sitemap but missing from the "Main pages" list: tutors-near-me, locations, courses, exam-preparation, academic-coaching, languages and offline-tuition. One-line descriptions come from each page's existing meta description; no new claims, numbers or prices.
+- Checked and left alone: `frequently-asked-questions` is flagged by validate-ai-content for "missing FAQPage questions", but it uses valid FAQPage microdata (not JSON-LD), so no change was needed.
+- Result: SEO audit 0 errors; topic clusters, URL audit and structured-data checks pass; trust-signals (132 lines) and validate-ai-content (267 lines) unchanged from baseline.
+- Files: `llms.txt`, `IMPROVEMENT_LOG.md`.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.

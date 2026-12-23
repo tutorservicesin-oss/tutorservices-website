@@ -37,6 +37,13 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Home tuition fees](https://www.tutorservices.in/home-tuition-fees): what tuition fees depend on
 - [How we verify tutors](https://www.tutorservices.in/how-we-verify-tutors)
 - [Frequently asked questions](https://www.tutorservices.in/frequently-asked-questions): answers for parents, students and tutors
+- [Tutors near me](https://www.tutorservices.in/tutors-near-me): how to find a home or online tutor near you
+- [Locations](https://www.tutorservices.in/locations): directory of home tuition areas in Delhi NCR and online tuition across India
+- [Courses](https://www.tutorservices.in/courses): academic and skill courses, from school subjects to coding
+- [Exam preparation](https://www.tutorservices.in/exam-preparation): school tests, Class 10 and 12 boards, competitive foundations and revision
+- [Academic coaching](https://www.tutorservices.in/academic-coaching): structured Class 1 to 12 support with study plans and progress tracking
+- [Language classes](https://www.tutorservices.in/languages): spoken English, grammar, Hindi and communication skills
+- [Offline tuition](https://www.tutorservices.in/offline-tuition): face-to-face tuition with a local tutor
 - [Contact](https://www.tutorservices.in/contact)
 - [Guides for parents and students](https://www.tutorservices.in/blog)
 
