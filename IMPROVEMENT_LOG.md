@@ -176,3 +176,10 @@ Four parallel workstreams, merged and checked together:
 - Result: SEO audit 0 errors; topic clusters, URL audit and structured-data checks pass; trust-signals (132 lines) and validate-ai-content (267 lines) unchanged from baseline.
 - Files: `llms.txt`, `IMPROVEMENT_LOG.md`.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-24
+- Extended `llms.txt` (answer-engine/GEO summary for AI tools) with a new "More parent and student guides" section listing the 39 indexable guides that were in the sitemap but missing from the file. Each line uses the page's own H1 and meta description; no new claims, numbers or prices.
+- Checked and left alone: titles/descriptions all within length limits (two titles looked long only because `&amp;` was counted); no images without alt or dimensions; no unlabelled form fields; no broken asset links; every indexable page except the policy pages has FAQPage JSON-LD; every main page has a Quick answer box. validate-ai-content failures come from an older fixed-template rule (class names like `ai-answer-section`) and were not chased.
+- Result: SEO audit 0 errors, topic clusters and URL audit pass; trust-signals (132 lines) unchanged; validate-ai-content (281 lines) unchanged from this run's baseline.
+- Files: `llms.txt`, `IMPROVEMENT_LOG.md`.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
