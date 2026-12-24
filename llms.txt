@@ -131,6 +131,9 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Sacrificing and gaining ratio (Class 12)](https://www.tutorservices.in/sacrificing-gaining-ratio-class-12): New profit-sharing ratio on admission, retirement and change in ratio, with examples.
 - [Forfeiture and reissue of shares (Class 12)](https://www.tutorservices.in/forfeiture-and-reissue-of-shares-class-12): Journal entries, capital reserve and part reissue, worked.
 - [Money multiplier and credit creation (Class 12)](https://www.tutorservices.in/money-multiplier-credit-creation-class-12): Credit creation by banks with four solved numericals.
+- [Revaluation account (Class 12)](https://www.tutorservices.in/revaluation-account-class-12): Format and journal entries on admission and retirement, with worked examples.
+- [Issue of debentures (Class 12)](https://www.tutorservices.in/issue-of-debentures-class-12): Issue at par, premium and discount, six redemption cases and journal entries.
+- [Investment multiplier (Class 12)](https://www.tutorservices.in/investment-multiplier-class-12): MPC, MPS, equilibrium income and four solved numericals.
 - [Online tuition vs home tuition](https://www.tutorservices.in/online-tuition-vs-home-tuition)
 - [One-to-one vs group tuition](https://www.tutorservices.in/one-to-one-vs-group-tuition)
 - [Home tuition vs coaching centre](https://www.tutorservices.in/home-tuition-vs-offline-coaching-parent-guide)
