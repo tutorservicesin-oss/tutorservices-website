@@ -198,3 +198,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Checked and left alone: descriptions/titles lengths, lang attributes, duplicate ids, target=_blank rel, icon-only links without names, llms.txt coverage of all sitemap pages: all clean.
 - Result: validate-structured-data warnings 5 -> 1 (remaining: banke-sharma-sir, title would lose "Banke Sir"); SEO audit 0 errors/0 warnings (152 pages); topic clusters and URL audit pass; trust-signals and validate-ai-content unchanged.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-25 (manual session, ranking audit; branch ranking-fixes-2026-12-25, not live until the owner says yes)
+- Homepage now targets the searches the business can win: title "Home Tutors in Delhi NCR & Online Tuition | TutorServices", meta/og/twitter description names Delhi, Noida, Gurugram, Ghaziabad and Faridabad, eyebrow and H1 say "Home tutors in Delhi NCR". WebPage schema name now matches the title (dropped the unsupported "India's Trusted Home Tuition Bureau").
+- Homepage body now links the five city hubs (/cities/delhi, noida, gurugram, ghaziabad, faridabad); before, it linked none of them.
+- Gurugram and Noida hubs shared 49% of their text (same FAQ answers, steps and cards with the city name swapped). Rewrote 7 FAQ answers on each (visible text and FAQPage JSON-LD together) with city-specific details (sectors, roads, HBSE / UP Board), and Noida's steps, cards and CTA lines. Overlap now 26% (mostly shared link cards). dateModified 2026-12-25 on the 3 pages; sitemap regenerated.
+- Checks: audit-urls and audit-seo-site pass (152 pages, 9,258 links), structured data passes (1 warning, unchanged), topic clusters valid, trust-signals unchanged (124).

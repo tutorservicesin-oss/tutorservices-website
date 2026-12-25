@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 
 ## Summary
 
-- Public pages audited: 149
-- Internal links audited: 9100
-- Unique canonical URLs: 149
+- Public pages audited: 152
+- Internal links audited: 9258
+- Unique canonical URLs: 152
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -116,6 +116,8 @@ Generated: 2026-12-24
 | `/how-we-verify-tutors.html` | `/how-we-verify-tutors` | Vercel 308 |
 | `/icse-english-preparation-school-students.html` | `/icse-english-preparation-school-students` | Vercel 308 |
 | `/index.html` | `/` | Vercel 308 |
+| `/investment-multiplier-class-12.html` | `/investment-multiplier-class-12` | Vercel 308 |
+| `/issue-of-debentures-class-12.html` | `/issue-of-debentures-class-12` | Vercel 308 |
 | `/languages.html` | `/languages` | Vercel 308 |
 | `/languages/english-grammar-classes.html` | `/languages/english-grammar-classes` | Vercel 308 |
 | `/languages/spoken-english-classes.html` | `/languages/spoken-english-classes` | Vercel 308 |
@@ -142,6 +144,7 @@ Generated: 2026-12-24
 | `/profit-and-loss-appropriation-account-class-12.html` | `/profit-and-loss-appropriation-account-class-12` | Vercel 308 |
 | `/questions-parents-should-ask-before-hiring-tutor.html` | `/questions-parents-should-ask-before-hiring-tutor` | Vercel 308 |
 | `/regular-tuition-assessments-improve-learning.html` | `/regular-tuition-assessments-improve-learning` | Vercel 308 |
+| `/revaluation-account-class-12.html` | `/revaluation-account-class-12` | Vercel 308 |
 | `/revision-planning-for-students-before-exams.html` | `/revision-planning-for-students-before-exams` | Vercel 308 |
 | `/sacrificing-gaining-ratio-class-12.html` | `/sacrificing-gaining-ratio-class-12` | Vercel 308 |
 | `/services.html` | `/services` | Vercel 308 |
