@@ -192,3 +192,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Text: label and value in the business-info strip now have a hidden colon and a space (screen readers and text tools read "Founder-led serviceMeenakshi Sharma" before); subject ribbon gets spaces. 4 lowercase "tutorservices" brand spots fixed (homepage, form messages). `.visually-hidden` now defined in luxe.css, so the hidden "business information" heading is hidden on every page, not just the homepage. luxe assets bumped to ?v=6.
 - Skipped on purpose: fee guide (owner: no fee ranges), sample tutor profiles and rewritten testimonials (would be made up), support@tutorservices.in (mailbox does not exist yet).
 - Checks: audit-urls and audit-seo-site pass (149 pages, 9,050 internal links, up from 5,626); topic clusters valid, depth 2; structured data passes (5 warnings, unchanged); trust-signals 132 -> 124 lines.
+
+## 2026-12-25
+- Added the TutorServices brand to the title (and og/twitter title) of 4 guides that lacked it, each within 65 characters: `cash-flow-statement-classification-class-12`, `class-12-accountancy-economics-revision-plan`, `economics-diagrams-labelling-class-11-12`, `profit-and-loss-appropriation-account-class-12`. Helps brand recognition in search results and AI citations. No content, URLs or schema changed.
+- Checked and left alone: descriptions/titles lengths, lang attributes, duplicate ids, target=_blank rel, icon-only links without names, llms.txt coverage of all sitemap pages: all clean.
+- Result: validate-structured-data warnings 5 -> 1 (remaining: banke-sharma-sir, title would lose "Banke Sir"); SEO audit 0 errors/0 warnings (152 pages); topic clusters and URL audit pass; trust-signals and validate-ai-content unchanged.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
