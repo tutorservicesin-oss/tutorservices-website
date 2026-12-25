@@ -60,7 +60,7 @@ const groups = [
     routes: [
       'cities/delhi', 'cities/delhi/south-delhi-home-tuition', 'cities/delhi/dwarka-home-tuition', 'cities/delhi/rohini-home-tuition',
       'cities/delhi/connaught-place-home-tuition', 'cities/delhi/malviya-nagar-saket-home-tuition', 'cities/delhi/pitampura-home-tuition',
-      'cities/delhi/janakpuri-home-tuition', 'cities/delhi/laxmi-nagar-preet-vihar-home-tuition', 'cities/delhi/rajouri-garden-punjabi-bagh-home-tuition', 'cities/delhi/paschim-vihar-home-tuition', 'cities/noida', 'cities/noida/noida-extension-home-tuition', 'home-tuition-in-greater-noida-guide', 'cities/gurugram', 'cities/gurugram/golf-course-road-home-tuition', 'cities/gurugram/dwarka-expressway-home-tuition',
+      'cities/delhi/janakpuri-home-tuition', 'cities/delhi/laxmi-nagar-preet-vihar-home-tuition', 'cities/delhi/rajouri-garden-punjabi-bagh-home-tuition', 'cities/delhi/paschim-vihar-home-tuition', 'cities/delhi/model-town-mukherjee-nagar-home-tuition', 'cities/delhi/mayur-vihar-patparganj-home-tuition', 'cities/delhi/shahdara-dilshad-garden-home-tuition', 'cities/delhi/vasant-kunj-vasant-vihar-home-tuition', 'cities/delhi/greater-kailash-lajpat-nagar-home-tuition', 'cities/delhi/karol-bagh-rajinder-nagar-home-tuition', 'cities/noida', 'cities/noida/noida-extension-home-tuition', 'home-tuition-in-greater-noida-guide', 'cities/gurugram', 'cities/gurugram/golf-course-road-home-tuition', 'cities/gurugram/dwarka-expressway-home-tuition',
       'cities/faridabad', 'cities/faridabad/greater-faridabad-home-tuition', 'cities/ghaziabad', 'cities/ghaziabad/indirapuram-home-tuition', 'cities/ghaziabad/raj-nagar-extension-home-tuition'
     ]
   }

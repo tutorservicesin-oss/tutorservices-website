@@ -4,9 +4,9 @@ Generated: 2026-12-25
 
 ## Summary
 
-- Public pages audited: 152
-- Internal links audited: 9258
-- Unique canonical URLs: 152
+- Public pages audited: 158
+- Internal links audited: 9707
+- Unique canonical URLs: 158
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -51,14 +51,20 @@ Generated: 2026-12-25
 | `/cities/delhi.html` | `/cities/delhi` | Vercel 308 |
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
 | `/cities/delhi/dwarka-home-tuition.html` | `/cities/delhi/dwarka-home-tuition` | Vercel 308 |
+| `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition.html` | `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/janakpuri-home-tuition.html` | `/cities/delhi/janakpuri-home-tuition` | Vercel 308 |
+| `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition.html` | `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition.html` | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/malviya-nagar-saket-home-tuition.html` | `/cities/delhi/malviya-nagar-saket-home-tuition` | Vercel 308 |
+| `/cities/delhi/mayur-vihar-patparganj-home-tuition.html` | `/cities/delhi/mayur-vihar-patparganj-home-tuition` | Vercel 308 |
+| `/cities/delhi/model-town-mukherjee-nagar-home-tuition.html` | `/cities/delhi/model-town-mukherjee-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/paschim-vihar-home-tuition.html` | `/cities/delhi/paschim-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/pitampura-home-tuition.html` | `/cities/delhi/pitampura-home-tuition` | Vercel 308 |
 | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition.html` | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition` | Vercel 308 |
 | `/cities/delhi/rohini-home-tuition.html` | `/cities/delhi/rohini-home-tuition` | Vercel 308 |
+| `/cities/delhi/shahdara-dilshad-garden-home-tuition.html` | `/cities/delhi/shahdara-dilshad-garden-home-tuition` | Vercel 308 |
 | `/cities/delhi/south-delhi-home-tuition.html` | `/cities/delhi/south-delhi-home-tuition` | Vercel 308 |
+| `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition.html` | `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition` | Vercel 308 |
 | `/cities/faridabad.html` | `/cities/faridabad` | Vercel 308 |
 | `/cities/faridabad/greater-faridabad-home-tuition.html` | `/cities/faridabad/greater-faridabad-home-tuition` | Vercel 308 |
 | `/cities/ghaziabad.html` | `/cities/ghaziabad` | Vercel 308 |

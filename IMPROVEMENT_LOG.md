@@ -204,3 +204,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Homepage body now links the five city hubs (/cities/delhi, noida, gurugram, ghaziabad, faridabad); before, it linked none of them.
 - Gurugram and Noida hubs shared 49% of their text (same FAQ answers, steps and cards with the city name swapped). Rewrote 7 FAQ answers on each (visible text and FAQPage JSON-LD together) with city-specific details (sectors, roads, HBSE / UP Board), and Noida's steps, cards and CTA lines. Overlap now 26% (mostly shared link cards). dateModified 2026-12-25 on the 3 pages; sitemap regenerated.
 - Checks: audit-urls and audit-seo-site pass (152 pages, 9,258 links), structured data passes (1 warning, unchanged), topic clusters valid, trust-signals unchanged (124).
+
+## 2026-12-25 (manual session, Delhi area coverage; branch delhi-areas-2026-12-25, not live until the owner says yes)
+- 6 new Delhi area pages under /cities/delhi/, each with its own local travel notes (metro stations, roads, blocks), home vs online guidance, boards, enquiry list, 7 FAQs (visible + FAQPage JSON-LD) and related links, written separately so no two pages share more than a quarter of their text: model-town-mukherjee-nagar, mayur-vihar-patparganj, shahdara-dilshad-garden, vasant-kunj-vasant-vihar, greater-kailash-lajpat-nagar, karol-bagh-rajinder-nagar (each with -home-tuition).
+- /cities/delhi: 6 new location cards and a new "Delhi Areas by Zone" section naming about 100 localities in 10 zones, each linked to its nearest area page (smaller colonies named there instead of thin pages of their own). dateModified 2026-12-25.
+- Linked from /locations, blog index (generate-blog-resource-index.js), llms.txt; sitemap 158 URLs.
+- No fees, numbers, reviews or office claims added. Checks: audit-urls/seo pass (158 pages, 9,707 links), structured data pass (1 warning, unchanged), clusters depth 2, trust-signals unchanged.
