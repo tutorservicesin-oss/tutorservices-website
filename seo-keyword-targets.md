@@ -1,4 +1,4 @@
-# TutorServices keyword targets (23 Dec 2026)
+# TutorServices keyword targets (23 Dec 2026, Delhi localities added 25 Dec 2026)
 
 A short list of the searches parents and tutors commonly use, each placed on the one page it fits.
 No keyword blocks, hidden text or meta keywords. Use each phrase naturally in the title, meta description,
@@ -30,6 +30,20 @@ Older, broader lists (seo-keyword-map.md, seo-keyword-universe.csv) are kept for
 | home tutor in Paschim Vihar | /cities/delhi/paschim-vihar-home-tuition |
 | home tutor in Rajouri Garden / Punjabi Bagh | /cities/delhi/rajouri-garden-punjabi-bagh-home-tuition |
 | home tutor in Connaught Place | /cities/delhi/connaught-place-home-tuition |
+| home tutor in Mandi House / Barakhamba / Bengali Market | /cities/delhi/connaught-place-home-tuition |
+| home tutor in Model Town / Mukherjee Nagar / GTB Nagar / Kamla Nagar / Civil Lines | /cities/delhi/model-town-mukherjee-nagar-home-tuition |
+| home tutor in Mayur Vihar (Phase 1, 2, 3) / Patparganj / IP Extension | /cities/delhi/mayur-vihar-patparganj-home-tuition |
+| home tutor in Shahdara / Dilshad Garden / Vivek Vihar / Krishna Nagar / Yamuna Vihar | /cities/delhi/shahdara-dilshad-garden-home-tuition |
+| home tutor in Vasant Kunj / Vasant Vihar / Munirka / R.K. Puram | /cities/delhi/vasant-kunj-vasant-vihar-home-tuition |
+| home tutor in Greater Kailash / CR Park / Kalkaji / Lajpat Nagar / Defence Colony | /cities/delhi/greater-kailash-lajpat-nagar-home-tuition |
+| home tutor in Karol Bagh / Rajinder Nagar / Patel Nagar | /cities/delhi/karol-bagh-rajinder-nagar-home-tuition |
+| home tutor in Shakarpur / Nirman Vihar / Karkardooma | /cities/delhi/laxmi-nagar-preet-vihar-home-tuition |
+| home tutor in Meera Bagh / Sunder Vihar | /cities/delhi/paschim-vihar-home-tuition |
+| home tutor in Ashok Vihar / Prashant Vihar / Kohat Enclave | /cities/delhi/pitampura-home-tuition |
+| home tutor in Tagore Garden / Ramesh Nagar | /cities/delhi/rajouri-garden-punjabi-bagh-home-tuition |
+| home tutor in Uttam Nagar | /cities/delhi/janakpuri-home-tuition (named), /cities/delhi/dwarka-home-tuition (zone list) |
+| home tutor in Press Enclave / Sheikh Sarai / Pushp Vihar | /cities/delhi/malviya-nagar-saket-home-tuition |
+| smaller Delhi colonies (about 100, by zone) | /cities/delhi ("Delhi Areas by Zone" section) |
 | home tutor in Noida | /cities/noida |
 | home tutor in Greater Noida West / Noida Extension | /cities/noida/noida-extension-home-tuition |
 | home tutor in Gurgaon / Gurugram, home tuition in Gurgaon | /cities/gurugram |

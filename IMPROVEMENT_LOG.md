@@ -210,3 +210,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - /cities/delhi: 6 new location cards and a new "Delhi Areas by Zone" section naming about 100 localities in 10 zones, each linked to its nearest area page (smaller colonies named there instead of thin pages of their own). dateModified 2026-12-25.
 - Linked from /locations, blog index (generate-blog-resource-index.js), llms.txt; sitemap 158 URLs.
 - No fees, numbers, reviews or office claims added. Checks: audit-urls/seo pass (158 pages, 9,707 links), structured data pass (1 warning, unchanged), clusters depth 2, trust-signals unchanged.
+
+## 2026-12-25 (manual session, Delhi place names in search results; branch delhi-place-names-2026-12-25, not live until the owner says yes)
+- Titles and meta descriptions (with og/twitter copies) now name the localities each page already covers, so they show in Google results: /cities/delhi, /locations, and the Connaught Place, Dwarka, Janakpuri, Laxmi Nagar, Paschim Vihar, Pitampura, Rajouri Garden, Rohini and Malviya Nagar area pages (titles changed on 6 of them, descriptions on all 11). Only places named in each page's own text were used; no keyword lists, no meta keywords.
+- seo-keyword-targets.md: Delhi locality searches mapped to their pages, including the 6 new area pages.
+- Checks pass (158 pages, 0 SEO warnings, structured data 1 warning unchanged).
