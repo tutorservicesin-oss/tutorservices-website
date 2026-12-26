@@ -215,3 +215,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Titles and meta descriptions (with og/twitter copies) now name the localities each page already covers, so they show in Google results: /cities/delhi, /locations, and the Connaught Place, Dwarka, Janakpuri, Laxmi Nagar, Paschim Vihar, Pitampura, Rajouri Garden, Rohini and Malviya Nagar area pages (titles changed on 6 of them, descriptions on all 11). Only places named in each page's own text were used; no keyword lists, no meta keywords.
 - seo-keyword-targets.md: Delhi locality searches mapped to their pages, including the 6 new area pages.
 - Checks pass (158 pages, 0 SEO warnings, structured data 1 warning unchanged).
+
+## 2026-12-26
+- Internal linking: the new Karol Bagh and Rajinder Nagar area page had only 3 inbound links (the fewest of any page besides the homepage). Added a "nearby" link to it from the Connaught Place and Rajouri Garden / Punjabi Bagh area pages, the two neighbouring localities on the Blue Line. Helps parents browsing nearby areas and gives search engines more paths to the page. No content claims, schema or URLs changed.
+- Checked and left alone: titles/descriptions lengths, one h1 per page, image alt/size, llms.txt coverage of every sitemap URL, Quick answer boxes on Delhi area pages: all clean.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
