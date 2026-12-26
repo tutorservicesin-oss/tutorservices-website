@@ -95,3 +95,18 @@ Older, broader lists (seo-keyword-map.md, seo-keyword-universe.csv) are kept for
 ## Not used (needs the owner first)
 - "female home tutor": common search, but the request form has no tutor preference field. Add only if the service offers it.
 - New area pages beyond Delhi NCR: only with real local service.
+
+## Added 26 Dec 2026 (common searches without the brand name)
+Ranked list and method: /mnt/project-files/seo/common-searches-ranked-2026-12-26.md (Google India search suggestions; no measured volumes).
+| Search | Page |
+|---|---|
+| tuition classes near me, tuition teacher near me | /tutors-near-me |
+| home tuition teacher, tuition teacher at home | /home-tuition |
+| home tuition fees per month, home tutor fees, fees by class (no amounts) | /home-tuition-fees |
+| online tuition classes, online tuition for kids, online tuition for class 1 to 5 | /online-tuition |
+| online tutoring jobs work from home, online tuition jobs | /tutor-registration |
+| home tutor for kids, home tutor for class 1 | /classes/class-1-to-5-tuition |
+| tuition for class 10 near me, class 10 CBSE/ICSE, Class 10 Maths and Science only | /classes/class-10-tuition |
+| maths tutor near me | /subjects/mathematics-tuition |
+| science tutor near me | /subjects/science-tuition |
+| home tutor for kids in Gurgaon / Noida, home tuition fees in Gurgaon / Noida | /cities/gurugram, /cities/noida |
