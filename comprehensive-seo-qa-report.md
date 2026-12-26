@@ -5,7 +5,7 @@ Generated: 2026-12-26
 ## Coverage
 
 - HTML pages: 158
-- Internal links checked: 9709
+- Internal links checked: 9727
 - Canonical URLs: 158
 - JSON-LD blocks parsed: 158
 - Orphan pages: 0

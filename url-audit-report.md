@@ -5,7 +5,7 @@ Generated: 2026-12-26
 ## Summary
 
 - Public pages audited: 158
-- Internal links audited: 9709
+- Internal links audited: 9727
 - Unique canonical URLs: 158
 - Broken internal routes: 0
 - Duplicate canonicals: 0

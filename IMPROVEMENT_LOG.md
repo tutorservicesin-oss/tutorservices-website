@@ -220,3 +220,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Internal linking: the new Karol Bagh and Rajinder Nagar area page had only 3 inbound links (the fewest of any page besides the homepage). Added a "nearby" link to it from the Connaught Place and Rajouri Garden / Punjabi Bagh area pages, the two neighbouring localities on the Blue Line. Helps parents browsing nearby areas and gives search engines more paths to the page. No content claims, schema or URLs changed.
 - Checked and left alone: titles/descriptions lengths, one h1 per page, image alt/size, llms.txt coverage of every sitemap URL, Quick answer boxes on Delhi area pages: all clean.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+- Branch next-ranking-fixes-2026-12-26 (Claude thread, waiting for the owner's yes before going live):
+  - Homepage: removed the testimonial signed "Banke Sharma", who is a tutor with his own page on the site, so it read as a self-review. The two other testimonials stay.
+  - Internal links: the 5 newest Delhi area pages (Model Town, Mayur Vihar, Shahdara, Vasant Kunj, Greater Kailash) are now linked from their neighbouring area pages (Pitampura, Rohini, Laxmi Nagar, Malviya Nagar, South Delhi, Dwarka).
+  - Delhi NCR city hubs (Faridabad, Ghaziabad, Gurugram, Noida): the three "nearby city" cards on each page had the same line; each now says what that city page covers.
+  - /class-10-board-exam-preparation: added a last-eight-weeks plan, subject-wise focus and how a tutor helps in the final weeks, plus 2 FAQs (visible and JSON-LD), ahead of the February 2027 boards. Exam start date taken from the sourced 2027 two-exams page. dateModified 2026-12-26.
+  - Checks pass (158 pages, 0 SEO warnings, structured data 1 warning unchanged).
