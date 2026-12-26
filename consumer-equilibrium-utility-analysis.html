@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="theme-color" content="#050816">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    function loadTutorservicesAnalytics(){
+      if (window.tutorservicesAnalyticsLoaded) return;
+      window.tutorservicesAnalyticsLoaded = true;
+      const tag = document.createElement("script");
+      tag.async = true;
+      tag.src = "https://www.googletagmanager.com/gtag/js?id=G-KNFJRWMJHZ";
+      document.head.appendChild(tag);
+      gtag("js", new Date());
+      gtag("config", "G-KNFJRWMJHZ");
+    }
+    ["pointerdown", "keydown"].forEach((eventName) =>
+      window.addEventListener(eventName, loadTutorservicesAnalytics, { once: true, passive: true })
+    );
+    window.addEventListener("load", () => window.setTimeout(loadTutorservicesAnalytics, 10000), { once: true });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumer Equilibrium: Utility Analysis Guide | TutorServices</title>
+  <meta name="description" content="Learn consumer's equilibrium with utility analysis: TU and MU, the law of diminishing marginal utility, MU per rupee rules and three solved numericals.">
+  <meta name="author" content="TutorServices Editorial Team">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.tutorservices.in/consumer-equilibrium-utility-analysis">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Consumer Equilibrium: Utility Analysis Guide | TutorServices">
+  <meta property="og:description" content="Learn consumer's equilibrium with utility analysis: TU and MU, the law of diminishing marginal utility, MU per rupee rules and three solved numericals.">
+  <meta property="og:url" content="https://www.tutorservices.in/consumer-equilibrium-utility-analysis">
+  <meta property="og:site_name" content="TutorServices">
+  <meta property="og:image" content="https://www.tutorservices.in/assets/images/class-12-commerce-tuition-accounts-economics-study-guide.jpg">
+  <meta property="og:image:alt" content="Commerce student studying consumer equilibrium and utility analysis in Economics">
+  <meta property="article:published_time" content="2026-12-26">
+  <meta property="article:modified_time" content="2026-12-26">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Consumer Equilibrium: Utility Analysis Guide | TutorServices">
+  <meta name="twitter:description" content="Learn consumer's equilibrium with utility analysis: TU and MU, the law of diminishing marginal utility, MU per rupee rules and three solved numericals.">
+  <meta name="twitter:image" content="https://www.tutorservices.in/assets/images/class-12-commerce-tuition-accounts-economics-study-guide.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/layout.min.css">
+  <link rel="stylesheet" href="/style.min.css?v=20260721-neon3">
+  <link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="128x128" href="/assets/tutor-services-logo.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://www.tutorservices.in/#business",
+      "name": "TutorServices",
+      "alternateName": "TutorServices.in",
+      "url": "https://www.tutorservices.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.tutorservices.in/#logo",
+        "url": "https://www.tutorservices.in/assets/tutor-services-logo.png",
+        "caption": "TutorServices logo"
+      },
+      "image": {
+        "@id": "https://www.tutorservices.in/#logo"
+      },
+      "description": "Home tuition and online tutoring service connecting students and parents with tutors for academic subjects, board examinations and skill-based courses.",
+      "telephone": "+91-7011090796",
+      "email": "tutorservices.in@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.tutorservices.in/#founder",
+        "name": "Meenakshi Sharma"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "City",
+          "name": "New Delhi"
+        },
+        {
+          "@type": "City",
+          "name": "Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Greater Noida"
+        },
+        {
+          "@type": "City",
+          "name": "Gurugram"
+        },
+        {
+          "@type": "City",
+          "name": "Ghaziabad"
+        },
+        {
+          "@type": "City",
+          "name": "Faridabad"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-7011090796",
+        "email": "tutorservices.in@gmail.com",
+        "areaServed": "IN"
+      },
+      "sameAs": [
+        "https://www.facebook.com/1162005127003670",
+        "https://www.instagram.com/tutorservices.in/",
+        "https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.tutorservices.in/#founder",
+      "name": "Meenakshi Sharma",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "url": "https://www.tutorservices.in/about"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.tutorservices.in/#editorial-team",
+      "name": "TutorServices Editorial Team",
+      "url": "https://www.tutorservices.in/editorial-policy",
+      "parentOrganization": {
+        "@id": "https://www.tutorservices.in/#business"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.tutorservices.in/#website",
+      "url": "https://www.tutorservices.in/",
+      "name": "TutorServices",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.tutorservices.in/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#webpage",
+      "url": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis",
+      "name": "Consumer Equilibrium: Utility Analysis Guide | TutorServices",
+      "description": "Learn consumer's equilibrium with utility analysis: TU and MU, the law of diminishing marginal utility, MU per rupee rules and three solved numericals.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.tutorservices.in/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#article"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.tutorservices.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.tutorservices.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Economics",
+          "item": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#article",
+      "headline": "Consumer's Equilibrium with Utility Analysis (Microeconomics)",
+      "description": "Learn consumer's equilibrium with utility analysis: TU and MU, the law of diminishing marginal utility, MU per rupee rules and three solved numericals.",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "en-IN",
+      "mainEntityOfPage": {
+        "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#webpage"
+      },
+      "image": "https://www.tutorservices.in/assets/images/class-12-commerce-tuition-accounts-economics-study-guide.jpg",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://www.tutorservices.in/#editorial-team",
+        "name": "TutorServices Editorial Team",
+        "url": "https://www.tutorservices.in/editorial-policy"
+      },
+      "publisher": {
+        "@id": "https://www.tutorservices.in/#business"
+      },
+      "articleSection": "Economics"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.tutorservices.in/consumer-equilibrium-utility-analysis#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the condition for consumer's equilibrium with one commodity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The consumer is in equilibrium when the marginal utility of the good divided by its price equals the marginal utility of a rupee: MUx/Px = MUm. When marginal utility is measured in rupees, MUm is taken as 1, so the condition becomes MUx = Px."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the condition for consumer's equilibrium with two commodities?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Marginal utility per rupee must be the same for both goods and equal to the marginal utility of money: MUx/Px = MUy/Py = MUm. The chosen combination must also use the whole income, and marginal utility must fall as more of each good is consumed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is total utility maximum when marginal utility is zero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Total utility rises as long as each extra unit adds some satisfaction, that is, while marginal utility is positive. When marginal utility is zero, the extra unit adds nothing, so total utility stops rising. Any further unit has negative marginal utility and makes total utility fall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if MUx/Px is greater than MUy/Py?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A rupee spent on X then gives more utility than a rupee spent on Y, so the consumer shifts spending from Y to X. Marginal utility of X falls as more X is bought, and marginal utility of Y rises as less Y is bought, until the two ratios are equal again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is utility analysis different from indifference curve analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Utility analysis assumes satisfaction can be measured in utils and finds equilibrium by comparing marginal utility per rupee. Indifference curve analysis only ranks combinations of goods; it uses the budget line and the marginal rate of substitution, and finds equilibrium where MRS equals the price ratio."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="/luxe.css?v=6">
+<script>(function(d){if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){d.classList.add("lx-js");setTimeout(function(){if(!window.__lx)d.classList.remove("lx-js")},3000)}})(document.documentElement)</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="/"><img src="/assets/tutor-services-logo.webp" alt="TutorServices home tuition and online tutoring logo" width="128" height="128"><span class="brand-copy">TutorServices<small>Learn Smarter, Achieve Faster</small></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center"><li class="nav-item"><a class="nav-link" href="/">Home</a></li><li class="nav-item"><a class="nav-link" href="/locations">Locations</a></li><li class="nav-item"><a class="nav-link" href="/online-tuition">Online Classes</a></li><li class="nav-item"><a class="nav-link" href="/about">About</a></li><li class="nav-item"><a class="nav-link" href="/blog">Blog</a></li><li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li><li class="nav-item"><a class="btn btn-sm btn-brand ms-lg-3" href="/student-registration">Book Free Demo</a></li></ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="article-page">
+    <section class="article-hero">
+      <div class="container">
+        <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/">Home</a></li><li class="breadcrumb-item"><a href="/blog">Blog</a></li><li class="breadcrumb-item active" aria-current="page">Economics</li></ol></nav>
+        <span class="section-kicker">Economics</span>
+        <h1>Consumer's Equilibrium with Utility Analysis (Microeconomics)</h1>
+        <p class="lead">Consumer's equilibrium with utility analysis rests on two ideas: total and marginal utility, and the rule that a consumer spends so that every rupee brings the same extra satisfaction. Here are the definitions, the law of diminishing marginal utility, the one-good and two-good conditions, a labelled chart and three fully worked numericals for Microeconomics as per your current syllabus.</p>
+        <div class="article-meta"><span><i class="fa-regular fa-calendar"></i> 26 December 2026</span><span><i class="fa-regular fa-clock"></i> 10 minute read</span><span><i class="fa-regular fa-user"></i> TutorServices Editorial Team</span></div>
+      </div>
+    </section>
+
+    <article class="article-content container">
+      <div class="article-body">
+        <div class="ai-summary-box"><span class="section-kicker">Quick Answer</span><h2>When is a consumer in equilibrium under utility analysis?</h2><p>A consumer is in equilibrium when a given income, spent at given prices, brings the most satisfaction, so they have no reason to change their purchases. With one good the condition is MU<sub>x</sub>/P<sub>x</sub> = MU<sub>m</sub>, the marginal utility of a rupee. With two goods it is MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub> = MU<sub>m</sub>, with the whole income spent.</p></div>
+
+        <aside class="article-author" aria-label="Article author and review information">
+          <img src="/assets/tutor-services-logo.webp" alt="TutorServices logo" width="128" height="128" loading="lazy" decoding="async">
+          <div><span class="section-kicker">Written by</span><h2>TutorServices Editorial Team</h2><p>Written for Commerce students and their parents. Terms and notation follow the chapter on consumer behaviour in NCERT Introductory Microeconomics; always follow your teacher and the current CBSE syllabus if they differ. The class in which this chapter is taught, and its marks, follow the current CBSE syllabus and sample paper, and can change from year to year.</p><div class="article-author-meta"><time datetime="2026-12-26">Last reviewed: 26 December 2026</time><a href="/editorial-policy">Editorial Policy</a></div></div>
+        </aside>
+        <img class="article-cover" src="/assets/images/class-12-commerce-tuition-accounts-economics-study-guide.webp" srcset="/assets/images/class-12-commerce-tuition-accounts-economics-study-guide-800.webp 800w, /assets/images/class-12-commerce-tuition-accounts-economics-study-guide.webp 1600w" sizes="(max-width: 991px) 100vw, 910px" alt="Commerce student studying consumer equilibrium and utility analysis in Economics" width="1600" height="1064" loading="eager" decoding="async">
+
+        <section class="ai-answer-section" aria-labelledby="answer-guide-consumer-equilibrium">
+          <h2 id="answer-guide-consumer-equilibrium">What consumer's equilibrium means</h2>
+          <p><strong>Consumer's equilibrium</strong> is the situation in which a consumer, with a given income and given prices, spends that income in the way that gives the maximum total satisfaction, and so has no tendency to change the way they spend it.</p>
+          <ul class="ai-takeaways">
+            <li><strong>Utility is measurable.</strong> Utility analysis (the cardinal approach) assumes satisfaction can be counted in units called <strong>utils</strong>, so 1 util, 10 utils and so on can be added and compared.</li>
+            <li><strong>The marginal utility of money is constant.</strong> Each rupee is taken to give the consumer the same utility (MU<sub>m</sub>) however many rupees they spend on the good, which lets us compare utils with rupees.</li>
+            <li><strong>Income and prices are given,</strong> and the consumer is rational: they aim to get the most total utility from what they spend.</li>
+          </ul>
+        </section>
+
+        <h2>Total utility and marginal utility</h2>
+        <p><strong>Utility</strong> is the want-satisfying power of a good. Two measures matter here:</p>
+        <ul>
+          <li><strong>Total utility (TU)</strong> is the total satisfaction from consuming a given number of units of a good. TU of n units is the sum of the marginal utilities of all n units: TU<sub>n</sub> = MU<sub>1</sub> + MU<sub>2</sub> + … + MU<sub>n</sub>.</li>
+          <li><strong>Marginal utility (MU)</strong> is the change in total utility from consuming one more unit: <strong>MU = ΔTU/ΔQ</strong>. When units go up one at a time, ΔQ = 1, so <strong>MU<sub>n</sub> = TU<sub>n</sub> − TU<sub>n−1</sub></strong>.</li>
+        </ul>
+
+        <h2>Relationship between TU and MU</h2>
+        <div class="ai-table-wrap">
+          <table class="ai-comparison">
+            <thead><tr><th scope="col">When marginal utility is…</th><th scope="col">Total utility…</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Positive but falling</strong></td><td>Rises, but at a diminishing rate</td></tr>
+              <tr><td><strong>Zero</strong></td><td>Is at its maximum (the point of satiety)</td></tr>
+              <tr><td><strong>Negative</strong></td><td>Falls</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In words: TU keeps rising as long as each extra unit adds something (MU &gt; 0). It stops rising when an extra unit adds nothing (MU = 0), and it starts falling once an extra unit causes dissatisfaction (MU &lt; 0).</p>
+
+        <h2>The law of diminishing marginal utility</h2>
+        <p>The <strong>law of diminishing marginal utility</strong> states that as a consumer consumes more and more units of a good, the marginal utility from each successive unit goes on falling, other things remaining the same. The first glass of water on a hot day gives a lot of satisfaction; the fourth gives much less.</p>
+        <p>The law holds under these assumptions: the units are of a standard size, they are consumed one after another without a long gap, and the consumer's tastes, income and the prices of other goods do not change. Diminishing marginal utility is also why the equilibrium conditions below can be reached: as the consumer buys more of a good, its MU falls until it matches what the consumer gives up for it.</p>
+
+        <h2>Worked numerical 1: find MU from a TU schedule</h2>
+        <p><strong>Question:</strong> The total utility a consumer gets from units of a good is given below. Calculate marginal utility for each unit and state where total utility is maximum.</p>
+        <div class="ai-table-wrap">
+          <table class="ai-comparison">
+            <thead><tr><th scope="col">Units consumed</th><th scope="col">TU (utils)</th><th scope="col">MU = TU<sub>n</sub> − TU<sub>n−1</sub> (utils)</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>12</td><td>12 − 0 = 12</td></tr>
+              <tr><td>2</td><td>21</td><td>21 − 12 = 9</td></tr>
+              <tr><td>3</td><td>27</td><td>27 − 21 = 6</td></tr>
+              <tr><td>4</td><td>30</td><td>30 − 27 = 3</td></tr>
+              <tr><td>5</td><td>30</td><td>30 − 30 = 0</td></tr>
+              <tr><td>6</td><td>27</td><td>27 − 30 = −3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Solution:</strong></p>
+        <ol>
+          <li>TU of 0 units is 0, so MU of the 1st unit = 12 − 0 = 12 utils.</li>
+          <li>Each later MU is the TU of that unit minus the TU of the unit before it, giving 9, 6, 3, 0 and −3 utils.</li>
+          <li>MU falls by 3 utils with each extra unit, so the law of diminishing marginal utility holds.</li>
+        </ol>
+        <p><strong>Answer:</strong> MU = 12, 9, 6, 3, 0 and −3 utils. Total utility is maximum at 30 utils, reached at the 4th unit and unchanged at the 5th unit, where MU = 0. The 6th unit has negative MU, so TU falls to 27 utils.</p>
+        <figure style="margin:1.5rem auto;max-width:500px;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-label="Chart of worked numerical 1 with units consumed from 1 to 6 on the horizontal axis and utils on the vertical axis. Marginal utility bars fall from 12 to 9, 6, 3, then 0 at the 5th unit and minus 3 at the 6th unit. The total utility curve rises from 12 to 21, 27 and 30, stays at its maximum of 30 at the 5th unit where marginal utility is zero, and falls to 27 at the 6th unit." style="display:block;width:100%;height:auto;color:inherit" font-family="inherit" font-size="13">
+            <title>Total utility and marginal utility from worked numerical 1</title>
+            <g fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="1.2">
+              <rect x="90" y="168" width="20" height="72"/>
+              <rect x="140" y="186" width="20" height="54"/>
+              <rect x="190" y="204" width="20" height="36"/>
+              <rect x="240" y="222" width="20" height="18"/>
+              <rect x="340" y="240" width="20" height="18"/>
+            </g>
+            <g fill="none" stroke="currentColor" stroke-linecap="round">
+              <path d="M50 40 V270" stroke-width="1.5"/>
+              <path d="M50 240 H395" stroke-width="1.5"/>
+              <path d="M44 180 H50 M44 120 H50 M44 60 H50" stroke-width="1.2"/>
+              <path d="M50 240 L100 168 L150 114 L200 78 L250 60 L300 60 L350 78" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M300 60 V240" stroke-width="1.2" stroke-dasharray="4 4"/>
+              <path d="M66 52 H90" stroke-width="2.5"/>
+            </g>
+            <g fill="currentColor">
+              <circle cx="100" cy="168" r="3.5"/>
+              <circle cx="150" cy="114" r="3.5"/>
+              <circle cx="200" cy="78" r="3.5"/>
+              <circle cx="250" cy="60" r="3.5"/>
+              <circle cx="300" cy="60" r="4.5"/>
+              <circle cx="350" cy="78" r="3.5"/>
+              <rect x="68" y="66" width="20" height="12" fill-opacity="0.22" stroke="currentColor" stroke-width="1.2"/>
+              <text x="58" y="32">Utils</text>
+              <text x="40" y="244" text-anchor="end">0</text>
+              <text x="40" y="184" text-anchor="end">10</text>
+              <text x="40" y="124" text-anchor="end">20</text>
+              <text x="40" y="64" text-anchor="end">30</text>
+              <text x="96" y="56" font-size="12">TU curve</text>
+              <text x="96" y="76" font-size="12">MU bars</text>
+              <text x="300" y="48" text-anchor="middle" font-size="12">Maximum TU = 30</text>
+              <text x="306" y="232" font-size="12">MU = 0</text>
+              <text x="364" y="72" font-size="12">TU</text>
+              <text x="366" y="256" font-size="12">MU &lt; 0</text>
+              <text x="100" y="286" text-anchor="middle">1</text>
+              <text x="150" y="286" text-anchor="middle">2</text>
+              <text x="200" y="286" text-anchor="middle">3</text>
+              <text x="250" y="286" text-anchor="middle">4</text>
+              <text x="300" y="286" text-anchor="middle">5</text>
+              <text x="350" y="286" text-anchor="middle">6</text>
+              <text x="410" y="312" text-anchor="end">Units consumed</text>
+            </g>
+          </svg>
+          <figcaption>TU rises while MU is positive, peaks at 30 utils where MU = 0, and falls when MU turns negative.</figcaption>
+        </figure>
+
+        <h2>Consumer's equilibrium with one commodity</h2>
+        <p>When a consumer buys one good, X, they compare what a unit gives them (its marginal utility, in utils) with what it costs them (its price, in rupees). To put both in the same terms, divide MU by price to get the <strong>marginal utility per rupee</strong>, and compare it with <strong>MU<sub>m</sub></strong>, the utility of a rupee kept as money.</p>
+        <p><strong>Condition: MU<sub>x</sub>/P<sub>x</sub> = MU<sub>m</sub></strong>, which can also be written MU<sub>x</sub> = MU<sub>m</sub> × P<sub>x</sub>.</p>
+        <ul>
+          <li><strong>If MU<sub>x</sub>/P<sub>x</sub> &gt; MU<sub>m</sub>,</strong> the last rupee spent on X gives more utility than a rupee kept, so the consumer buys more X. As they do, MU<sub>x</sub> falls (diminishing marginal utility) until the two are equal.</li>
+          <li><strong>If MU<sub>x</sub>/P<sub>x</sub> &lt; MU<sub>m</sub>,</strong> the last rupee spent on X gives less than a rupee kept, so the consumer buys less X, and MU<sub>x</sub> rises until the two are equal.</li>
+          <li><strong>When MU is measured in rupees,</strong> as it is commonly taught, the utility of one rupee is taken as 1, so MU<sub>m</sub> = 1 and the condition becomes <strong>MU<sub>x</sub> = P<sub>x</sub></strong>: the consumer buys up to the unit whose marginal utility in rupees equals its price.</li>
+        </ul>
+
+        <h2>Worked numerical 2: how many units with one good</h2>
+        <p><strong>Question:</strong> The price of good X is ₹8 per unit and the marginal utility of a rupee (MU<sub>m</sub>) for a consumer is 2 utils. The consumer's marginal utility schedule for X is given below. How many units of X will the consumer buy?</p>
+        <div class="ai-table-wrap">
+          <table class="ai-comparison">
+            <thead><tr><th scope="col">Units of X</th><th scope="col">MU<sub>x</sub> (utils)</th><th scope="col">MU<sub>x</sub>/P<sub>x</sub> (utils per ₹)</th><th scope="col">MU<sub>x</sub> in ₹ (MU<sub>x</sub> ÷ MU<sub>m</sub>)</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>40</td><td>5</td><td>₹20</td></tr>
+              <tr><td>2</td><td>32</td><td>4</td><td>₹16</td></tr>
+              <tr><td>3</td><td>24</td><td>3</td><td>₹12</td></tr>
+              <tr><td>4</td><td>16</td><td>2</td><td>₹8</td></tr>
+              <tr><td>5</td><td>8</td><td>1</td><td>₹4</td></tr>
+              <tr><td>6</td><td>0</td><td>0</td><td>₹0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Solution:</strong></p>
+        <ol>
+          <li>Divide each MU<sub>x</sub> by P<sub>x</sub> = ₹8: 40/8 = 5, 32/8 = 4, 24/8 = 3, 16/8 = 2, 8/8 = 1 and 0/8 = 0 utils per rupee.</li>
+          <li>For units 1 to 3, MU<sub>x</sub>/P<sub>x</sub> is more than MU<sub>m</sub> = 2, so each of these units is worth buying.</li>
+          <li>At the 4th unit, MU<sub>x</sub>/P<sub>x</sub> = 16/8 = 2 = MU<sub>m</sub>. The condition is met.</li>
+          <li>At the 5th unit, MU<sub>x</sub>/P<sub>x</sub> = 1, which is less than 2, so buying it would lower the consumer's satisfaction.</li>
+          <li>Check in rupees: the 4th unit's MU is 16 ÷ 2 = ₹8, equal to its price of ₹8, so MU<sub>x</sub> = P<sub>x</sub>.</li>
+        </ol>
+        <p><strong>Answer:</strong> The consumer buys 4 units of X.</p>
+
+        <h2>Consumer's equilibrium with two commodities</h2>
+        <p>With two goods, X and Y, the consumer splits a fixed income between them. The rule is the <strong>law of equi-marginal utility</strong>: spend so that the last rupee spent on each good brings the same marginal utility.</p>
+        <p><strong>Conditions:</strong></p>
+        <ol>
+          <li><strong>MU<sub>x</sub>/P<sub>x</sub> = MU<sub>y</sub>/P<sub>y</sub> = MU<sub>m</sub></strong></li>
+          <li><strong>The whole income is spent:</strong> (P<sub>x</sub> × units of X) + (P<sub>y</sub> × units of Y) = income.</li>
+          <li><strong>MU falls</strong> as more of each good is consumed, so that a move away from the equal ratios lowers total utility.</li>
+        </ol>
+        <p><strong>If the ratios differ:</strong></p>
+        <ul>
+          <li><strong>If MU<sub>x</sub>/P<sub>x</sub> &gt; MU<sub>y</sub>/P<sub>y</sub>,</strong> a rupee spent on X gives more utility than a rupee spent on Y. The consumer moves spending from Y to X. MU<sub>x</sub> falls as they buy more X and MU<sub>y</sub> rises as they buy less Y, until the ratios are equal.</li>
+          <li><strong>If MU<sub>x</sub>/P<sub>x</sub> &lt; MU<sub>y</sub>/P<sub>y</sub>,</strong> the consumer moves spending from X to Y, for the same reason.</li>
+        </ul>
+
+        <h2>Worked numerical 3: equilibrium with two goods</h2>
+        <p><strong>Question:</strong> A consumer has an income of ₹24 to spend on goods X and Y. The price of X is ₹4 per unit and the price of Y is ₹2 per unit. Their marginal utility schedules are given below. Find the combination of X and Y that puts the consumer in equilibrium.</p>
+        <div class="ai-table-wrap">
+          <table class="ai-comparison">
+            <thead><tr><th scope="col">Units</th><th scope="col">MU<sub>x</sub> (utils)</th><th scope="col">MU<sub>x</sub>/P<sub>x</sub></th><th scope="col">MU<sub>y</sub> (utils)</th><th scope="col">MU<sub>y</sub>/P<sub>y</sub></th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>40</td><td>10</td><td>24</td><td>12</td></tr>
+              <tr><td>2</td><td>32</td><td>8</td><td>22</td><td>11</td></tr>
+              <tr><td>3</td><td>24</td><td>6</td><td>20</td><td>10</td></tr>
+              <tr><td>4</td><td>16</td><td>4</td><td>16</td><td>8</td></tr>
+              <tr><td>5</td><td>8</td><td>2</td><td>14</td><td>7</td></tr>
+              <tr><td>6</td><td>4</td><td>1</td><td>12</td><td>6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Solution:</strong></p>
+        <ol>
+          <li>Divide MU<sub>x</sub> by ₹4 and MU<sub>y</sub> by ₹2 to get the MU per rupee columns above.</li>
+          <li>Find where the two ratios are equal. There are three such combinations: 1 X with 3 Y (ratio 10), 2 X with 4 Y (ratio 8) and 3 X with 6 Y (ratio 6).</li>
+          <li>Check the spending on each: 1 X and 3 Y cost (1 × 4) + (3 × 2) = ₹10; 2 X and 4 Y cost (2 × 4) + (4 × 2) = ₹16; 3 X and 6 Y cost (3 × 4) + (6 × 2) = ₹24.</li>
+          <li>Only 3 X and 6 Y uses the whole income of ₹24, so only this combination meets both conditions. Here MU<sub>x</sub>/P<sub>x</sub> = 24/4 = 6 and MU<sub>y</sub>/P<sub>y</sub> = 12/2 = 6, so the last rupee spent on either good brings the same 6 utils.</li>
+          <li>Check the total utility: X gives 40 + 32 + 24 = 96 utils and Y gives 24 + 22 + 20 + 16 + 14 + 12 = 108 utils, so TU = 204 utils. Another way of spending all ₹24, such as 4 X and 4 Y, gives (40 + 32 + 24 + 16) + (24 + 22 + 20 + 16) = 112 + 82 = 194 utils, which is less.</li>
+        </ol>
+        <p><strong>Answer:</strong> The consumer is in equilibrium buying 3 units of X and 6 units of Y, spending the full ₹24, with MU per rupee equal to 6 for both goods and total utility of 204 utils.</p>
+        <p>You reach the same answer by spending one unit at a time on whichever good gives the higher MU per rupee: Y (12), Y (11), X (10), Y (10), X (8), Y (8), Y (7), X (6) and Y (6). The ninth purchase brings spending to exactly ₹24.</p>
+
+        <h2>The other approach: indifference curve analysis</h2>
+        <p>NCERT Introductory Microeconomics also explains consumer's equilibrium with <strong>indifference curve analysis</strong> (the ordinal approach), which ranks combinations of goods instead of measuring utility in utils. It uses the <strong>budget line</strong> (all combinations the consumer can afford with their income), <strong>indifference curves</strong> (combinations that give the same satisfaction) and the <strong>marginal rate of substitution (MRS)</strong>. There, the consumer is in equilibrium where the budget line touches the highest indifference curve it can reach, so MRS equals the price ratio P<sub>x</sub>/P<sub>y</sub>. It is a separate topic; learn it after you are comfortable with utility analysis. For general rules on drawing and labelling any Economics diagram, see <a href="/economics-diagrams-labelling-class-11-12">how to draw and label Economics diagrams</a>.</p>
+
+        <h2>Common mistakes to avoid</h2>
+        <ol>
+          <li><strong>Equating MU instead of MU per rupee.</strong> In numerical 3, 4 X and 4 Y has MU<sub>x</sub> = MU<sub>y</sub> = 16 and even spends the full ₹24, but MU<sub>x</sub>/P<sub>x</sub> = 4 while MU<sub>y</sub>/P<sub>y</sub> = 8. It gives 194 utils, less than the 204 utils at 3 X and 6 Y. Always divide by price first.</li>
+          <li><strong>Ignoring the income constraint.</strong> Equal ratios are not enough. In numerical 3, 2 X and 4 Y also has equal ratios but spends only ₹16. Check that the chosen combination spends the whole income.</li>
+          <li><strong>Computing MU wrongly from cumulative TU.</strong> MU is the difference between successive TU figures, not TU itself and not TU ÷ units. In numerical 1, MU of the 3rd unit is 27 − 21 = 6, not 27 and not 27 ÷ 3 = 9 (that is average utility). Remember MU of the 1st unit equals TU of the 1st unit.</li>
+          <li><strong>Stopping where MU = 0 when the good has a price.</strong> A consumer would consume up to MU = 0 only if the good were free. In numerical 2, MU = 0 at the 6th unit, but the consumer stops at 4 units, where MU<sub>x</sub>/P<sub>x</sub> = MU<sub>m</sub>.</li>
+          <li><strong>Mixing utils and rupees.</strong> Write MU<sub>x</sub>/P<sub>x</sub> = MU<sub>m</sub> when MU is in utils. Use MU<sub>x</sub> = P<sub>x</sub> only when MU is already in rupees (MU<sub>m</sub> = 1), and say which one you are using.</li>
+        </ol>
+
+        <aside class="ai-summary-box" aria-labelledby="one-to-one-help-title"><span class="section-kicker">One-to-one help</span><h2 id="one-to-one-help-title">Need one-to-one help with Economics in South Delhi?</h2><p>Banke Sharma Sir (M.Com, 22+ years) teaches Class 11 and 12 Accountancy and Economics, at home in South Delhi or online. <a href="/banke-sharma-sir">Read about Banke Sharma Sir</a>.</p><p>You can also see <a href="/subjects/economics-tuition">Economics tuition</a> and <a href="/class-12-commerce-tuition-accounts-economics">Class 12 Commerce tuition for Accounts and Economics</a>.</p></aside>
+
+        <h2>Frequently Asked Questions</h2>
+        <div class="accordion" id="pageFaq">
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-target="#faq0" aria-expanded="true">What is the condition for consumer's equilibrium with one commodity?</button></h3><div id="faq0" class="accordion-collapse collapse show"><div class="accordion-body"><p>The consumer is in equilibrium when the marginal utility of the good divided by its price equals the marginal utility of a rupee: MUx/Px = MUm. When marginal utility is measured in rupees, MUm is taken as 1, so the condition becomes MUx = Px.</p></div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-target="#faq1" aria-expanded="false">What is the condition for consumer's equilibrium with two commodities?</button></h3><div id="faq1" class="accordion-collapse collapse"><div class="accordion-body"><p>Marginal utility per rupee must be the same for both goods and equal to the marginal utility of money: MUx/Px = MUy/Py = MUm. The chosen combination must also use the whole income, and marginal utility must fall as more of each good is consumed.</p></div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-target="#faq2" aria-expanded="false">Why is total utility maximum when marginal utility is zero?</button></h3><div id="faq2" class="accordion-collapse collapse"><div class="accordion-body"><p>Total utility rises as long as each extra unit adds some satisfaction, that is, while marginal utility is positive. When marginal utility is zero, the extra unit adds nothing, so total utility stops rising. Any further unit has negative marginal utility and makes total utility fall.</p></div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-target="#faq3" aria-expanded="false">What happens if MUx/Px is greater than MUy/Py?</button></h3><div id="faq3" class="accordion-collapse collapse"><div class="accordion-body"><p>A rupee spent on X then gives more utility than a rupee spent on Y, so the consumer shifts spending from Y to X. Marginal utility of X falls as more X is bought, and marginal utility of Y rises as less Y is bought, until the two ratios are equal again.</p></div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-target="#faq4" aria-expanded="false">How is utility analysis different from indifference curve analysis?</button></h3><div id="faq4" class="accordion-collapse collapse"><div class="accordion-body"><p>Utility analysis assumes satisfaction can be measured in utils and finds equilibrium by comparing marginal utility per rupee. Indifference curve analysis only ranks combinations of goods; it uses the budget line and the marginal rate of substitution, and finds equilibrium where MRS equals the price ratio.</p></div></div></div>
+        </div>
+
+        <h2>Sources</h2>
+        <p>Checked on 26 December 2026. Definitions, the law of diminishing marginal utility and the equilibrium conditions: the chapter on consumer behaviour in NCERT Introductory Microeconomics (<a href="https://ncert.nic.in/" rel="noopener">ncert.nic.in</a>) and the curriculum on <a href="https://cbseacademic.nic.in/" rel="noopener">CBSE Academic</a>. The numericals were written by the TutorServices team.</p>
+
+        <aside class="related-guides" aria-labelledby="related-guides-title"><h2 id="related-guides-title">Related TutorServices pages</h2><div class="related-guide-links"><a href="/subjects/economics-tuition">Economics tuition</a><a href="/banke-sharma-sir">Banke Sharma Sir, Accountancy and Economics tutor</a><a href="/price-elasticity-of-demand-numericals">How to solve price elasticity of demand numericals</a><a href="/economics-diagrams-labelling-class-11-12">How to draw and label Economics diagrams</a><a href="/mean-median-mode-class-11-economics">Mean, median and mode for Class 11 Economics</a><a href="/class-12-accountancy-economics-revision-plan">Class 12 Accountancy and Economics revision plan</a></div></aside>
+        <section aria-labelledby="next-step-title"><h2 id="next-step-title">Get Economics support with TutorServices</h2><p>Share the student's class, subjects, board, preferred mode, timing and expected fee. Tutor matching depends on the exact requirement and tutor availability.</p><p><a class="btn btn-primary-custom" href="/student-registration">Request a Tutor</a> <a class="btn btn-outline-custom" href="/contact">Contact TutorServices</a></p></section>
+      </div>
+    </article>
+
+    <!-- Business trust signals -->
+    <section class="business-trust" aria-labelledby="business-trust-title"><div class="container"><h2 id="business-trust-title" class="visually-hidden">TutorServices business information</h2><div class="business-trust-grid"><div><i class="fa-solid fa-user-shield" aria-hidden="true"></i><span><strong>Founder-led service<span class="visually-hidden">:</span></strong> Meenakshi Sharma</span></div><a href="tel:+917011090796"><i class="fa-solid fa-phone" aria-hidden="true"></i><span><strong>Call for enquiries<span class="visually-hidden">:</span></strong> +91 7011090796</span></a><a href="mailto:tutorservices.in@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><strong>Email support<span class="visually-hidden">:</span></strong> tutorservices.in@gmail.com</span></a><div><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><strong>Service area<span class="visually-hidden">:</span></strong> Delhi NCR and all across India</span></div></div><p class="business-trust-note"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Tutor qualifications, subject fit, teaching mode and availability are reviewed for each relevant enquiry before regular classes are confirmed.</p></div></section>
+    <!-- /Business trust signals -->
+  </main>
+  <footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-3"><a class="footer-brand" href="/">TutorServices</a><p>Verified home tutors in Delhi NCR and live online tuition across India, with a free demo class first.</p><p class="footer-contact"><a href="tel:+917011090796">+91 7011090796</a><a href="mailto:tutorservices.in@gmail.com">tutorservices.in@gmail.com</a></p><div class="social-links"><a href="https://www.facebook.com/1162005127003670" target="_blank" rel="me noopener" aria-label="TutorServices on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/tutorservices.in/" target="_blank" rel="me noopener" aria-label="TutorServices on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ" target="_blank" rel="me noopener" aria-label="TutorServices on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div></div><div class="col-6 col-lg-3"><h3>Popular Delhi Locations</h3><a href="/cities/delhi/south-delhi-home-tuition">South Delhi</a><a href="/cities/delhi/dwarka-home-tuition">Dwarka</a><a href="/cities/delhi/rohini-home-tuition">Rohini</a><a href="/cities/delhi/connaught-place-home-tuition">Connaught Place</a><a href="/cities/delhi/malviya-nagar-saket-home-tuition">Malviya Nagar and Saket</a><a href="/cities/delhi/janakpuri-home-tuition">Janakpuri</a><a href="/locations">View All Locations</a></div><div class="col-6 col-lg-3"><h3>Classes &amp; Courses</h3><a href="/classes/class-1-to-5-tuition">Class 1 to 5 Tuition</a><a href="/classes/class-6-to-8-tuition">Class 6 to 8 Tuition</a><a href="/classes/class-9-tuition">Class 9 Tuition</a><a href="/classes/class-10-tuition">Class 10 Tuition</a><a href="/classes/class-11-tuition">Class 11 Tuition</a><a href="/classes/class-12-tuition">Class 12 Tuition</a><a href="/languages/spoken-english-classes">Spoken English</a><a href="/computer-courses">Computer Courses</a><a href="/subjects">All Subjects</a></div><div class="col-lg-3"><h3>Company &amp; Legal</h3><a href="/about">About Us</a><a href="/services">Our Services</a><a href="/how-we-verify-tutors">How We Verify Tutors</a><a href="/tutor-registration">Become a Tutor</a><a href="/blog">Blog</a><a href="/contact">Contact Us</a><a href="/terms-and-conditions">Terms &amp; Conditions</a><a href="/privacy-policy">Privacy Policy</a></div></div><div class="footer-bottom">&copy; 2026 TutorServices. Founded by Meenakshi Sharma. All rights reserved.</div></div></footer>
+  <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="script.min.js" defer></script>
+<script src="/luxe.js?v=6" defer></script>
+</body>
+</html>

@@ -140,6 +140,9 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Revaluation account (Class 12)](https://www.tutorservices.in/revaluation-account-class-12): Format and journal entries on admission and retirement, with worked examples.
 - [Issue of debentures (Class 12)](https://www.tutorservices.in/issue-of-debentures-class-12): Issue at par, premium and discount, six redemption cases and journal entries.
 - [Investment multiplier (Class 12)](https://www.tutorservices.in/investment-multiplier-class-12): MPC, MPS, equilibrium income and four solved numericals.
+- [Comparative and common-size statements (Class 12)](https://www.tutorservices.in/comparative-common-size-statements-class-12): Formats, the percentage change formula and two worked examples.
+- [Balance of payments (Class 12)](https://www.tutorservices.in/balance-of-payments-class-12): Current and capital account, autonomous and accommodating items, with numericals.
+- [Consumer equilibrium with utility analysis](https://www.tutorservices.in/consumer-equilibrium-utility-analysis): TU, MU, the law of diminishing marginal utility and MU per rupee, solved.
 - [Online tuition vs home tuition](https://www.tutorservices.in/online-tuition-vs-home-tuition)
 - [One-to-one vs group tuition](https://www.tutorservices.in/one-to-one-vs-group-tuition)
 - [Home tuition vs coaching centre](https://www.tutorservices.in/home-tuition-vs-offline-coaching-parent-guide)
