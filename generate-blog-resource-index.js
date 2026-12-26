@@ -32,7 +32,7 @@ const groups = [
     title: 'Study skills, boards and exams',
     description: 'Timetables, revision, NCERT study and board exam preparation.',
     routes: [
-      'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
+      'study-timetable-maker', 'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
       'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-vs-icse-tuition',
       'class-10-science-revision-private-tutor-plan', 'icse-english-preparation-school-students',
       'cbse-practical-exam-viva-preparation', 'cbse-sample-papers-previous-year-papers-guide', 'cbse-class-10-two-board-exams-2027',

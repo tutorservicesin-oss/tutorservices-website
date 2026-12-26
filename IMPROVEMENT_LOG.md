@@ -226,3 +226,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
   - Delhi NCR city hubs (Faridabad, Ghaziabad, Gurugram, Noida): the three "nearby city" cards on each page had the same line; each now says what that city page covers.
   - /class-10-board-exam-preparation: added a last-eight-weeks plan, subject-wise focus and how a tutor helps in the final weeks, plus 2 FAQs (visible and JSON-LD), ahead of the February 2027 boards. Exam start date taken from the sourced 2027 two-exams page. dateModified 2026-12-26.
   - Checks pass (158 pages, 0 SEO warnings, structured data 1 warning unchanged).
+
+## 2026-12-26 (manual session: free study timetable maker)
+- New page `/study-timetable-maker`: a free, in-browser revision planner (class, daily minutes, subjects with exam dates and confidence). Weak subjects and nearer exams get more blocks; the day before each paper is final revision; one light day and a Sunday review each week; print or save as PDF. Nothing is stored or sent. Script: `assets/js/timetable-maker.js`.
+- CBSE 2027 facts on the page come from the official date sheet link and News on AIR (exams from 16 Feb 2027; Class 10 ends 9 Mar, Class 12 ends 9 Apr; practicals 1 Jan to 13 Feb for most schools).
+- Linked from the study timetable guide, revision planning guide, Class 10 board exam plan, Class 10 and 12 board tuition pages, blog index and llms.txt. Sitemap 162 URLs. All checks pass.
+- Finding: public search (non-Google) shows tutorservices.in for no tested query, not even its own name; the main limits are off-site (Business Profile, listings, reviews, links).
