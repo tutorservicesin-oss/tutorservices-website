@@ -143,6 +143,9 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Comparative and common-size statements (Class 12)](https://www.tutorservices.in/comparative-common-size-statements-class-12): Formats, the percentage change formula and two worked examples.
 - [Balance of payments (Class 12)](https://www.tutorservices.in/balance-of-payments-class-12): Current and capital account, autonomous and accommodating items, with numericals.
 - [Consumer equilibrium with utility analysis](https://www.tutorservices.in/consumer-equilibrium-utility-analysis): TU, MU, the law of diminishing marginal utility and MU per rupee, solved.
+- [Dissolution of a partnership firm (Class 12)](https://www.tutorservices.in/dissolution-realisation-account-class-12): Realisation Account entries, the Section 48 order and a fully worked example.
+- [Interest on drawings calculation (Class 12)](https://www.tutorservices.in/interest-on-drawings-calculation-class-12): Fixed dates, monthly and quarterly average periods, product method and no-dates cases.
+- [Government budget and deficits (Class 12)](https://www.tutorservices.in/government-budget-deficits-class-12): Revenue and capital budget, and revenue, fiscal and primary deficit with numericals.
 - [Online tuition vs home tuition](https://www.tutorservices.in/online-tuition-vs-home-tuition)
 - [One-to-one vs group tuition](https://www.tutorservices.in/one-to-one-vs-group-tuition)
 - [Home tuition vs coaching centre](https://www.tutorservices.in/home-tuition-vs-offline-coaching-parent-guide)
