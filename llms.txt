@@ -10,7 +10,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - Based in: New Delhi, India
 - Home tuition areas: Delhi NCR, including Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, subject to tutor availability
 - Online tuition: learners across India
-- Classes: Class 1 to 12
+- Classes: Nursery, LKG and UKG, and Class 1 to 12
 - Boards: CBSE, ICSE and State Boards; IGCSE, IB and NIOS subject to tutor availability
 - Also offered: JEE, NEET and CUET foundations, Olympiad preparation, spoken English, English grammar, computer courses, coding for kids and selected hobby classes
 - Learning modes: home, online, one-to-one and small-group tuition
