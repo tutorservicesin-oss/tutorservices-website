@@ -4,9 +4,9 @@ Generated: 2026-12-27
 
 ## Summary
 
-- Public pages audited: 165
-- Internal links audited: 10099
-- Unique canonical URLs: 165
+- Public pages audited: 150
+- Internal links audited: 9245
+- Unique canonical URLs: 150
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -24,30 +24,24 @@ Generated: 2026-12-27
 | `/academic-coaching-vs-tuition-parent-guide.html` | `/academic-coaching-vs-tuition-parent-guide` | Vercel 308 |
 | `/academic-coaching.html` | `/academic-coaching` | Vercel 308 |
 | `/accounting-ratios-class-12-formulas.html` | `/accounting-ratios-class-12-formulas` | Vercel 308 |
-| `/affordable-home-tuition-parent-guide.html` | `/affordable-home-tuition-parent-guide` | Vercel 308 |
 | `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
 | `/balance-of-payments-class-12.html` | `/balance-of-payments-class-12` | Vercel 308 |
 | `/banke-sharma-sir.html` | `/banke-sharma-sir` | Vercel 308 |
-| `/benefits-of-home-tuition.html` | `/benefits-of-home-tuition` | Vercel 308 |
-| `/best-home-tuition-services-india.html` | `/best-home-tuition-services-india` | Vercel 308 |
 | `/biology-diagram-practice-class-10-12.html` | `/biology-diagram-practice-class-10-12` | Vercel 308 |
 | `/blog.html` | `/blog` | Vercel 308 |
 | `/board-exam-day-checklist-cbse-icse.html` | `/board-exam-day-checklist-cbse-icse` | Vercel 308 |
 | `/board-exam-stress-parents-guide.html` | `/board-exam-stress-parents-guide` | Vercel 308 |
+| `/board-percentage-calculator.html` | `/board-percentage-calculator` | Vercel 308 |
 | `/boards.html` | `/boards` | Vercel 308 |
 | `/boards/cbse-tuition.html` | `/boards/cbse-tuition` | Vercel 308 |
-| `/boards/class-10-board-tuition.html` | `/boards/class-10-board-tuition` | Vercel 308 |
-| `/boards/class-12-board-tuition.html` | `/boards/class-12-board-tuition` | Vercel 308 |
 | `/boards/icse-tuition.html` | `/boards/icse-tuition` | Vercel 308 |
 | `/boards/state-board-tuition.html` | `/boards/state-board-tuition` | Vercel 308 |
 | `/cash-flow-statement-classification-class-12.html` | `/cash-flow-statement-classification-class-12` | Vercel 308 |
-| `/cbse-board-exam-home-tuition-guide.html` | `/cbse-board-exam-home-tuition-guide` | Vercel 308 |
 | `/cbse-class-10-two-board-exams-2027.html` | `/cbse-class-10-two-board-exams-2027` | Vercel 308 |
 | `/cbse-practical-exam-viva-preparation.html` | `/cbse-practical-exam-viva-preparation` | Vercel 308 |
 | `/cbse-sample-papers-previous-year-papers-guide.html` | `/cbse-sample-papers-previous-year-papers-guide` | Vercel 308 |
 | `/cbse-vs-icse-tuition.html` | `/cbse-vs-icse-tuition` | Vercel 308 |
 | `/chemistry-formula-revision-board-students.html` | `/chemistry-formula-revision-board-students` | Vercel 308 |
-| `/choose-tuition-mode-home-online-group.html` | `/choose-tuition-mode-home-online-group` | Vercel 308 |
 | `/cities.html` | `/cities` | Vercel 308 |
 | `/cities/delhi.html` | `/cities/delhi` | Vercel 308 |
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
@@ -98,10 +92,8 @@ Generated: 2026-12-27
 | `/computer-courses.html` | `/computer-courses` | Vercel 308 |
 | `/consumer-equilibrium-utility-analysis.html` | `/consumer-equilibrium-utility-analysis` | Vercel 308 |
 | `/contact.html` | `/contact` | Vercel 308 |
-| `/courses.html` | `/courses` | Vercel 308 |
 | `/cuet-english-preparation-class-12-students.html` | `/cuet-english-preparation-class-12-students` | Vercel 308 |
 | `/demo-class-for-tuition-tutor-fit-guide.html` | `/demo-class-for-tuition-tutor-fit-guide` | Vercel 308 |
-| `/demo-class-preparation-new-tutor.html` | `/demo-class-preparation-new-tutor` | Vercel 308 |
 | `/dissolution-realisation-account-class-12.html` | `/dissolution-realisation-account-class-12` | Vercel 308 |
 | `/economics-diagrams-labelling-class-11-12.html` | `/economics-diagrams-labelling-class-11-12` | Vercel 308 |
 | `/editorial-policy.html` | `/editorial-policy` | Vercel 308 |
@@ -119,7 +111,6 @@ Generated: 2026-12-27
 | `/home-tuition-in-greater-noida-guide.html` | `/home-tuition-in-greater-noida-guide` | Vercel 308 |
 | `/home-tuition-vs-offline-coaching-parent-guide.html` | `/home-tuition-vs-offline-coaching-parent-guide` | Vercel 308 |
 | `/home-tuition.html` | `/home-tuition` | Vercel 308 |
-| `/home-tutor-near-me-cbse-students.html` | `/home-tutor-near-me-cbse-students` | Vercel 308 |
 | `/homework-support-tuition-study-discipline.html` | `/homework-support-tuition-study-discipline` | Vercel 308 |
 | `/how-parents-track-tuition-progress.html` | `/how-parents-track-tuition-progress` | Vercel 308 |
 | `/how-to-choose-class-10-maths-tutor.html` | `/how-to-choose-class-10-maths-tutor` | Vercel 308 |
@@ -133,8 +124,6 @@ Generated: 2026-12-27
 | `/languages.html` | `/languages` | Vercel 308 |
 | `/languages/english-grammar-classes.html` | `/languages/english-grammar-classes` | Vercel 308 |
 | `/languages/spoken-english-classes.html` | `/languages/spoken-english-classes` | Vercel 308 |
-| `/locations.html` | `/locations` | Vercel 308 |
-| `/math-olympiad-preparation-school-students.html` | `/math-olympiad-preparation-school-students` | Vercel 308 |
 | `/maths-tuition-for-students-who-fear-numbers.html` | `/maths-tuition-for-students-who-fear-numbers` | Vercel 308 |
 | `/maths-tutor-class-6-to-8-parent-guide.html` | `/maths-tutor-class-6-to-8-parent-guide` | Vercel 308 |
 | `/mean-median-mode-class-11-economics.html` | `/mean-median-mode-class-11-economics` | Vercel 308 |
@@ -144,7 +133,6 @@ Generated: 2026-12-27
 | `/offline-tuition.html` | `/offline-tuition` | Vercel 308 |
 | `/one-to-one-tuition.html` | `/one-to-one-tuition` | Vercel 308 |
 | `/one-to-one-vs-group-tuition.html` | `/one-to-one-vs-group-tuition` | Vercel 308 |
-| `/online-learning-tips.html` | `/online-learning-tips` | Vercel 308 |
 | `/online-tuition-for-shy-students.html` | `/online-tuition-for-shy-students` | Vercel 308 |
 | `/online-tuition-setup-checklist.html` | `/online-tuition-setup-checklist` | Vercel 308 |
 | `/online-tuition-vs-home-tuition.html` | `/online-tuition-vs-home-tuition` | Vercel 308 |
@@ -179,12 +167,9 @@ Generated: 2026-12-27
 | `/subjects/science-tuition.html` | `/subjects/science-tuition` | Vercel 308 |
 | `/subjects/social-science-tuition.html` | `/subjects/social-science-tuition` | Vercel 308 |
 | `/terms-and-conditions.html` | `/terms-and-conditions` | Vercel 308 |
-| `/tuition-fees-discussion-parent-guide.html` | `/tuition-fees-discussion-parent-guide` | Vercel 308 |
 | `/tutor-code-of-conduct.html` | `/tutor-code-of-conduct` | Vercel 308 |
-| `/tutor-matching-checklist-for-parents.html` | `/tutor-matching-checklist-for-parents` | Vercel 308 |
 | `/tutor-registration.html` | `/tutor-registration` | Vercel 308 |
 | `/tutors-near-me.html` | `/tutors-near-me` | Vercel 308 |
-| `/verified-tutors-build-parent-confidence.html` | `/verified-tutors-build-parent-confidence` | Vercel 308 |
 
 ## Required External Parameters
 
