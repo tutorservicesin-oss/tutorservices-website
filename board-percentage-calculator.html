@@ -264,13 +264,15 @@
 .pc-tool{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.35);border-radius:14px;padding:1.25rem;margin:1.5rem 0}
 .pc-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.9rem;margin-bottom:.6rem}
 .pc-field{display:flex;flex-direction:column;gap:.3rem;font-weight:600;font-size:.95rem}
+.pt-row{display:grid;grid-template-columns:1.6fr 1.2fr .8fr 1fr auto;gap:.6rem;align-items:end;padding:.6rem 0;border-top:1px solid rgba(212,175,55,.2)}
+.pc-table th{text-align:left}
 .pc-row{display:grid;grid-template-columns:2fr 1.2fr 1fr auto;gap:.6rem;align-items:end;padding:.6rem 0;border-top:1px solid rgba(212,175,55,.2)}
 .pc-remove{background:none;border:1px solid currentColor;border-radius:8px;padding:.45rem .7rem;color:inherit;opacity:.8}
 .pc-buttons,.pc-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
 .pc-result h3{margin-top:1.5rem}.pc-big{font-size:1.1rem;margin:.4rem 0}.pc-big strong{font-size:1.5rem}
 .pc-note{margin:.5rem 0 0;font-size:.92rem;opacity:.85}.pc-error{color:#ff8a80;font-weight:600}
 .pc-table{margin-top:1rem}
-@media (max-width:640px){.pc-row{grid-template-columns:1fr 1fr}.pc-row .pc-field:first-child{grid-column:1/-1}}
+@media (max-width:640px){.pc-row,.pt-row{grid-template-columns:1fr 1fr}.pc-row .pc-field:first-child,.pt-row .pc-field:first-child{grid-column:1/-1}}
 @media print{.site-header,.site-footer,.sticky-whatsapp,.call-now,.business-trust,.article-hero,#pc-form,.pc-actions,.article-body>*:not(.pc-tool),.pc-tool>*:not(#pc-output){display:none!important}.pc-tool{border:0;padding:0}body{background:#fff!important;color:#000!important}}
 </style>
 </head>
@@ -293,7 +295,7 @@
         <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/">Home</a></li><li class="breadcrumb-item"><a href="/blog">Blog</a></li><li class="breadcrumb-item active" aria-current="page">Board Percentage Calculator</li></ol></nav>
         <span class="section-kicker">Free Tool</span>
         <h1>CBSE Board Percentage Calculator (Best of Five)</h1>
-        <p class="lead">Enter the marks for each subject. You get the overall percentage, the best five percentage when there are more than five subjects, and the percentage in each subject, ready to print.</p>
+        <p class="lead">Enter the marks for each subject. You get the overall percentage, the best five percentage when there are more than five subjects, and the percentage in each subject, ready to print. A second tool shows the theory marks needed for a target percentage.</p>
         <div class="article-meta"><span><i class="fa-regular fa-calendar"></i> Updated 27 December 2026</span><span><i class="fa-regular fa-clock"></i> 1 minute to use</span><span><i class="fa-regular fa-user"></i> TutorServices Editorial Team</span></div>
       </div>
     </section>
@@ -314,6 +316,17 @@
             <noscript><p>This calculator needs JavaScript. To work it out by hand, add the marks, divide by the total maximum marks and multiply by 100.</p></noscript>
           </form>
           <div id="pc-output" aria-live="polite"></div>
+        </section>
+
+        <section class="pc-tool" aria-labelledby="pt-title">
+          <h2 id="pt-title">Plan the marks you need in the board papers</h2>
+          <p>Already know the internal assessment or practical marks? Enter them with a target percentage to see what each theory paper needs. For most CBSE Class 10 subjects the theory paper is out of 80 and internal assessment out of 20; for subjects with practicals the split differs, so check the marking scheme and change the numbers.</p>
+          <form id="pt-form" novalidate>
+            <div class="pc-top"><label class="pc-field"><span>Target overall percentage</span><input id="pt-target" type="number" inputmode="decimal" class="form-control" min="1" max="100" step="0.5" value="85"></label></div>
+            <fieldset><legend class="visually-hidden">Subjects, internal marks and theory maximum</legend><div id="pt-rows"></div></fieldset>
+            <div class="pc-buttons"><button type="button" id="pt-add" class="btn btn-outline-brand">Add a subject</button><button type="submit" class="btn btn-brand">Show marks needed</button></div>
+          </form>
+          <div id="pt-output" aria-live="polite"></div>
         </section>
 
         <h2>How the calculator works</h2>
@@ -363,7 +376,7 @@
   </main>
   <footer class="site-footer"><div class="container"><div class="row g-4"><div class="col-lg-3"><a class="footer-brand" href="/">TutorServices</a><p>Verified home tutors in Delhi NCR and live online tuition across India, with a free demo class first.</p><p class="footer-contact"><a href="tel:+917011090796">+91 7011090796</a><a href="mailto:tutorservices.in@gmail.com">tutorservices.in@gmail.com</a></p><div class="social-links"><a href="https://www.facebook.com/1162005127003670" target="_blank" rel="me noopener" aria-label="TutorServices on Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.instagram.com/tutorservices.in/" target="_blank" rel="me noopener" aria-label="TutorServices on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ" target="_blank" rel="me noopener" aria-label="TutorServices on YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div></div><div class="col-6 col-lg-3"><h3>Popular Delhi Locations</h3><a href="/cities/delhi/south-delhi-home-tuition">South Delhi</a><a href="/cities/delhi/dwarka-home-tuition">Dwarka</a><a href="/cities/delhi/rohini-home-tuition">Rohini</a><a href="/cities/delhi/connaught-place-home-tuition">Connaught Place</a><a href="/cities/delhi/malviya-nagar-saket-home-tuition">Malviya Nagar and Saket</a><a href="/cities/delhi/janakpuri-home-tuition">Janakpuri</a><a href="/cities">View All Locations</a></div><div class="col-6 col-lg-3"><h3>Classes &amp; Courses</h3><a href="/classes/class-1-to-5-tuition">Class 1 to 5 Tuition</a><a href="/classes/class-6-to-8-tuition">Class 6 to 8 Tuition</a><a href="/classes/class-9-tuition">Class 9 Tuition</a><a href="/classes/class-10-tuition">Class 10 Tuition</a><a href="/classes/class-11-tuition">Class 11 Tuition</a><a href="/classes/class-12-tuition">Class 12 Tuition</a><a href="/languages/spoken-english-classes">Spoken English</a><a href="/computer-courses">Computer Courses</a><a href="/subjects">All Subjects</a></div><div class="col-lg-3"><h3>Company &amp; Legal</h3><a href="/about">About Us</a><a href="/services">Our Services</a><a href="/how-we-verify-tutors">How We Verify Tutors</a><a href="/tutor-registration">Become a Tutor</a><a href="/blog">Blog</a><a href="/contact">Contact Us</a><a href="/terms-and-conditions">Terms &amp; Conditions</a><a href="/privacy-policy">Privacy Policy</a></div></div><div class="footer-bottom">&copy; 2026 TutorServices. Founded by Meenakshi Sharma. All rights reserved.</div></div></footer>
   <a class="sticky-whatsapp" href="https://wa.me/917011090796" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><a class="call-now" href="tel:+917011090796" aria-label="Call TutorServices"><i class="fa-solid fa-phone"></i></a><button class="back-to-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><script src="/script.min.js" defer></script>
-<script src="/assets/js/percentage-calculator.js?v=1" defer></script>
+<script src="/assets/js/percentage-calculator.js?v=2" defer></script>
 <script src="/luxe.js?v=6" defer></script>
 </body>
 </html>

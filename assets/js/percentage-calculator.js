@@ -124,3 +124,81 @@
   classSel.addEventListener("change", loadPreset);
   loadPreset();
 })();
+
+(function () {
+  "use strict";
+  var form = document.getElementById("pt-form");
+  if (!form) return;
+  var rowsBox = document.getElementById("pt-rows");
+  var out = document.getElementById("pt-output");
+  var names = ["English", "Hindi", "Mathematics", "Science", "Social Science"];
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function r1(n) { return String(Math.round(n * 10) / 10); }
+
+  function addRow(name) {
+    var i = rowsBox.children.length + 1;
+    var row = document.createElement("div");
+    row.className = "pt-row";
+    row.innerHTML =
+      '<label class="pc-field"><span>Subject ' + i + '</span><input type="text" class="form-control pt-name" maxlength="40" value="' + esc(name || "") + '"></label>' +
+      '<label class="pc-field"><span>Internal or practical marks</span><input type="number" inputmode="decimal" class="form-control pt-int" min="0" step="0.5" placeholder="e.g. 18"></label>' +
+      '<label class="pc-field"><span>Out of</span><input type="number" inputmode="decimal" class="form-control pt-intmax" min="0" step="1" value="20"></label>' +
+      '<label class="pc-field"><span>Theory paper out of</span><input type="number" inputmode="decimal" class="form-control pt-thmax" min="1" step="1" value="80"></label>' +
+      '<button type="button" class="pc-remove" aria-label="Remove subject ' + i + '">Remove</button>';
+    row.querySelector(".pc-remove").addEventListener("click", function () {
+      if (rowsBox.children.length > 1) row.remove();
+    });
+    rowsBox.appendChild(row);
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var target = parseFloat(document.getElementById("pt-target").value);
+    var errors = [], subs = [];
+    if (!(target > 0 && target <= 100)) errors.push("Enter a target percentage between 1 and 100.");
+    Array.prototype.forEach.call(rowsBox.children, function (row, idx) {
+      var name = row.querySelector(".pt-name").value.trim() || "Subject " + (idx + 1);
+      var iv = row.querySelector(".pt-int").value.trim();
+      var im = parseFloat(row.querySelector(".pt-intmax").value) || 0;
+      var tm = parseFloat(row.querySelector(".pt-thmax").value);
+      var inn = iv === "" ? 0 : parseFloat(iv);
+      if (!(tm > 0)) { errors.push(name + ": enter the theory paper's maximum marks."); return; }
+      if (!(inn >= 0) || inn > im) { errors.push(name + ": internal marks must be between 0 and " + im + "."); return; }
+      subs.push({ name: name, inn: inn, im: im, tm: tm });
+    });
+    if (errors.length) { out.innerHTML = '<p class="pc-error">' + errors.map(esc).join("<br>") + "</p>"; return; }
+
+    var totalMax = 0, innSum = 0, thSum = 0;
+    subs.forEach(function (s) { totalMax += s.im + s.tm; innSum += s.inn; thSum += s.tm; });
+    var needed = (target / 100) * totalMax - innSum;
+    var share = needed / thSum;
+    var html = '<div class="pc-result"><h3>What the theory papers need</h3>';
+    if (share <= 0) {
+      html += '<p class="pc-big">The internal marks already reach <strong>' + target + '%</strong> of the total, so any theory score keeps the target. Aim high anyway: the theory papers carry most of the marks.</p>';
+    } else if (share > 1) {
+      html += '<p class="pc-big">A target of <strong>' + target + '%</strong> is not reachable with these internal marks: it would need ' + r1(share * 100) + '% in the theory papers. The highest possible overall figure is <strong>' + r1(((innSum + thSum) / totalMax) * 100) + '%</strong>.</p>';
+    } else {
+      html += '<p class="pc-big">For <strong>' + target + '%</strong> overall, aim for about <strong>' + r1(share * 100) + '%</strong> in each theory paper.</p>';
+      html += '<table class="table pc-table"><thead><tr><th scope="col">Subject</th><th scope="col">Internal</th><th scope="col">Theory marks to aim for</th><th scope="col">Subject total</th></tr></thead><tbody>';
+      subs.forEach(function (s) {
+        var th = share * s.tm;
+        html += "<tr><td>" + esc(s.name) + "</td><td>" + r1(s.inn) + " / " + r1(s.im) + "</td><td>" + Math.ceil(th) + " / " + r1(s.tm) + "</td><td>" + r1(s.inn + Math.ceil(th)) + " / " + r1(s.im + s.tm) + "</td></tr>";
+      });
+      html += "</tbody></table>";
+      html += '<p class="pc-note">Theory marks are rounded up to whole numbers. In real exams some subjects will go better than others, so a higher score in a strong subject can make up for a weaker one.</p>';
+    }
+    html += "</div>";
+    out.innerHTML = html;
+    out.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+
+  document.getElementById("pt-add").addEventListener("click", function () {
+    if (rowsBox.children.length < 10) addRow("");
+  });
+  names.forEach(function (n) { addRow(n); });
+})();
