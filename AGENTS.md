@@ -18,7 +18,7 @@ Read this before changing anything in this folder.
 
 ## Current design (live since 5 Dec 2026)
 
-- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=6`). Change the look there, not page by page.
+- A gold, ivory and onyx "luxury" theme, applied by **`luxe.css`** and **`luxe.js`**, which every page loads (currently `?v=7`). Change the look there, not page by page.
 - The homepage has one "Why choose TutorServices" section (the four promises).
 - **The original blue website is saved** as the git tag **`og-blue-website`**. If the owner ever asks for the old or blue site back, restore from that tag, confirm with them, then push.
 
