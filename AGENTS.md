@@ -81,7 +81,7 @@ If you were opened on the outer folder, switch to the inner one before changing 
 
 Based on the 13 Dec 2026 SEO health check, pages that competed for the same search were merged:
 
-- **`seo-redirect-map.json`** lists 73 retired guide URLs and the main page each one now 301-redirects to (the redirects live in `vercel.json`). These are the one exception to "keep the page URLs": **never recreate any URL in that file**, and never add a new guide that targets the same search as an existing main page. Improve the main page instead.
+- **`seo-redirect-map.json`** lists 92 retired URLs and the main page each one now 301-redirects to (the redirects live in `vercel.json`). These are the one exception to "keep the page URLs": **never recreate any URL in that file**, and never add a new guide that targets the same search as an existing main page. Improve the main page instead.
 - **One main page per topic:** the `/cities/`, `/classes/`, `/boards/`, `/subjects/`, `/languages/` and `/competitive-exams/` pages are the main pages. Guides should answer a different, specific question (a how-to, a comparison, a checklist) and link to their main page.
 - **Templated guides used to be `noindex, follow`** (all 12 were rewritten by 20 Dec 2026; the steps stay for any future case, e.g. `flexible-tuition-timings-for-students`). To bring one back: rewrite it with real, specific content (no repeated paragraphs, no swapped-in topic phrase), set robots to `index, follow`, update `dateModified`, add it to a group in `generate-blog-resource-index.js`, then run `node generate-blog-resource-index.js` and `node generate-sitemap.js`. If it cannot be made specific, add it to the redirect map instead.
 - **Sitemap:** `generate-sitemap.js` skips noindexed and redirected pages and takes `lastmod` from each page's own `dateModified`. Change `dateModified` only when the content really changes.
@@ -89,6 +89,7 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 - **Brand spelling:** always **TutorServices**.
 - **No meta keywords tags** (removed sitewide). Keep meta descriptions around 120 to 155 characters.
 - `scripts/generate-location-blogs.mjs` is retired (it produced the duplicate location guides).
+- **27 Dec 2026 merge:** 16 more pages were folded into their main page (fees, verification, demo class, hiring questions, olympiad, tuition mode, online setup, CBSE board revision, home tuition benefits/choosing, CBSE near me, Class 10 and 12 board tuition into the class pages, `/locations` into `/cities`, `/courses` into `/subjects`). The header and footer "Locations" links now go to `/cities`. Before adding a new guide, check that no main page already answers the same question.
 
 ## Deep audit fixes (27 Dec 2026)
 

@@ -11,21 +11,15 @@ const groups = [
     title: 'Choosing and working with a tutor',
     description: 'How to compare tutors, what to ask, fees, demo classes and reviewing progress.',
     routes: [
-      'questions-parents-should-ask-before-hiring-tutor', 'tutor-matching-checklist-for-parents',
-      'demo-class-for-tuition-tutor-fit-guide', 'demo-class-preparation-new-tutor',
-      'verified-tutors-build-parent-confidence', 'tuition-fees-discussion-parent-guide', 'affordable-home-tuition-parent-guide',
-      'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'best-home-tuition-services-india',
-      'maths-tutor-class-6-to-8-parent-guide', 'private-tutor-for-better-study-habits', 'regular-tuition-assessments-improve-learning'
+      'questions-parents-should-ask-before-hiring-tutor', 'demo-class-for-tuition-tutor-fit-guide', 'home-tuition-fees', 'how-parents-track-tuition-progress', 'how-to-know-child-needs-extra-academic-support', 'home-tuition-for-weak-students', 'maths-tutor-class-6-to-8-parent-guide', 'private-tutor-for-better-study-habits', 'regular-tuition-assessments-improve-learning'
     ]
   },
   {
     title: 'Home, online and group tuition',
     description: 'Compare tuition formats and set up online classes properly.',
     routes: [
-      'choose-tuition-mode-home-online-group', 'online-tuition-vs-home-tuition', 'home-tuition-vs-offline-coaching-parent-guide',
-      'one-to-one-vs-group-tuition', 'academic-coaching-vs-tuition-parent-guide', 'benefits-of-home-tuition',
-      'online-tuition-setup-checklist', 'online-learning-tips', 'home-tutor-near-me-cbse-students',
-      'flexible-tuition-timings-for-students', 'after-school-home-tuition-support-students', 'homework-support-tuition-study-discipline', 'online-tuition-for-shy-students'
+      'online-tuition-vs-home-tuition', 'home-tuition-vs-offline-coaching-parent-guide',
+      'one-to-one-vs-group-tuition', 'academic-coaching-vs-tuition-parent-guide', 'online-tuition-setup-checklist', 'flexible-tuition-timings-for-students', 'after-school-home-tuition-support-students', 'homework-support-tuition-study-discipline', 'online-tuition-for-shy-students'
     ]
   },
   {
@@ -33,7 +27,7 @@ const groups = [
     description: 'Timetables, revision, NCERT study and board exam preparation.',
     routes: [
       'study-timetable-maker', 'study-timetable-for-school-students', 'revision-planning-for-students-before-exams', 'ncert-study-plan-for-cbse-students',
-      'class-10-board-exam-preparation', 'cbse-board-exam-home-tuition-guide', 'cbse-vs-icse-tuition',
+      'class-10-board-exam-preparation', 'cbse-vs-icse-tuition',
       'class-10-science-revision-private-tutor-plan', 'icse-english-preparation-school-students',
       'cbse-practical-exam-viva-preparation', 'cbse-sample-papers-previous-year-papers-guide', 'cbse-class-10-two-board-exams-2027',
       'board-exam-day-checklist-cbse-icse', 'board-exam-stress-parents-guide'
@@ -45,8 +39,7 @@ const groups = [
     routes: [
       'maths-tuition-for-students-who-fear-numbers', 'how-to-choose-class-10-maths-tutor', 'physics-numericals-practice-class-11-students',
       'chemistry-formula-revision-board-students', 'biology-diagram-practice-class-10-12', 'english-grammar-mistakes-students-fix-early',
-      'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'math-olympiad-preparation-school-students',
-      'english-tuition-writing-skills-students', 'class-12-commerce-tuition-accounts-economics',
+      'spoken-english-practice-routine-beginners', 'cuet-english-preparation-class-12-students', 'english-tuition-writing-skills-students', 'class-12-commerce-tuition-accounts-economics',
       'profit-and-loss-appropriation-account-class-12', 'cash-flow-statement-classification-class-12', 'economics-diagrams-labelling-class-11-12', 'class-12-accountancy-economics-revision-plan',
       'class-11-accountancy-journal-ledger-trial-balance', 'national-income-numericals-class-12', 'mean-median-mode-class-11-economics',
       'class-12-goodwill-valuation-methods', 'accounting-ratios-class-12-formulas', 'price-elasticity-of-demand-numericals',

@@ -398,6 +398,86 @@
       "source": "/cbse-home-tuition-class-1-to-12",
       "destination": "/boards/cbse-tuition",
       "permanent": true
+    },
+    {
+      "source": "/affordable-home-tuition-parent-guide",
+      "destination": "/home-tuition-fees",
+      "permanent": true
+    },
+    {
+      "source": "/tuition-fees-discussion-parent-guide",
+      "destination": "/home-tuition-fees",
+      "permanent": true
+    },
+    {
+      "source": "/verified-tutors-build-parent-confidence",
+      "destination": "/how-we-verify-tutors",
+      "permanent": true
+    },
+    {
+      "source": "/demo-class-preparation-new-tutor",
+      "destination": "/demo-class-for-tuition-tutor-fit-guide",
+      "permanent": true
+    },
+    {
+      "source": "/tutor-matching-checklist-for-parents",
+      "destination": "/questions-parents-should-ask-before-hiring-tutor",
+      "permanent": true
+    },
+    {
+      "source": "/math-olympiad-preparation-school-students",
+      "destination": "/competitive-exams/olympiad-preparation",
+      "permanent": true
+    },
+    {
+      "source": "/choose-tuition-mode-home-online-group",
+      "destination": "/online-tuition-vs-home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/online-learning-tips",
+      "destination": "/online-tuition-setup-checklist",
+      "permanent": true
+    },
+    {
+      "source": "/cbse-board-exam-home-tuition-guide",
+      "destination": "/boards/cbse-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-of-home-tuition",
+      "destination": "/home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/best-home-tuition-services-india",
+      "destination": "/home-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/home-tutor-near-me-cbse-students",
+      "destination": "/tutors-near-me",
+      "permanent": true
+    },
+    {
+      "source": "/boards/class-10-board-tuition",
+      "destination": "/classes/class-10-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/boards/class-12-board-tuition",
+      "destination": "/classes/class-12-tuition",
+      "permanent": true
+    },
+    {
+      "source": "/locations",
+      "destination": "/cities",
+      "permanent": true
+    },
+    {
+      "source": "/courses",
+      "destination": "/subjects",
+      "permanent": true
     }
   ],
   "headers": [
