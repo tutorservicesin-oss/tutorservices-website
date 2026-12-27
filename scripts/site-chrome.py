@@ -19,7 +19,7 @@ SKIP_FILES = {"google4e98645dcf787467.html"}
 
 NAV_LINKS = [
     ("/", "Home"),
-    ("/locations", "Locations"),
+    ("/cities", "Locations"),
     ("/online-tuition", "Online Classes"),
     ("/about", "About"),
     ("/blog", "Blog"),
@@ -34,7 +34,7 @@ def section_for(rel):
     if url == "/":
         return "/"
     if url == "/locations" or url == "/cities" or url.startswith("/cities/") or url == "/tutors-near-me":
-        return "/locations"
+        return "/cities"
     if url == "/online-tuition":
         return "/online-tuition"
     if url == "/about":
@@ -78,7 +78,7 @@ FOOTER_HTML = (
         ("/cities/delhi/connaught-place-home-tuition", "Connaught Place"),
         ("/cities/delhi/malviya-nagar-saket-home-tuition", "Malviya Nagar and Saket"),
         ("/cities/delhi/janakpuri-home-tuition", "Janakpuri"),
-        ("/locations", "View All Locations"),
+        ("/cities", "View All Locations"),
     ], "col-6 col-lg-3")
     + links("Classes &amp; Courses", [
         ("/classes/class-1-to-5-tuition", "Class 1 to 5 Tuition"),

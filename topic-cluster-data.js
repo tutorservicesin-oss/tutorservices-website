@@ -4,15 +4,15 @@ const clusters = {
     pillarFile: 'home-tuition.html',
     description: 'Personal tutor matching, benefits, selection guidance and local availability.',
     members: [
-      ['benefits-of-home-tuition.html', 'Benefits of home tuition', 'Understand where personal attention can help.'],
-      ['best-home-tuition-services-india.html', 'Choosing a home tuition service', 'Compare tutors and evaluate a demo.'],
+      ['tutors-near-me.html', 'Find a tutor near you', 'What to share, how to check a tutor and home-visit safety.'],
+      ['home-tuition-fees.html', 'Home tuition fees', 'What affects the fee and how to discuss it with a tutor.'],
       ['how-we-verify-tutors.html', 'How TutorServices reviews tutors', 'Understand profile review, conditional checks and family responsibilities.'],
       ['tutor-code-of-conduct.html', 'Tutor Code of Conduct', 'Review professional standards for safety, preparation, communication and confidentiality.'],
       ['editorial-policy.html', 'TutorServices Editorial Policy', 'Understand how educational content is drafted, checked, corrected and updated.'],
       ['privacy-policy.html', 'TutorServices Privacy Policy', 'Understand enquiry data, analytics, external services and correction requests.'],
       ['terms-and-conditions.html', 'TutorServices Terms and Conditions', 'Review website rules, user responsibilities and service limitations.'],
       ['frequently-asked-questions.html', 'TutorServices frequently asked questions', 'Review matching, fees, demos, registrations and service policies.'],
-      ['locations.html', 'Home tuition locations', 'Check Delhi areas and online alternatives.'],
+      ['cities.html', 'Home tuition locations', 'Check Delhi NCR areas and online alternatives.'],
       ['student-registration.html', 'Request a home tutor', 'Share class, board, subjects and locality.']
     ],
     related: ['classes', 'cities']
@@ -22,8 +22,8 @@ const clusters = {
     pillarFile: 'online-tuition.html',
     description: 'Live online classes, learning setup, tutor selection and effective study routines.',
     members: [
-      ['online-learning-tips.html', 'Online learning tips', 'Prepare, participate and revise effectively.'],
-      ['courses.html', 'Online subjects and courses', 'Browse academic and skill-learning options.'],
+      ['online-tuition-setup-checklist.html', 'Online tuition setup and class habits', 'Prepare the device and space, participate and revise effectively.'],
+      ['subjects.html', 'Online subjects', 'Browse academic and skill-learning options.'],
       ['student-registration.html', 'Request an online tutor', 'Submit class, subject and timing details.'],
       ['spoken-english-practice-routine-beginners.html', 'Online spoken English practice', 'Build fluency through guided conversation.']
     ],
@@ -40,7 +40,6 @@ const clusters = {
       ['subjects/physics-tuition.html', 'Physics tuition', 'Strengthen concepts, numericals and exam preparation.'],
       ['subjects/chemistry-tuition.html', 'Chemistry tuition', 'Build concepts, reactions, numericals and exam readiness.'],
       ['subjects/biology-tuition.html', 'Biology tuition', 'Build concepts, diagrams, recall and exam readiness.'],
-      ['courses.html', 'Browse current subject options', 'Review academic, language, commerce and technology courses.'],
       ['spoken-english-practice-routine-beginners.html', 'Spoken English guide', 'Improve speaking, listening and vocabulary.'],
       ['class-10-board-exam-preparation.html', 'Class 10 subject preparation', 'Plan revision across board subjects.'],
       ['student-registration.html', 'Request a subject tutor', 'State the exact subject and learning goal.']
@@ -55,8 +54,8 @@ const clusters = {
       ['boards/cbse-tuition.html', 'CBSE tuition', 'Find NCERT-aligned home and online tuition for Classes 1 to 12.'],
       ['boards/icse-tuition.html', 'ICSE tuition', 'Build detailed subject knowledge, analytical skills and precise written expression.'],
       ['boards/state-board-tuition.html', 'State Board tuition', 'Find support aligned with regional syllabi, textbooks, languages and examinations.'],
-      ['boards/class-10-board-tuition.html', 'Class 10 board tuition', 'Find subject support, regular testing and examination-focused tuition for the board year.'],
-      ['boards/class-12-board-tuition.html', 'Class 12 board tuition', 'Find stream-specific subject experts, mock tests and university-ready board preparation.']
+      ['classes/class-10-tuition.html', 'Class 10 tuition and board preparation', 'Find subject support, regular testing and examination-focused tuition for the board year.'],
+      ['classes/class-12-tuition.html', 'Class 12 tuition and board preparation', 'Find stream-specific subject experts, mock tests and university-ready board preparation.']
     ],
     related: ['subjects', 'classes', 'exams']
   },
@@ -71,7 +70,7 @@ const clusters = {
       ['classes/class-10-tuition.html', 'Class 10 tuition', 'Combine year-round subject learning, revision and steady board-year academic support.'],
       ['classes/class-11-tuition.html', 'Class 11 tuition', 'Build stream-specific concepts and senior-secondary study methods for higher-level learning.'],
       ['classes/class-12-tuition.html', 'Class 12 tuition', 'Balance final-year academics, boards, admissions and entrance-compatible subject learning.'],
-      ['courses.html', 'Subjects for every class', 'Match subjects to the student’s current level.'],
+      ['subjects.html', 'Subjects for every class', 'Match subjects to the student’s current level.'],
       ['class-10-board-exam-preparation.html', 'Class 10 preparation', 'Build a focused board-exam plan.'],
       ['exam-preparation.html', 'Exam support by class', 'Combine concepts, revision and practice tests.'],
       ['student-registration.html', 'Request class-based support', 'Share class, board and weak subjects.']
@@ -84,8 +83,8 @@ const clusters = {
     description: 'School tests, board examinations and competitive-exam foundation support.',
     members: [
       ['class-10-board-exam-preparation.html', 'Class 10 board exam plan', 'Use revision cycles, papers and error logs.'],
-      ['courses.html', 'Exam subjects', 'Find support for mathematics, science, commerce and languages.'],
-      ['online-learning-tips.html', 'Online exam preparation', 'Use online lessons actively and consistently.'],
+      ['subjects.html', 'Exam subjects', 'Find support for mathematics, science, commerce and languages.'],
+      ['online-tuition-setup-checklist.html', 'Online exam preparation', 'Use online lessons actively and consistently.'],
       ['student-registration.html', 'Request exam coaching', 'State the exam, subjects and target date.']
     ],
     related: ['classes', 'subjects']
@@ -123,8 +122,7 @@ const clusters = {
       ['cities/delhi/south-delhi-home-tuition.html', 'Home tuition in South Delhi', 'Review supported neighbourhoods, subjects, classes, boards and local tutor matching.'],
       ['cities/delhi/dwarka-home-tuition.html', 'Home tuition in Dwarka', 'Review sector-based availability, subjects, classes, boards and tutor matching.'],
       ['cities/delhi/rohini-home-tuition.html', 'Home tuition in Rohini', 'Explore supported sectors, academic pathways and tutor-matching guidance.'],
-      ['cities/delhi/connaught-place-home-tuition.html', 'Home tuition in Connaught Place', 'Explore Central Delhi academic, language and practical learning support.'],
-      ['locations.html', 'Delhi tuition service areas', 'Review current Delhi localities and location-based tutor matching guidance.']
+      ['cities/delhi/connaught-place-home-tuition.html', 'Home tuition in Connaught Place', 'Explore Central Delhi academic, language and practical learning support.']
     ],
     related: ['homeTuition', 'onlineTuition']
   }
@@ -132,8 +130,6 @@ const clusters = {
 
 const pageCluster = {
   'home-tuition.html': 'homeTuition',
-  'benefits-of-home-tuition.html': 'homeTuition',
-  'best-home-tuition-services-india.html': 'homeTuition',
   'how-we-verify-tutors.html': 'homeTuition',
   'tutor-code-of-conduct.html': 'homeTuition',
   'editorial-policy.html': 'homeTuition',
@@ -141,7 +137,6 @@ const pageCluster = {
   'terms-and-conditions.html': 'homeTuition',
   'frequently-asked-questions.html': 'homeTuition',
   'online-tuition.html': 'onlineTuition',
-  'online-learning-tips.html': 'onlineTuition',
   'subjects.html': 'subjects',
   'subjects/mathematics-tuition.html': 'subjects',
   'subjects/science-tuition.html': 'subjects',
@@ -149,13 +144,10 @@ const pageCluster = {
   'subjects/physics-tuition.html': 'subjects',
   'subjects/chemistry-tuition.html': 'subjects',
   'subjects/biology-tuition.html': 'subjects',
-  'courses.html': 'subjects',
   'boards.html': 'boards',
   'boards/cbse-tuition.html': 'boards',
   'boards/icse-tuition.html': 'boards',
   'boards/state-board-tuition.html': 'boards',
-  'boards/class-10-board-tuition.html': 'boards',
-  'boards/class-12-board-tuition.html': 'boards',
   'classes.html': 'classes',
   'classes/class-1-to-5-tuition.html': 'classes',
   'classes/class-6-to-8-tuition.html': 'classes',
@@ -179,8 +171,7 @@ const pageCluster = {
   'cities/delhi/south-delhi-home-tuition.html': 'cities',
   'cities/delhi/dwarka-home-tuition.html': 'cities',
   'cities/delhi/rohini-home-tuition.html': 'cities',
-  'cities/delhi/connaught-place-home-tuition.html': 'cities',
-  'locations.html': 'cities'
+  'cities/delhi/connaught-place-home-tuition.html': 'cities'
 };
 
 module.exports = { clusters, pageCluster };
