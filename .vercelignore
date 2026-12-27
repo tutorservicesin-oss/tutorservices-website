@@ -11,7 +11,7 @@
 /seo-redirect-map.json
 
 # Internal tooling and automation (run locally or on GitHub, never served).
-# A leading / means root folder only, so api/trigger-daily-blogs.js stays deployed.
+# A leading / means root folder only.
 /scripts/
 /marketing/
 /v11/
@@ -19,8 +19,6 @@
 /.claude/
 *.py
 *.mjs
-/daily-blogs.yml
-/trigger-daily-blogs.js
 /audit-*.js
 /build-*.js
 /generate-*.js
