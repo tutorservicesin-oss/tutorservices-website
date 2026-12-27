@@ -111,3 +111,4 @@ Ranked list and method: /mnt/project-files/seo/common-searches-ranked-2026-12-26
 | science tutor near me | /subjects/science-tuition |
 | home tutor for kids in Gurgaon / Noida, home tuition fees in Gurgaon / Noida | /cities/gurugram, /cities/noida |
 | home tutor for nursery / LKG / UKG near me, pre-primary tuition (owner confirmed 27 Dec 2026 that pre-primary is taught) | /classes/class-1-to-5-tuition (also named on /tutors-near-me, /home-tuition, Gurgaon and Noida kids FAQs) |
+| home tuition in Delhi Cantt (owner confirmed 27 Dec 2026) | /cities/delhi (South West zone list + FAQ), /cities/delhi/dwarka-home-tuition (FAQ) |
