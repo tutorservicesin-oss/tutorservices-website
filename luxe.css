@@ -778,3 +778,6 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 /* one shared footer: phone and email under the brand line */
 .site-footer .footer-contact a { display: block; padding: .25rem 0 !important; }
 .site-footer .footer-bottom { margin-top: 2.5rem; }
+
+/* Hidden form fields (e.g. the hourly fee box until "Hourly" is picked). Bootstrap utility not otherwise loaded. */
+.d-none { display: none !important; }

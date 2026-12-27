@@ -96,7 +96,7 @@ const declarationReplacements = [
   ['background: var(--white);\n  overflow-x: hidden;', 'background: var(--background);\n  overflow-x: hidden;'],
   ['a { color: inherit;', 'a { color: inherit;'],
   ['background: rgba(255, 255, 255, 0.88);', 'background: rgba(11, 18, 40, 0.92);'],
-  ['.navbar-toggler-icon::before { content: "â˜°"; color: var(--blue);', '.navbar-toggler-icon::before { content: "â˜°"; color: var(--primary);'],
+  ['.navbar-toggler-icon::before { content: "\\2630"; color: var(--blue);', '.navbar-toggler-icon::before { content: "\\2630"; color: var(--primary);'],
   ['.navbar-brand { display: flex; align-items: center; gap: .65rem; color: var(--blue);', '.navbar-brand { display: flex; align-items: center; gap: .65rem; color: var(--text-primary);'],
   ['.nav-link { color: var(--blue);', '.nav-link { color: var(--text-secondary);'],
   ['background: var(--white); color: var(--blue);', 'background: var(--surface); color: var(--primary);'],

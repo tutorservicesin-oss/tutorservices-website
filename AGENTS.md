@@ -90,6 +90,15 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 - **No meta keywords tags** (removed sitewide). Keep meta descriptions around 120 to 155 characters.
 - `scripts/generate-location-blogs.mjs` is retired (it produced the duplicate location guides).
 
+## Deep audit fixes (27 Dec 2026)
+
+- `404.html` is the branded "page not found" page (noindex). Vercel serves it for any missing URL. Keep its header and footer in step with the rest of the site.
+- Phone and app icons: `assets/apple-touch-icon.png` (180px), `assets/icon-192.png` and `assets/icon-512.png`, made from `assets/tutor-services-logo.jpeg` (1024px). Pages link the 180px icon.
+- The menu icon in `style.min.css` and `style-home.min.css` is written as the escape `\2630`, not a raw character, so it can't turn into garbled text again.
+- `.d-none` lives in `luxe.css`; the registration forms use it to hide the hourly fee box until "Hourly" is picked.
+- Never show made-up numbers (the "98% parent satisfaction" and "50+ cities" boxes were removed from the student form).
+- When you add an `<img>`, write the width and height in the same proportion as the real file, and use the `.webp` copy.
+
 ## Answer engines and IndexNow (since 20 Dec 2026)
 
 - Every main page opens with a short "Quick answer" box (40 to 60 words) right under the hero or at the top of the article. Keep it there and keep it factual when editing a page.
