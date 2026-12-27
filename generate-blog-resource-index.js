@@ -46,7 +46,8 @@ const groups = [
       'sacrificing-gaining-ratio-class-12', 'forfeiture-and-reissue-of-shares-class-12', 'money-multiplier-credit-creation-class-12',
       'revaluation-account-class-12', 'issue-of-debentures-class-12', 'investment-multiplier-class-12',
       'comparative-common-size-statements-class-12', 'balance-of-payments-class-12', 'consumer-equilibrium-utility-analysis',
-      'dissolution-realisation-account-class-12', 'interest-on-drawings-calculation-class-12', 'government-budget-deficits-class-12', 'depreciation-slm-wdv-class-11'
+      'dissolution-realisation-account-class-12', 'interest-on-drawings-calculation-class-12', 'government-budget-deficits-class-12', 'depreciation-slm-wdv-class-11',
+      'excess-deficient-demand-class-12', 'bank-reconciliation-statement-class-11', 'quadratic-equations-class-10'
     ]
   },
   {
