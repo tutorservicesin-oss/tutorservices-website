@@ -166,6 +166,7 @@
       var iv = row.querySelector(".pt-int").value.trim();
       var im = parseFloat(row.querySelector(".pt-intmax").value) || 0;
       var tm = parseFloat(row.querySelector(".pt-thmax").value);
+      if (iv === "" && im > 0) { errors.push(name + ": enter the internal or practical marks (use the marks you expect if the school has not shared them yet)."); return; }
       var inn = iv === "" ? 0 : parseFloat(iv);
       if (!(tm > 0)) { errors.push(name + ": enter the theory paper's maximum marks."); return; }
       if (!(inn >= 0) || inn > im) { errors.push(name + ": internal marks must be between 0 and " + im + "."); return; }
