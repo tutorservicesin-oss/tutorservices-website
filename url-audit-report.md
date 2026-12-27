@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 
 ## Summary
 
-- Public pages audited: 158
-- Internal links audited: 9727
-- Unique canonical URLs: 158
+- Public pages audited: 165
+- Internal links audited: 10099
+- Unique canonical URLs: 165
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -26,6 +26,7 @@ Generated: 2026-12-26
 | `/accounting-ratios-class-12-formulas.html` | `/accounting-ratios-class-12-formulas` | Vercel 308 |
 | `/affordable-home-tuition-parent-guide.html` | `/affordable-home-tuition-parent-guide` | Vercel 308 |
 | `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
+| `/balance-of-payments-class-12.html` | `/balance-of-payments-class-12` | Vercel 308 |
 | `/banke-sharma-sir.html` | `/banke-sharma-sir` | Vercel 308 |
 | `/benefits-of-home-tuition.html` | `/benefits-of-home-tuition` | Vercel 308 |
 | `/best-home-tuition-services-india.html` | `/best-home-tuition-services-india` | Vercel 308 |
@@ -88,17 +89,20 @@ Generated: 2026-12-26
 | `/classes/class-12-tuition.html` | `/classes/class-12-tuition` | Vercel 308 |
 | `/classes/class-6-to-8-tuition.html` | `/classes/class-6-to-8-tuition` | Vercel 308 |
 | `/classes/class-9-tuition.html` | `/classes/class-9-tuition` | Vercel 308 |
+| `/comparative-common-size-statements-class-12.html` | `/comparative-common-size-statements-class-12` | Vercel 308 |
 | `/competitive-exams.html` | `/competitive-exams` | Vercel 308 |
 | `/competitive-exams/cuet-preparation.html` | `/competitive-exams/cuet-preparation` | Vercel 308 |
 | `/competitive-exams/jee-foundation.html` | `/competitive-exams/jee-foundation` | Vercel 308 |
 | `/competitive-exams/neet-foundation.html` | `/competitive-exams/neet-foundation` | Vercel 308 |
 | `/competitive-exams/olympiad-preparation.html` | `/competitive-exams/olympiad-preparation` | Vercel 308 |
 | `/computer-courses.html` | `/computer-courses` | Vercel 308 |
+| `/consumer-equilibrium-utility-analysis.html` | `/consumer-equilibrium-utility-analysis` | Vercel 308 |
 | `/contact.html` | `/contact` | Vercel 308 |
 | `/courses.html` | `/courses` | Vercel 308 |
 | `/cuet-english-preparation-class-12-students.html` | `/cuet-english-preparation-class-12-students` | Vercel 308 |
 | `/demo-class-for-tuition-tutor-fit-guide.html` | `/demo-class-for-tuition-tutor-fit-guide` | Vercel 308 |
 | `/demo-class-preparation-new-tutor.html` | `/demo-class-preparation-new-tutor` | Vercel 308 |
+| `/dissolution-realisation-account-class-12.html` | `/dissolution-realisation-account-class-12` | Vercel 308 |
 | `/economics-diagrams-labelling-class-11-12.html` | `/economics-diagrams-labelling-class-11-12` | Vercel 308 |
 | `/editorial-policy.html` | `/editorial-policy` | Vercel 308 |
 | `/english-grammar-mistakes-students-fix-early.html` | `/english-grammar-mistakes-students-fix-early` | Vercel 308 |
@@ -107,6 +111,7 @@ Generated: 2026-12-26
 | `/flexible-tuition-timings-for-students.html` | `/flexible-tuition-timings-for-students` | Vercel 308 |
 | `/forfeiture-and-reissue-of-shares-class-12.html` | `/forfeiture-and-reissue-of-shares-class-12` | Vercel 308 |
 | `/frequently-asked-questions.html` | `/frequently-asked-questions` | Vercel 308 |
+| `/government-budget-deficits-class-12.html` | `/government-budget-deficits-class-12` | Vercel 308 |
 | `/group-tuition.html` | `/group-tuition` | Vercel 308 |
 | `/hobby-classes.html` | `/hobby-classes` | Vercel 308 |
 | `/home-tuition-fees.html` | `/home-tuition-fees` | Vercel 308 |
@@ -122,6 +127,7 @@ Generated: 2026-12-26
 | `/how-we-verify-tutors.html` | `/how-we-verify-tutors` | Vercel 308 |
 | `/icse-english-preparation-school-students.html` | `/icse-english-preparation-school-students` | Vercel 308 |
 | `/index.html` | `/` | Vercel 308 |
+| `/interest-on-drawings-calculation-class-12.html` | `/interest-on-drawings-calculation-class-12` | Vercel 308 |
 | `/investment-multiplier-class-12.html` | `/investment-multiplier-class-12` | Vercel 308 |
 | `/issue-of-debentures-class-12.html` | `/issue-of-debentures-class-12` | Vercel 308 |
 | `/languages.html` | `/languages` | Vercel 308 |
@@ -157,6 +163,7 @@ Generated: 2026-12-26
 | `/spoken-english-practice-routine-beginners.html` | `/spoken-english-practice-routine-beginners` | Vercel 308 |
 | `/student-registration.html` | `/student-registration` | Vercel 308 |
 | `/study-timetable-for-school-students.html` | `/study-timetable-for-school-students` | Vercel 308 |
+| `/study-timetable-maker.html` | `/study-timetable-maker` | Vercel 308 |
 | `/subjects.html` | `/subjects` | Vercel 308 |
 | `/subjects/accountancy-tuition.html` | `/subjects/accountancy-tuition` | Vercel 308 |
 | `/subjects/biology-tuition.html` | `/subjects/biology-tuition` | Vercel 308 |

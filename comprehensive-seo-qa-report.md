@@ -1,13 +1,13 @@
 # Comprehensive SEO QA Report
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 
 ## Coverage
 
-- HTML pages: 158
-- Internal links checked: 9727
-- Canonical URLs: 158
-- JSON-LD blocks parsed: 158
+- HTML pages: 165
+- Internal links checked: 10099
+- Canonical URLs: 165
+- JSON-LD blocks parsed: 165
 - Orphan pages: 0
 - Maximum crawl depth: 2
 - Errors: 0

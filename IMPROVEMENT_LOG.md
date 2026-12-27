@@ -237,3 +237,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Internal linking: the two Economics guides with the fewest inbound links (`consumer-equilibrium-utility-analysis` with 3, `balance-of-payments-class-12` with 4) each gained two more links from closely related guides' "Related TutorServices pages" block: consumer equilibrium from the price elasticity numericals and Economics diagrams guides; balance of payments from the money multiplier and national income numericals guides. Helps students move between connected topics and gives search engines more paths. No content, schema, dates or URLs changed.
 - Result: SEO audit 0 errors/0 warnings (162 pages, 9,941 links), topic clusters valid, URL audit and structured data pass (1 warning, unchanged). Trust-signals and validate-ai-content failures are the same older template rules, not affected by link-only edits.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-27 (second run)
+- Internal linking: the two newest Class 12 guides with the fewest inbound links (`dissolution-realisation-account-class-12`, `government-budget-deficits-class-12`, 4 each) gained two more links each from related guides' "Related TutorServices pages" block: dissolution from the revaluation account and sacrificing/gaining ratio guides; government budget from the national income numericals and balance of payments guides. No content, schema, dates or URLs changed.
+- Result: SEO audit 0 errors/0 warnings (165 pages, 10,099 links), topic clusters valid, URL audit passes.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
