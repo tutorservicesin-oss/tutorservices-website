@@ -60,11 +60,14 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Home tuition in Shahdara and Dilshad Garden](https://www.tutorservices.in/cities/delhi/shahdara-dilshad-garden-home-tuition)
 - [Home tuition in Vasant Kunj and Vasant Vihar](https://www.tutorservices.in/cities/delhi/vasant-kunj-vasant-vihar-home-tuition)
 - [Home tuition in Greater Kailash and Lajpat Nagar](https://www.tutorservices.in/cities/delhi/greater-kailash-lajpat-nagar-home-tuition)
+- [Home tuition in Sarita Vihar, Jasola and Okhla](https://www.tutorservices.in/cities/delhi/sarita-vihar-jasola-okhla-home-tuition)
 - [Home tuition in Karol Bagh and Rajinder Nagar](https://www.tutorservices.in/cities/delhi/karol-bagh-rajinder-nagar-home-tuition)
 - [Home tuition in Pitampura and Shalimar Bagh](https://www.tutorservices.in/cities/delhi/pitampura-home-tuition)
 - [Home tuition in Rajouri Garden and Punjabi Bagh](https://www.tutorservices.in/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition)
 - [Home tuition in Rohini](https://www.tutorservices.in/cities/delhi/rohini-home-tuition)
 - [Home tuition in Noida](https://www.tutorservices.in/cities/noida)
+- [Home tuition in central Noida, Sectors 15 to 62](https://www.tutorservices.in/cities/noida/central-noida-home-tuition)
+- [Home tuition on the Noida Expressway and Sectors 75 to 79](https://www.tutorservices.in/cities/noida/noida-expressway-home-tuition)
 - [Home tuition in Noida Extension (Greater Noida West) and Gaur City](https://www.tutorservices.in/cities/noida/noida-extension-home-tuition)
 - [Home tuition in Greater Noida](https://www.tutorservices.in/home-tuition-in-greater-noida-guide)
 - [Home tuition in Gurugram](https://www.tutorservices.in/cities/gurugram)
@@ -74,6 +77,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Home tuition in Indirapuram, Vaishali and Vasundhara](https://www.tutorservices.in/cities/ghaziabad/indirapuram-home-tuition)
 - [Home tuition in Raj Nagar Extension](https://www.tutorservices.in/cities/ghaziabad/raj-nagar-extension-home-tuition)
 - [Home tuition in Faridabad](https://www.tutorservices.in/cities/faridabad)
+- [Home tuition in NIT, Old Faridabad and Ballabhgarh](https://www.tutorservices.in/cities/faridabad/nit-old-faridabad-home-tuition)
 - [Home tuition in Greater Faridabad (Neharpar)](https://www.tutorservices.in/cities/faridabad/greater-faridabad-home-tuition)
 
 ## Tuition by class

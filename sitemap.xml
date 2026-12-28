@@ -331,6 +331,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.tutorservices.in/cities/delhi/sarita-vihar-jasola-okhla-home-tuition</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tutorservices.in/cities/delhi/shahdara-dilshad-garden-home-tuition</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -357,6 +363,12 @@
   <url>
     <loc>https://www.tutorservices.in/cities/faridabad/greater-faridabad-home-tuition</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tutorservices.in/cities/faridabad/nit-old-faridabad-home-tuition</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -399,6 +411,18 @@
   <url>
     <loc>https://www.tutorservices.in/cities/noida</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tutorservices.in/cities/noida/central-noida-home-tuition</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tutorservices.in/cities/noida/noida-expressway-home-tuition</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
