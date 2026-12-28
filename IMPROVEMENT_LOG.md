@@ -263,3 +263,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Owner confirmed on 28 Dec that families can ask for a female tutor. New page `/female-home-tutor` explains how to ask (Additional Requirement box), that no reason is needed, honest availability and options if none fits, what tutor checks cover (links to how-we-verify-tutors), safety habits and areas. No counts or promises.
 - FAQ "Can I get a female home tutor in ...?" (visible + JSON-LD) added to the Gurugram, Noida, Ghaziabad and Faridabad hubs and their 6 area pages; existing female-tutor answers on 10 pages now link to the new page.
 - Gurugram and Ghaziabad hubs gained an "area pages" card block (like Noida and Faridabad). Sitemap 156 URLs; checks pass.
+
+## 2026-12-28 (manual session: two Gurugram area pages)
+- New `/cities/gurugram/dlf-city-mg-road-home-tuition` (DLF Phase 1 to 5, Cyber City, MG Road, Sikanderpur, Sushant Lok; Rapid Metro and Yellow Line stations from Wikipedia; Millennium City Centre renamed from HUDA City Centre in July 2023) and `/cities/gurugram/old-gurugram-palam-vihar-home-tuition` (old city west of NH-48, Sectors 4 to 23, New Colony, Civil Lines, Palam Vihar; HBSE noted).
+- Linked from the Gurugram hub area cards, Golf Course Road, Dwarka Expressway, Dwarka (Delhi), Malviya Nagar and Saket, blog index and llms.txt. Sitemap 158 URLs.
+- Fixed three icons that showed blank (fa-train, fa-store, fa-child are not in the Font Awesome subset) on the new Noida and female tutor pages.
