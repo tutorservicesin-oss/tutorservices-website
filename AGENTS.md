@@ -91,6 +91,8 @@ Based on the 13 Dec 2026 SEO health check, pages that competed for the same sear
 - `scripts/generate-location-blogs.mjs` is retired (it produced the duplicate location guides).
 - **27 Dec 2026 merge:** 16 more pages were folded into their main page (fees, verification, demo class, hiring questions, olympiad, tuition mode, online setup, CBSE board revision, home tuition benefits/choosing, CBSE near me, Class 10 and 12 board tuition into the class pages, `/locations` into `/cities`, `/courses` into `/subjects`). The header and footer "Locations" links now go to `/cities`. Before adding a new guide, check that no main page already answers the same question.
 
+- **28 Dec 2026:** new area pages for central Noida, the Noida Expressway, NIT and Old Faridabad, Sarita Vihar/Jasola/Okhla, DLF City and MG Road, and old Gurugram and Palam Vihar (transit facts sourced in `IMPROVEMENT_LOG.md`). Keep area pages distinct: under about 25% shared text with any other area page. `/female-home-tutor` is the main page for female tutor requests (owner confirmed 28 Dec); female-tutor FAQs elsewhere link to it.
+
 ## Deep audit fixes (27 Dec 2026)
 
 - `404.html` is the branded "page not found" page (noindex). Vercel serves it for any missing URL. Keep its header and footer in step with the rest of the site.
