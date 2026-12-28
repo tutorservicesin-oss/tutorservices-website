@@ -258,3 +258,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - New area pages for parts of Delhi NCR that had no page of their own: `/cities/noida/central-noida-home-tuition` (Sectors 15 to 62, Blue Line), `/cities/noida/noida-expressway-home-tuition` (expressway societies and Sectors 75 to 79, Aqua Line), `/cities/faridabad/nit-old-faridabad-home-tuition` (NIT, Old Faridabad, Mathura Road sectors, Ballabhgarh, Violet Line) and `/cities/delhi/sarita-vihar-jasola-okhla-home-tuition` (South East Delhi, Violet and Magenta Lines).
 - Transit facts from Wikipedia (Noida Metro stations list; Violet Line) and housing.com (Blue and Magenta Line station order). No fees, office, reviews or counts claimed. Each page about 15% shared text with the others (8-word shingles).
 - Linked from the Noida, Faridabad and Delhi hubs (new "area pages" cards and zone list), neighbouring area pages, blog index, llms.txt. Sitemap 155 URLs. All checks pass.
+
+## 2026-12-28 (manual session: female tutor on request)
+- Owner confirmed on 28 Dec that families can ask for a female tutor. New page `/female-home-tutor` explains how to ask (Additional Requirement box), that no reason is needed, honest availability and options if none fits, what tutor checks cover (links to how-we-verify-tutors), safety habits and areas. No counts or promises.
+- FAQ "Can I get a female home tutor in ...?" (visible + JSON-LD) added to the Gurugram, Noida, Ghaziabad and Faridabad hubs and their 6 area pages; existing female-tutor answers on 10 pages now link to the new page.
+- Gurugram and Ghaziabad hubs gained an "area pages" card block (like Noida and Faridabad). Sitemap 156 URLs; checks pass.
