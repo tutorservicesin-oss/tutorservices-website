@@ -248,3 +248,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Unique sections and FAQs from each retired page were moved into the main page (FAQ JSON-LD kept in sync). No fee amounts or ranges added.
 - Internal links site-wide now point to the main pages; header/footer "Locations" -> `/cities` (`scripts/site-chrome.py`); topic-cluster data, blog index generator, sitemap generator and llms.txt updated. Sitemap 149 URLs.
 - Checks: structured data, SEO audit, URL audit and topic clusters pass; trust-signal and AI-content failures are pre-existing and fewer than before.
+
+## 2026-12-28
+- Internal linking: two parent-facing guides with the fewest inbound links gained two more each, from related guides' "Related TutorServices pages" block: `home-tuition-for-weak-students` (from the board exam stress guide and the questions-to-ask-before-hiring guide) and `academic-coaching-vs-tuition-parent-guide` (from the one-to-one vs group guide and the home tuition vs coaching centre guide). Helps parents move between connected questions and gives search engines more paths. No content, schema, dates or URLs changed.
+- Result: SEO audit 0 errors/0 warnings (151 pages, 9,327 links), topic clusters valid, URL audit and structured data pass (1 warning, unchanged). Trust-signals and validate-ai-content failures are the same older template rules, unaffected by link-only edits.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
