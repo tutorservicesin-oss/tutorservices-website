@@ -268,3 +268,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - New `/cities/gurugram/dlf-city-mg-road-home-tuition` (DLF Phase 1 to 5, Cyber City, MG Road, Sikanderpur, Sushant Lok; Rapid Metro and Yellow Line stations from Wikipedia; Millennium City Centre renamed from HUDA City Centre in July 2023) and `/cities/gurugram/old-gurugram-palam-vihar-home-tuition` (old city west of NH-48, Sectors 4 to 23, New Colony, Civil Lines, Palam Vihar; HBSE noted).
 - Linked from the Gurugram hub area cards, Golf Course Road, Dwarka Expressway, Dwarka (Delhi), Malviya Nagar and Saket, blog index and llms.txt. Sitemap 158 URLs.
 - Fixed three icons that showed blank (fa-train, fa-store, fa-child are not in the Font Awesome subset) on the new Noida and female tutor pages.
+
+## 2026-12-29
+- Internal linking: three Class 12 Accountancy guides with the fewest inbound links gained more, from related guides' "Related TutorServices pages" block: `comparative-common-size-statements-class-12` (from accounting ratios and cash flow statement guides), `issue-of-debentures-class-12` (from accounting ratios and forfeiture/reissue of shares), `interest-on-drawings-calculation-class-12` (from profit and loss appropriation and goodwill valuation). No content, schema, dates or URLs changed.
+- Result: SEO audit 0 errors/0 warnings, topic clusters valid, URL audit and structured data pass (1 warning, unchanged). Trust-signals and validate-ai-content failures are the same older template rules (tutors-near-me, tutor-code-of-conduct), unchanged.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
