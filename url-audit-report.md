@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-27
+Generated: 2026-12-30
 
 ## Summary
 
-- Public pages audited: 150
-- Internal links audited: 9245
-- Unique canonical URLs: 150
+- Public pages audited: 162
+- Internal links audited: 10112
+- Unique canonical URLs: 162
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -26,6 +26,7 @@ Generated: 2026-12-27
 | `/accounting-ratios-class-12-formulas.html` | `/accounting-ratios-class-12-formulas` | Vercel 308 |
 | `/after-school-home-tuition-support-students.html` | `/after-school-home-tuition-support-students` | Vercel 308 |
 | `/balance-of-payments-class-12.html` | `/balance-of-payments-class-12` | Vercel 308 |
+| `/bank-reconciliation-statement-class-11.html` | `/bank-reconciliation-statement-class-11` | Vercel 308 |
 | `/banke-sharma-sir.html` | `/banke-sharma-sir` | Vercel 308 |
 | `/biology-diagram-practice-class-10-12.html` | `/biology-diagram-practice-class-10-12` | Vercel 308 |
 | `/blog.html` | `/blog` | Vercel 308 |
@@ -47,6 +48,7 @@ Generated: 2026-12-27
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
 | `/cities/delhi/dwarka-home-tuition.html` | `/cities/delhi/dwarka-home-tuition` | Vercel 308 |
 | `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition.html` | `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition` | Vercel 308 |
+| `/cities/delhi/green-park-hauz-khas-home-tuition.html` | `/cities/delhi/green-park-hauz-khas-home-tuition` | Vercel 308 |
 | `/cities/delhi/janakpuri-home-tuition.html` | `/cities/delhi/janakpuri-home-tuition` | Vercel 308 |
 | `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition.html` | `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition.html` | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition` | Vercel 308 |
@@ -57,18 +59,24 @@ Generated: 2026-12-27
 | `/cities/delhi/pitampura-home-tuition.html` | `/cities/delhi/pitampura-home-tuition` | Vercel 308 |
 | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition.html` | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition` | Vercel 308 |
 | `/cities/delhi/rohini-home-tuition.html` | `/cities/delhi/rohini-home-tuition` | Vercel 308 |
+| `/cities/delhi/sarita-vihar-jasola-okhla-home-tuition.html` | `/cities/delhi/sarita-vihar-jasola-okhla-home-tuition` | Vercel 308 |
 | `/cities/delhi/shahdara-dilshad-garden-home-tuition.html` | `/cities/delhi/shahdara-dilshad-garden-home-tuition` | Vercel 308 |
 | `/cities/delhi/south-delhi-home-tuition.html` | `/cities/delhi/south-delhi-home-tuition` | Vercel 308 |
 | `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition.html` | `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition` | Vercel 308 |
 | `/cities/faridabad.html` | `/cities/faridabad` | Vercel 308 |
 | `/cities/faridabad/greater-faridabad-home-tuition.html` | `/cities/faridabad/greater-faridabad-home-tuition` | Vercel 308 |
+| `/cities/faridabad/nit-old-faridabad-home-tuition.html` | `/cities/faridabad/nit-old-faridabad-home-tuition` | Vercel 308 |
 | `/cities/ghaziabad.html` | `/cities/ghaziabad` | Vercel 308 |
 | `/cities/ghaziabad/indirapuram-home-tuition.html` | `/cities/ghaziabad/indirapuram-home-tuition` | Vercel 308 |
 | `/cities/ghaziabad/raj-nagar-extension-home-tuition.html` | `/cities/ghaziabad/raj-nagar-extension-home-tuition` | Vercel 308 |
 | `/cities/gurugram.html` | `/cities/gurugram` | Vercel 308 |
+| `/cities/gurugram/dlf-city-mg-road-home-tuition.html` | `/cities/gurugram/dlf-city-mg-road-home-tuition` | Vercel 308 |
 | `/cities/gurugram/dwarka-expressway-home-tuition.html` | `/cities/gurugram/dwarka-expressway-home-tuition` | Vercel 308 |
 | `/cities/gurugram/golf-course-road-home-tuition.html` | `/cities/gurugram/golf-course-road-home-tuition` | Vercel 308 |
+| `/cities/gurugram/old-gurugram-palam-vihar-home-tuition.html` | `/cities/gurugram/old-gurugram-palam-vihar-home-tuition` | Vercel 308 |
 | `/cities/noida.html` | `/cities/noida` | Vercel 308 |
+| `/cities/noida/central-noida-home-tuition.html` | `/cities/noida/central-noida-home-tuition` | Vercel 308 |
+| `/cities/noida/noida-expressway-home-tuition.html` | `/cities/noida/noida-expressway-home-tuition` | Vercel 308 |
 | `/cities/noida/noida-extension-home-tuition.html` | `/cities/noida/noida-extension-home-tuition` | Vercel 308 |
 | `/class-10-board-exam-preparation.html` | `/class-10-board-exam-preparation` | Vercel 308 |
 | `/class-10-science-revision-private-tutor-plan.html` | `/class-10-science-revision-private-tutor-plan` | Vercel 308 |
@@ -94,12 +102,15 @@ Generated: 2026-12-27
 | `/contact.html` | `/contact` | Vercel 308 |
 | `/cuet-english-preparation-class-12-students.html` | `/cuet-english-preparation-class-12-students` | Vercel 308 |
 | `/demo-class-for-tuition-tutor-fit-guide.html` | `/demo-class-for-tuition-tutor-fit-guide` | Vercel 308 |
+| `/depreciation-slm-wdv-class-11.html` | `/depreciation-slm-wdv-class-11` | Vercel 308 |
 | `/dissolution-realisation-account-class-12.html` | `/dissolution-realisation-account-class-12` | Vercel 308 |
 | `/economics-diagrams-labelling-class-11-12.html` | `/economics-diagrams-labelling-class-11-12` | Vercel 308 |
 | `/editorial-policy.html` | `/editorial-policy` | Vercel 308 |
 | `/english-grammar-mistakes-students-fix-early.html` | `/english-grammar-mistakes-students-fix-early` | Vercel 308 |
 | `/english-tuition-writing-skills-students.html` | `/english-tuition-writing-skills-students` | Vercel 308 |
 | `/exam-preparation.html` | `/exam-preparation` | Vercel 308 |
+| `/excess-deficient-demand-class-12.html` | `/excess-deficient-demand-class-12` | Vercel 308 |
+| `/female-home-tutor.html` | `/female-home-tutor` | Vercel 308 |
 | `/flexible-tuition-timings-for-students.html` | `/flexible-tuition-timings-for-students` | Vercel 308 |
 | `/forfeiture-and-reissue-of-shares-class-12.html` | `/forfeiture-and-reissue-of-shares-class-12` | Vercel 308 |
 | `/frequently-asked-questions.html` | `/frequently-asked-questions` | Vercel 308 |
@@ -142,6 +153,7 @@ Generated: 2026-12-27
 | `/privacy-policy.html` | `/privacy-policy` | Vercel 308 |
 | `/private-tutor-for-better-study-habits.html` | `/private-tutor-for-better-study-habits` | Vercel 308 |
 | `/profit-and-loss-appropriation-account-class-12.html` | `/profit-and-loss-appropriation-account-class-12` | Vercel 308 |
+| `/quadratic-equations-class-10.html` | `/quadratic-equations-class-10` | Vercel 308 |
 | `/questions-parents-should-ask-before-hiring-tutor.html` | `/questions-parents-should-ask-before-hiring-tutor` | Vercel 308 |
 | `/regular-tuition-assessments-improve-learning.html` | `/regular-tuition-assessments-improve-learning` | Vercel 308 |
 | `/revaluation-account-class-12.html` | `/revaluation-account-class-12` | Vercel 308 |
