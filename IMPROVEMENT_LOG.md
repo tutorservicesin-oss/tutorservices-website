@@ -278,3 +278,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Internal linking: the Class 11 and 12 guides with the fewest inbound links gained more, from related guides' "Related TutorServices pages" block: `bank-reconciliation-statement-class-11` and `depreciation-slm-wdv-class-11` (from the journal/ledger/trial balance guide and each other), `excess-deficient-demand-class-12` (from the investment multiplier and Economics diagrams guides). No content, schema, dates or URLs changed.
 - Result: SEO audit 0 errors (162 pages, 10,112 links), topic clusters valid, URL audit passes. Trust-signals and validate-ai-content failures are the same older template rules (tutors-near-me, tutor-code-of-conduct), unchanged.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-31
+- Titles: shortened three guide titles that were over 65 characters (title, og:title, twitter:title and JSON-LD name kept identical): `bank-reconciliation-statement-class-11`, `excess-deficient-demand-class-12`, `quadratic-equations-class-10`. Structured data check now passes (was 3 problems); SEO audit 0 warnings.
+- Internal linking: `quadratic-equations-class-10` now linked from `how-to-choose-class-10-maths-tutor`; `cbse-vs-icse-tuition` now linked from `boards/state-board-tuition`. No other content, schema, dates or URLs changed.
+- Result: SEO audit 0 errors/0 warnings (162 pages, 10,114 links), topic clusters valid, URL audit and structured data pass. Trust-signals and validate-ai-content failures unchanged (tutors-near-me, tutor-code-of-conduct, terms-and-conditions).
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
