@@ -284,3 +284,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Internal linking: `quadratic-equations-class-10` now linked from `how-to-choose-class-10-maths-tutor`; `cbse-vs-icse-tuition` now linked from `boards/state-board-tuition`. No other content, schema, dates or URLs changed.
 - Result: SEO audit 0 errors/0 warnings (162 pages, 10,114 links), topic clusters valid, URL audit and structured data pass. Trust-signals and validate-ai-content failures unchanged (tutors-near-me, tutor-code-of-conduct, terms-and-conditions).
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2026-12-31 (manual session)
+- Sitewide photo fix: `.img-fluid` had no `height: auto`, so photos in narrow columns were squashed (Lighthouse "incorrect aspect ratio" on area pages). Added to `luxe.css`. Local Lighthouse (mobile): performance 98, accessibility 100, SEO 100, best practices now 100 on tested pages.
+- `/home-tuition-in-greater-noida-guide` deepened: Aqua Line stations in Greater Noida (Knowledge Park II, Pari Chowk, Alpha 1, Delta 1, GNIDA Office, Depot), sectors families enquire from, boards (CBSE, ICSE, UP board), 2 FAQs (nursery, female tutor). Title now "Home Tutor in Greater Noida: Parent Guide".
+- New `/cities/ghaziabad/raj-nagar-kavi-nagar-home-tuition` (main city east of the Hindon; Red Line Ghaziabad extension opened 8 Mar 2019 and Namo Bharat stations from Wikipedia). Linked from the Ghaziabad hub, Raj Nagar Extension, Indirapuram and Shahdara pages, blog index and llms.txt. Sitemap 163 URLs.

@@ -77,6 +77,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Home tuition in Golf Course Road and Sohna Road, Gurugram](https://www.tutorservices.in/cities/gurugram/golf-course-road-home-tuition)
 - [Home tuition in Dwarka Expressway, Gurugram](https://www.tutorservices.in/cities/gurugram/dwarka-expressway-home-tuition)
 - [Home tuition in Ghaziabad](https://www.tutorservices.in/cities/ghaziabad)
+- [Home tuition in Raj Nagar, Kavi Nagar and central Ghaziabad](https://www.tutorservices.in/cities/ghaziabad/raj-nagar-kavi-nagar-home-tuition)
 - [Home tuition in Indirapuram, Vaishali and Vasundhara](https://www.tutorservices.in/cities/ghaziabad/indirapuram-home-tuition)
 - [Home tuition in Raj Nagar Extension](https://www.tutorservices.in/cities/ghaziabad/raj-nagar-extension-home-tuition)
 - [Home tuition in Faridabad](https://www.tutorservices.in/cities/faridabad)

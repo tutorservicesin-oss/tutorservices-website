@@ -781,3 +781,6 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 
 /* Hidden form fields (e.g. the hourly fee box until "Hourly" is picked). Bootstrap utility not otherwise loaded. */
 .d-none { display: none !important; }
+
+/* Keep photos in proportion when a column is narrower than the image (31 Dec 2026 fix) */
+.img-fluid { max-width: 100%; height: auto; }
