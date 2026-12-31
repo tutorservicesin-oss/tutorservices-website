@@ -51,6 +51,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Home tuition in South Delhi](https://www.tutorservices.in/cities/delhi/south-delhi-home-tuition)
 - [Home tuition in Malviya Nagar and Saket](https://www.tutorservices.in/cities/delhi/malviya-nagar-saket-home-tuition)
 - [Home tuition in Green Park, Hauz Khas and Safdarjung Enclave](https://www.tutorservices.in/cities/delhi/green-park-hauz-khas-home-tuition)
+- [Home tuition in Chhatarpur, Mehrauli and Sultanpur](https://www.tutorservices.in/cities/delhi/chhatarpur-mehrauli-home-tuition)
 - [Home tuition in Connaught Place](https://www.tutorservices.in/cities/delhi/connaught-place-home-tuition)
 - [Home tuition in Dwarka](https://www.tutorservices.in/cities/delhi/dwarka-home-tuition)
 - [Home tuition in Janakpuri and Vikaspuri](https://www.tutorservices.in/cities/delhi/janakpuri-home-tuition)

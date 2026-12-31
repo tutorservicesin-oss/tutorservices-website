@@ -289,3 +289,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Sitewide photo fix: `.img-fluid` had no `height: auto`, so photos in narrow columns were squashed (Lighthouse "incorrect aspect ratio" on area pages). Added to `luxe.css`. Local Lighthouse (mobile): performance 98, accessibility 100, SEO 100, best practices now 100 on tested pages.
 - `/home-tuition-in-greater-noida-guide` deepened: Aqua Line stations in Greater Noida (Knowledge Park II, Pari Chowk, Alpha 1, Delta 1, GNIDA Office, Depot), sectors families enquire from, boards (CBSE, ICSE, UP board), 2 FAQs (nursery, female tutor). Title now "Home Tutor in Greater Noida: Parent Guide".
 - New `/cities/ghaziabad/raj-nagar-kavi-nagar-home-tuition` (main city east of the Hindon; Red Line Ghaziabad extension opened 8 Mar 2019 and Namo Bharat stations from Wikipedia). Linked from the Ghaziabad hub, Raj Nagar Extension, Indirapuram and Shahdara pages, blog index and llms.txt. Sitemap 163 URLs.
+
+## 2026-12-31 (manual session, evening)
+- New `/cities/delhi/chhatarpur-mehrauli-home-tuition` (Chhatarpur, Mehrauli, Sultanpur, Ghitorni, Neb Sarai, Sainik Farm; Yellow Line stations Qutab Minar, Chhatarpur, Sultanpur, Ghitorni, Arjan Garh). Linked from the Delhi hub card list and South Delhi zone line, South Delhi, Malviya Nagar and Saket, Vasant Kunj, blog index and llms.txt. Sitemap 164 URLs.
+- `/classes/class-9-tuition`: new section on what Class 9 means for the CBSE Class 10 two-exam system (facts from the sourced two-exams page), linking to it and to Class 10 tuition. dateModified 2026-12-31.
+- Vercel Web Analytics is not switched on for the project, so page-level visit data was not available.
