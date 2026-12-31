@@ -25,6 +25,16 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 3. A suitable tutor is identified for discussion or a demo class.
 4. The family and tutor agree goals, schedule and classes.
 
+## Common questions
+- Can I ask for a female home tutor? Yes. Families can ask for a female tutor when they enquire, and the match is made with that in mind, subject to availability. See https://www.tutorservices.in/female-home-tutor
+- Which areas get home tuition? Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, with area pages listed at https://www.tutorservices.in/cities. Online tuition is open across India.
+- Which classes are taught? Nursery, LKG and UKG, and Class 1 to 12, plus exam foundations, spoken English and computer courses.
+- How much does a home tutor cost? TutorServices does not publish a fee list. The fee depends on class, subject, mode, locality and schedule, and is agreed before regular classes begin.
+- Is there a charge to enquire or ask for a demo class? No payment is needed to submit an enquiry or request a demo class.
+- How do I request a tutor? Fill in https://www.tutorservices.in/student-registration, or call or WhatsApp +91 7011090796.
+- Where is TutorServices based? New Delhi, India. Home lessons happen at the family's home and online lessons run anywhere in India.
+- Does TutorServices guarantee marks? No. It matches families with tutors; results depend on the learner, the tutor and regular practice.
+
 ## Main pages
 - [Home](https://www.tutorservices.in/): overview of home tutors, private tutors and online tuition
 - [About TutorServices](https://www.tutorservices.in/about): founder, mission and a fact sheet

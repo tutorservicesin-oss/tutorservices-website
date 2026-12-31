@@ -299,3 +299,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Owner asked for about 100 more areas. To avoid thin doorway pages: 6 new area pages for larger Delhi areas with their own metro facts (Wikipedia Grey, Pink and Green Line pages; Blue, Yellow and Violet station order), each about 75% unique text: Najafgarh/Nangli/Kakrola, Adarsh Nagar/Azadpur/Jahangirpuri, Tilak Nagar/Subhash Nagar/Hari Nagar, Kirti Nagar/Moti Nagar/Naraina, Jangpura/Nizamuddin/Lodhi Colony, Sarojini Nagar/INA/Kidwai Nagar (about 24 localities named on them).
 - 100 smaller localities added as a "Nearby localities also covered" section on 27 existing area pages (Delhi, Noida, Gurugram, Ghaziabad, Faridabad), each with a one-line location note. Lines kept to what is well known (neighbouring colony or metro station); no fees, offices or counts.
 - Delhi hub: new cards and zone-list links; neighbouring area pages, blog index and llms.txt updated. Sitemap 170 URLs. All checks pass.
+
+## 2026-12-31 (AIO and SXO)
+- FAQ page: added "Can I ask for a female home tutor?" (inside the existing FAQPage microdata) and linked the cities page from the areas answer.
+- llms.txt: new "Common questions" section with short, direct answers (female tutor, areas, classes, fees not published, no charge to enquire, how to request, based in New Delhi, no marks guarantee).
+- Phone homepage: removed about 200px of empty space above the headline and added "Request a tutor" and "Call now" buttons under the intro (shown below 992px only). Inner page heroes start higher on phones. luxe.css bumped to v=9 on all pages.
