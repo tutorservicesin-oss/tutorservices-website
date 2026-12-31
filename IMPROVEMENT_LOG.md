@@ -294,3 +294,8 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - New `/cities/delhi/chhatarpur-mehrauli-home-tuition` (Chhatarpur, Mehrauli, Sultanpur, Ghitorni, Neb Sarai, Sainik Farm; Yellow Line stations Qutab Minar, Chhatarpur, Sultanpur, Ghitorni, Arjan Garh). Linked from the Delhi hub card list and South Delhi zone line, South Delhi, Malviya Nagar and Saket, Vasant Kunj, blog index and llms.txt. Sitemap 164 URLs.
 - `/classes/class-9-tuition`: new section on what Class 9 means for the CBSE Class 10 two-exam system (facts from the sourced two-exams page), linking to it and to Class 10 tuition. dateModified 2026-12-31.
 - Vercel Web Analytics is not switched on for the project, so page-level visit data was not available.
+
+## 2026-12-31 (manual session, night: about 100 more areas)
+- Owner asked for about 100 more areas. To avoid thin doorway pages: 6 new area pages for larger Delhi areas with their own metro facts (Wikipedia Grey, Pink and Green Line pages; Blue, Yellow and Violet station order), each about 75% unique text: Najafgarh/Nangli/Kakrola, Adarsh Nagar/Azadpur/Jahangirpuri, Tilak Nagar/Subhash Nagar/Hari Nagar, Kirti Nagar/Moti Nagar/Naraina, Jangpura/Nizamuddin/Lodhi Colony, Sarojini Nagar/INA/Kidwai Nagar (about 24 localities named on them).
+- 100 smaller localities added as a "Nearby localities also covered" section on 27 existing area pages (Delhi, Noida, Gurugram, Ghaziabad, Faridabad), each with a one-line location note. Lines kept to what is well known (neighbouring colony or metro station); no fees, offices or counts.
+- Delhi hub: new cards and zone-list links; neighbouring area pages, blog index and llms.txt updated. Sitemap 170 URLs. All checks pass.
