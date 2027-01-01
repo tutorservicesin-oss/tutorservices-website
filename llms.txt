@@ -14,7 +14,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - Boards: CBSE, ICSE and State Boards; IGCSE, IB and NIOS subject to tutor availability
 - Also offered: JEE, NEET and CUET foundations, Olympiad preparation, spoken English, English grammar, computer courses, coding for kids and selected hobby classes
 - Learning modes: home, online, one-to-one and small-group tuition
-- Enquiries: no payment is needed to submit an enquiry or request a demo class; teaching fees depend on class, subject, mode, location and schedule, and are discussed before regular classes begin. TutorServices does not publish a fixed fee list.
+- Enquiries and demo: submitting an enquiry costs nothing and the demo class is always free; teaching fees depend on class, subject, mode, location and schedule, and are discussed before regular classes begin. TutorServices does not publish a fixed fee list.
 - Phone and WhatsApp: +91 7011090796
 - Email: tutorservices.in@gmail.com
 - Official profiles: Facebook (https://www.facebook.com/1162005127003670), Instagram (https://www.instagram.com/tutorservices.in/), YouTube (https://www.youtube.com/channel/UCysHS9ZgPdIVyukShGaWsBQ)
@@ -30,7 +30,7 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - Which areas get home tuition? Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, with area pages listed at https://www.tutorservices.in/cities. Online tuition is open across India.
 - Which classes are taught? Nursery, LKG and UKG, and Class 1 to 12, plus exam foundations, spoken English and computer courses.
 - How much does a home tutor cost? TutorServices does not publish a fee list. The fee depends on class, subject, mode, locality and schedule, and is agreed before regular classes begin.
-- Is there a charge to enquire or ask for a demo class? No payment is needed to submit an enquiry or request a demo class.
+- Is the demo class free? Yes. The demo class is always free, and submitting an enquiry costs nothing. Fees apply only to regular classes.
 - How do I request a tutor? Fill in https://www.tutorservices.in/student-registration, or call or WhatsApp +91 7011090796.
 - Where is TutorServices based? New Delhi, India. Home lessons happen at the family's home and online lessons run anywhere in India.
 - Does TutorServices guarantee marks? No. It matches families with tutors; results depend on the learner, the tutor and regular practice.

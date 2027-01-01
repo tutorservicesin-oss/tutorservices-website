@@ -310,3 +310,6 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Checked first: no titles over 65 characters, every indexable page except terms-and-conditions has a Quick answer box, llms.txt covers all 170 sitemap URLs, no images without alt or size.
 - Result: SEO audit 0 errors/0 warnings (170 pages, 10,728 links), topic clusters valid, URL audit and structured data pass. Trust-signals and validate-ai-content failures are the same older template rules, unchanged.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2027-01-01 (demo class is free)
+- Hrishant confirmed the demo class is always free. Removed "free or paid" and "introductory-session charge" wording from the FAQ page, terms, tutor code of conduct and llms.txt; Gurugram and Noida demo answers now say free. Availability wording ("when a suitable tutor is available") kept.
