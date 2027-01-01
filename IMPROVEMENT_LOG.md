@@ -304,3 +304,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - FAQ page: added "Can I ask for a female home tutor?" (inside the existing FAQPage microdata) and linked the cities page from the areas answer.
 - llms.txt: new "Common questions" section with short, direct answers (female tutor, areas, classes, fees not published, no charge to enquire, how to request, based in New Delhi, no marks guarantee).
 - Phone homepage: removed about 200px of empty space above the headline and added "Request a tutor" and "Call now" buttons under the intro (shown below 992px only). Inner page heroes start higher on phones. luxe.css bumped to v=9 on all pages.
+
+## 2027-01-01
+- Internal linking: guides with the fewest inbound links gained more, from related guides' "Related TutorServices pages" block: `consumer-equilibrium-utility-analysis` (from the Economics diagrams and national income guides), `price-elasticity-of-demand-numericals` (from the Economics diagrams and mean/median/mode guides), `icse-english-preparation-school-students` and `english-tuition-writing-skills-students` (from the English grammar, spoken English routine and CUET English guides). No content, schema, dates or URLs changed.
+- Checked first: no titles over 65 characters, every indexable page except terms-and-conditions has a Quick answer box, llms.txt covers all 170 sitemap URLs, no images without alt or size.
+- Result: SEO audit 0 errors/0 warnings (170 pages, 10,728 links), topic clusters valid, URL audit and structured data pass. Trust-signals and validate-ai-content failures are the same older template rules, unchanged.
+- Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
