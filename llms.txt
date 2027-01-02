@@ -41,6 +41,8 @@ TutorServices is a matching service: the selected tutor teaches the classes, in 
 - [Services](https://www.tutorservices.in/services): all tuition and skill-learning services
 - [Home tuition](https://www.tutorservices.in/home-tuition): how home tutor matching works
 - [Female home tutor on request in Delhi NCR](https://www.tutorservices.in/female-home-tutor)
+- [होम ट्यूटर, हिंदी में (parents, Hindi)](https://www.tutorservices.in/hindi/home-tutor-delhi-ncr): दिल्ली NCR में होम ट्यूटर कैसे पाएँ
+- [होम ट्यूटर बनें, हिंदी में (tutors, Hindi)](https://www.tutorservices.in/hindi/become-a-home-tutor-delhi-ncr): ट्यूटर रजिस्ट्रेशन कैसे करें
 - [Online tuition](https://www.tutorservices.in/online-tuition): live online classes across India
 - [One-to-one tuition](https://www.tutorservices.in/one-to-one-tuition)
 - [Group tuition](https://www.tutorservices.in/group-tuition)

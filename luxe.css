@@ -798,3 +798,9 @@ main[tabindex="-1"]:focus, main[tabindex="-1"]:focus-visible { outline: none !im
 @media (max-width: 575.98px) {
   .page-hero { padding-top: 3rem !important; }
 }
+
+/* Hindi pages (2 Jan 2027): wide letter spacing splits Devanagari letters, and the word-slide effect clips their tall strokes */
+:lang(hi) .section-kicker, :lang(hi) .btn, :lang(hi) .eyebrow { letter-spacing: normal !important; text-transform: none !important; }
+:lang(hi) .lx-word { overflow: visible; }
+:lang(hi) .lx-word > span { transform: none !important; transition: none !important; }
+:lang(hi) h1, :lang(hi) h2, :lang(hi) h3 { line-height: 1.35 !important; }

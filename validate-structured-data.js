@@ -70,7 +70,8 @@ function decode(text) {
 }
 const stripTags = (fragment) => decode(fragment.replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' '));
 // Normalised text: lower case, words only (punctuation, quotes and dashes ignored).
-const norm = (text) => stripTags(String(text)).toLowerCase().replace(/[^a-z0-9₹%+]+/g, ' ').trim();
+// Unicode letters and marks count as words, so Hindi (Devanagari) pages are checked too.
+const norm = (text) => stripTags(String(text)).toLowerCase().replace(/[^\p{L}\p{M}\p{N}₹%+]+/gu, ' ').trim();
 
 const typesOf = (node) => (Array.isArray(node?.['@type']) ? node['@type'] : node?.['@type'] ? [node['@type']] : []);
 function walk(value, visit, key = null) {

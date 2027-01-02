@@ -318,3 +318,9 @@ From a Gemini audit the owner shared, checked against the real pages first:
 - Internal linking: guides with the fewest inbound links gained more, from related guides' "Related TutorServices links" block: `online-tuition-for-shy-students` (from board exam stress, academic coaching vs tuition, flexible timings guides), `maths-tutor-class-6-to-8-parent-guide` (from homework support and study habits guides), `regular-tuition-assessments-improve-learning` (from academic coaching vs tuition and Class 10 science revision plan), `after-school-home-tuition-support-students` (from the shy students guide). No content, schema, dates or URLs changed.
 - Result: SEO audit 0 errors/0 warnings (170 pages, 10,736 links), topic clusters valid, URL audit and structured data pass. Trust-signals and validate-ai-content failures are the same older template rules (tutors-near-me, tutor-code-of-conduct), unchanged.
 - Needs owner input (unchanged): named author/bio for guides, real fee ranges and tutor counts for city pages, confirmed homepage numbers.
+
+## 2027-01-02 (Hindi pages for reach)
+- New Hindi pages: /hindi/home-tutor-delhi-ncr (parents) and /hindi/become-a-home-tutor-delhi-ncr (tutors), lang="hi", FAQPage in Hindi, facts taken from the site's FAQ (demo always free, no fee list, no police-check claim, registration is not a job). Built by scripts/hindi_pages.py.
+- Linked from the homepage panels, /home-tuition and /tutor-registration; added to llms.txt and the sitemap (172 URLs).
+- luxe.css v=10: Hindi text keeps normal letter spacing and headings are not clipped.
+- validate-structured-data.js now treats Unicode letters as words, so Hindi FAQs are matched against the visible FAQ.
