@@ -1,12 +1,12 @@
 # URL Audit Report
 
-Generated: 2026-12-31
+Generated: 2027-01-02
 
 ## Summary
 
-- Public pages audited: 162
-- Internal links audited: 10114
-- Unique canonical URLs: 162
+- Public pages audited: 170
+- Internal links audited: 10736
+- Unique canonical URLs: 170
 - Broken internal routes: 0
 - Duplicate canonicals: 0
 - Uppercase canonical or internal paths: 0
@@ -45,23 +45,30 @@ Generated: 2026-12-31
 | `/chemistry-formula-revision-board-students.html` | `/chemistry-formula-revision-board-students` | Vercel 308 |
 | `/cities.html` | `/cities` | Vercel 308 |
 | `/cities/delhi.html` | `/cities/delhi` | Vercel 308 |
+| `/cities/delhi/chhatarpur-mehrauli-home-tuition.html` | `/cities/delhi/chhatarpur-mehrauli-home-tuition` | Vercel 308 |
 | `/cities/delhi/connaught-place-home-tuition.html` | `/cities/delhi/connaught-place-home-tuition` | Vercel 308 |
 | `/cities/delhi/dwarka-home-tuition.html` | `/cities/delhi/dwarka-home-tuition` | Vercel 308 |
 | `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition.html` | `/cities/delhi/greater-kailash-lajpat-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/green-park-hauz-khas-home-tuition.html` | `/cities/delhi/green-park-hauz-khas-home-tuition` | Vercel 308 |
+| `/cities/delhi/jahangirpuri-adarsh-nagar-azadpur-home-tuition.html` | `/cities/delhi/jahangirpuri-adarsh-nagar-azadpur-home-tuition` | Vercel 308 |
 | `/cities/delhi/janakpuri-home-tuition.html` | `/cities/delhi/janakpuri-home-tuition` | Vercel 308 |
+| `/cities/delhi/jangpura-nizamuddin-lodhi-home-tuition.html` | `/cities/delhi/jangpura-nizamuddin-lodhi-home-tuition` | Vercel 308 |
 | `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition.html` | `/cities/delhi/karol-bagh-rajinder-nagar-home-tuition` | Vercel 308 |
+| `/cities/delhi/kirti-nagar-moti-nagar-home-tuition.html` | `/cities/delhi/kirti-nagar-moti-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition.html` | `/cities/delhi/laxmi-nagar-preet-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/malviya-nagar-saket-home-tuition.html` | `/cities/delhi/malviya-nagar-saket-home-tuition` | Vercel 308 |
 | `/cities/delhi/mayur-vihar-patparganj-home-tuition.html` | `/cities/delhi/mayur-vihar-patparganj-home-tuition` | Vercel 308 |
 | `/cities/delhi/model-town-mukherjee-nagar-home-tuition.html` | `/cities/delhi/model-town-mukherjee-nagar-home-tuition` | Vercel 308 |
+| `/cities/delhi/najafgarh-nangli-home-tuition.html` | `/cities/delhi/najafgarh-nangli-home-tuition` | Vercel 308 |
 | `/cities/delhi/paschim-vihar-home-tuition.html` | `/cities/delhi/paschim-vihar-home-tuition` | Vercel 308 |
 | `/cities/delhi/pitampura-home-tuition.html` | `/cities/delhi/pitampura-home-tuition` | Vercel 308 |
 | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition.html` | `/cities/delhi/rajouri-garden-punjabi-bagh-home-tuition` | Vercel 308 |
 | `/cities/delhi/rohini-home-tuition.html` | `/cities/delhi/rohini-home-tuition` | Vercel 308 |
 | `/cities/delhi/sarita-vihar-jasola-okhla-home-tuition.html` | `/cities/delhi/sarita-vihar-jasola-okhla-home-tuition` | Vercel 308 |
+| `/cities/delhi/sarojini-nagar-ina-kidwai-nagar-home-tuition.html` | `/cities/delhi/sarojini-nagar-ina-kidwai-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/shahdara-dilshad-garden-home-tuition.html` | `/cities/delhi/shahdara-dilshad-garden-home-tuition` | Vercel 308 |
 | `/cities/delhi/south-delhi-home-tuition.html` | `/cities/delhi/south-delhi-home-tuition` | Vercel 308 |
+| `/cities/delhi/tilak-nagar-subhash-nagar-home-tuition.html` | `/cities/delhi/tilak-nagar-subhash-nagar-home-tuition` | Vercel 308 |
 | `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition.html` | `/cities/delhi/vasant-kunj-vasant-vihar-home-tuition` | Vercel 308 |
 | `/cities/faridabad.html` | `/cities/faridabad` | Vercel 308 |
 | `/cities/faridabad/greater-faridabad-home-tuition.html` | `/cities/faridabad/greater-faridabad-home-tuition` | Vercel 308 |
@@ -69,6 +76,7 @@ Generated: 2026-12-31
 | `/cities/ghaziabad.html` | `/cities/ghaziabad` | Vercel 308 |
 | `/cities/ghaziabad/indirapuram-home-tuition.html` | `/cities/ghaziabad/indirapuram-home-tuition` | Vercel 308 |
 | `/cities/ghaziabad/raj-nagar-extension-home-tuition.html` | `/cities/ghaziabad/raj-nagar-extension-home-tuition` | Vercel 308 |
+| `/cities/ghaziabad/raj-nagar-kavi-nagar-home-tuition.html` | `/cities/ghaziabad/raj-nagar-kavi-nagar-home-tuition` | Vercel 308 |
 | `/cities/gurugram.html` | `/cities/gurugram` | Vercel 308 |
 | `/cities/gurugram/dlf-city-mg-road-home-tuition.html` | `/cities/gurugram/dlf-city-mg-road-home-tuition` | Vercel 308 |
 | `/cities/gurugram/dwarka-expressway-home-tuition.html` | `/cities/gurugram/dwarka-expressway-home-tuition` | Vercel 308 |
